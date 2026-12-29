@@ -1,0 +1,39 @@
+{
+  "name": "jest-diff-rs",
+  "version": "0.16.0",
+  "private": true,
+  "license": "MIT",
+  "main": "./build/index.js",
+  "types": "./build/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./build/index.d.ts",
+      "require": "./build/index.js",
+      "import": "./build/index.mjs",
+      "default": "./build/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": "^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node test.cjs",
+    "bench": "node benchmark.cjs"
+  },
+  "dependencies": {
+    "@jest/diff-sequences": "30.5.0",
+    "@jest/get-type": "30.5.0",
+    "chalk": "^4.1.2",
+    "pretty-format": "30.5.1"
+  },
+  "devDependencies": {
+    "jest-diff": "30.5.2"
+  },
+  "files": [
+    "build/",
+    "js/",
+    "native.node"
+  ]
+}
