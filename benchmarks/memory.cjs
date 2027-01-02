@@ -5,6 +5,8 @@ const {readFileSync} = require('node:fs');
 const {execFileSync} = require('node:child_process');
 const assert = require('node:assert/strict');
 const args = process.argv.slice(2);
+const freshInputs = args[0] === '--fresh';
+if (freshInputs) args.shift();
 const worker = args[0] === '--worker';
 const [workload, impl] = worker ? args.slice(1, 3) : [];
 const packages = worker ? args.slice(3) : args;
@@ -42,15 +44,26 @@ const version = (root) => require(root + '/package.json').version;
 if (!worker) {
   const results = [];
   for (let run = 1; run <= 3; run++) {
-    for (const name of names) {
+    for (const name of freshInputs ? require('./fresh.cjs').names : names) {
       const checks = [];
       for (let j = 0; j < roots.length; j++) {
         const i = (j + run - 1) % roots.length;
         const result = JSON.parse(
           execFileSync(
             process.execPath,
-            ['--expose-gc', __filename, '--worker', name, i, ...roots],
-            {encoding: 'utf8', env: {...process.env, FORCE_COLOR: '0'}},
+            [
+              '--expose-gc',
+              __filename,
+              ...(freshInputs ? ['--fresh'] : []),
+              '--worker',
+              name,
+              i,
+              ...roots,
+            ],
+            {
+              encoding: 'utf8',
+              env: {...process.env, FORCE_COLOR: freshInputs ? process.env.FORCE_COLOR || '0' : '0'},
+            },
           ),
         );
         checks.push(result.checksum);
@@ -66,6 +79,13 @@ if (!worker) {
 }
 
 function fixture(api) {
+  if (freshInputs) {
+    const {input} = require('./fresh.cjs');
+    return (i) => {
+      const [method, ...args] = input(workload, i);
+      return api[method](...args);
+    };
+  }
   const options = {expand: false};
   const repeat =
     (method, ...args) =>

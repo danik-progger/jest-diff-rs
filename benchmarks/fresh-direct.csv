@@ -1,0 +1,1729 @@
+mode,firstPackage,run,name,batch,previousUs,currentUs
+Plain,0.18.0,1,Short assertion,1,0.7041,0.6667
+Plain,0.18.0,1,Short assertion,2,0.4583,0.4418
+Plain,0.18.0,1,Short assertion,3,0.4457,0.4499
+Plain,0.18.0,1,Short assertion,4,0.4375,0.4374
+Plain,0.18.0,1,Short assertion,5,0.4416,0.4251
+Plain,0.18.0,1,Short assertion,6,0.4375,0.4418
+Plain,0.18.0,1,Short assertion,7,0.5374,0.6502
+Plain,0.18.0,1,Short assertion,8,0.3667,0.375
+Plain,0.18.0,1,Short assertion,9,0.4416,0.4832
+Plain,0.18.0,1,Unicode and emoji,1,7.9751,8.0583
+Plain,0.18.0,1,Unicode and emoji,2,10.2208,8.5291
+Plain,0.18.0,1,Unicode and emoji,3,8.0791,7.625
+Plain,0.18.0,1,Unicode and emoji,4,7.9041,7.7584
+Plain,0.18.0,1,Unicode and emoji,5,7.2666,7.1042
+Plain,0.18.0,1,Unicode and emoji,6,9.0001,9.25
+Plain,0.18.0,1,Unicode and emoji,7,7.8249,8.7333
+Plain,0.18.0,1,Unicode and emoji,8,8.0998,8.3041
+Plain,0.18.0,1,Unicode and emoji,9,6.8251,6.9917
+Plain,0.18.0,1,"Long string, middle insertion",1,23.5542,21.8332
+Plain,0.18.0,1,"Long string, middle insertion",2,31.2416,16.2376
+Plain,0.18.0,1,"Long string, middle insertion",3,28.3001,27.6002
+Plain,0.18.0,1,"Long string, middle insertion",4,33.2416,24.3002
+Plain,0.18.0,1,"Long string, middle insertion",5,25.6332,21.1167
+Plain,0.18.0,1,"Long string, middle insertion",6,27.3834,20.9459
+Plain,0.18.0,1,"Long string, middle insertion",7,22.2502,24.9123
+Plain,0.18.0,1,"Long string, middle insertion",8,23.8751,19.7626
+Plain,0.18.0,1,"Long string, middle insertion",9,23.8,18.6959
+Plain,0.18.0,1,"Repeated text, shifted",1,17.0707,16.0041
+Plain,0.18.0,1,"Repeated text, shifted",2,1.2791,1.3003
+Plain,0.18.0,1,"Repeated text, shifted",3,1.3959,1.4043
+Plain,0.18.0,1,"Repeated text, shifted",4,1.3541,1.3
+Plain,0.18.0,1,"Repeated text, shifted",5,1.4043,1.4834
+Plain,0.18.0,1,"Repeated text, shifted",6,1.2541,1.3
+Plain,0.18.0,1,"Repeated text, shifted",7,1.8499,1.7915
+Plain,0.18.0,1,"Repeated text, shifted",8,1.1751,1.1958
+Plain,0.18.0,1,"Repeated text, shifted",9,1.1709,1.2251
+Plain,0.18.0,1,"Small file, 30 lines",1,3.1707,3.1251
+Plain,0.18.0,1,"Small file, 30 lines",2,2.7999,3.5041
+Plain,0.18.0,1,"Small file, 30 lines",3,1.925,2.0626
+Plain,0.18.0,1,"Small file, 30 lines",4,1.1748,1.3334
+Plain,0.18.0,1,"Small file, 30 lines",5,1.1002,1.1251
+Plain,0.18.0,1,"Small file, 30 lines",6,1.3126,1.1461
+Plain,0.18.0,1,"Small file, 30 lines",7,1.0873,1.1083
+Plain,0.18.0,1,"Small file, 30 lines",8,1.1084,1.1415
+Plain,0.18.0,1,"Small file, 30 lines",9,1.0958,1.1206
+Plain,0.18.0,1,"2k lines, 20 insertions",1,49.4624,53.9211
+Plain,0.18.0,1,"2k lines, 20 insertions",2,36.1208,44.75
+Plain,0.18.0,1,"2k lines, 20 insertions",3,32.5372,42.4001
+Plain,0.18.0,1,"2k lines, 20 insertions",4,28.5833,27.7583
+Plain,0.18.0,1,"2k lines, 20 insertions",5,28.0584,23.3789
+Plain,0.18.0,1,"2k lines, 20 insertions",6,29.075,32.2373
+Plain,0.18.0,1,"2k lines, 20 insertions",7,32.6582,27.0542
+Plain,0.18.0,1,"2k lines, 20 insertions",8,31.0083,28.0209
+Plain,0.18.0,1,"2k lines, 20 insertions",9,28.0208,24.1415
+Plain,0.18.0,1,"2k lines, 100 deletions",1,28.3459,69.8126
+Plain,0.18.0,1,"2k lines, 100 deletions",2,23.2751,51.8543
+Plain,0.18.0,1,"2k lines, 100 deletions",3,22.1124,11.6668
+Plain,0.18.0,1,"2k lines, 100 deletions",4,20.6501,11.1581
+Plain,0.18.0,1,"2k lines, 100 deletions",5,21.0211,11.4292
+Plain,0.18.0,1,"2k lines, 100 deletions",6,20.7166,11.1334
+Plain,0.18.0,1,"2k lines, 100 deletions",7,21.4165,11.0961
+Plain,0.18.0,1,"2k lines, 100 deletions",8,20.725,11.1291
+Plain,0.18.0,1,"2k lines, 100 deletions",9,20.6126,11.0374
+Plain,0.18.0,1,"1k lines, moved block",1,42.5041,43.4627
+Plain,0.18.0,1,"1k lines, moved block",2,42.5542,41.7708
+Plain,0.18.0,1,"1k lines, moved block",3,42.0208,43.4292
+Plain,0.18.0,1,"1k lines, moved block",4,44.0418,44.9625
+Plain,0.18.0,1,"1k lines, moved block",5,42.5918,45.7999
+Plain,0.18.0,1,"1k lines, moved block",6,40.5001,41.8417
+Plain,0.18.0,1,"1k lines, moved block",7,36.8959,38.1293
+Plain,0.18.0,1,"1k lines, moved block",8,36.6122,37.4418
+Plain,0.18.0,1,"1k lines, moved block",9,38.4959,37.8375
+Plain,0.18.0,1,"1k lines, ambiguous duplicates",1,78.5502,74.8169
+Plain,0.18.0,1,"1k lines, ambiguous duplicates",2,75.9752,74.9624
+Plain,0.18.0,1,"1k lines, ambiguous duplicates",3,73.7001,68.7501
+Plain,0.18.0,1,"1k lines, ambiguous duplicates",4,79.0709,68.7999
+Plain,0.18.0,1,"1k lines, ambiguous duplicates",5,74.4751,69.4332
+Plain,0.18.0,1,"1k lines, ambiguous duplicates",6,99.2126,72.8584
+Plain,0.18.0,1,"1k lines, ambiguous duplicates",7,78.1252,70.3252
+Plain,0.18.0,1,"1k lines, ambiguous duplicates",8,80.5415,70.5835
+Plain,0.18.0,1,"1k lines, ambiguous duplicates",9,76.0084,70.2794
+Plain,0.18.0,1,"2k lines, control characters",1,107.1292,85.9459
+Plain,0.18.0,1,"2k lines, control characters",2,94.9627,70.5709
+Plain,0.18.0,1,"2k lines, control characters",3,90.6502,66.6
+Plain,0.18.0,1,"2k lines, control characters",4,93.1084,71.1249
+Plain,0.18.0,1,"2k lines, control characters",5,90.2541,67.054
+Plain,0.18.0,1,"2k lines, control characters",6,90.2209,63.3793
+Plain,0.18.0,1,"2k lines, control characters",7,87.3586,62.2541
+Plain,0.18.0,1,"2k lines, control characters",8,87.4081,62.5377
+Plain,0.18.0,1,"2k lines, control characters",9,87.4916,62.6041
+Plain,0.18.0,1,"5k lines, expanded output",1,184.6541,171.575
+Plain,0.18.0,1,"5k lines, expanded output",2,183.2874,157.6876
+Plain,0.18.0,1,"5k lines, expanded output",3,200.975,183.1792
+Plain,0.18.0,1,"5k lines, expanded output",4,190.2584,173.2374
+Plain,0.18.0,1,"5k lines, expanded output",5,183.4832,162.0208
+Plain,0.18.0,1,"5k lines, expanded output",6,178.8417,163.9292
+Plain,0.18.0,1,"5k lines, expanded output",7,185.825,163.4377
+Plain,0.18.0,1,"5k lines, expanded output",8,174.9332,156.7625
+Plain,0.18.0,1,"5k lines, expanded output",9,178.9248,156.8419
+Plain,0.18.0,1,"5k lines, compact output",1,50.4207,40.8249
+Plain,0.18.0,1,"5k lines, compact output",2,50.4082,40.921
+Plain,0.18.0,1,"5k lines, compact output",3,49.6959,40.421
+Plain,0.18.0,1,"5k lines, compact output",4,50.2999,40.0334
+Plain,0.18.0,1,"5k lines, compact output",5,49.3917,40.4708
+Plain,0.18.0,1,"5k lines, compact output",6,49.725,77.179
+Plain,0.18.0,1,"5k lines, compact output",7,49.8418,40.0167
+Plain,0.18.0,1,"5k lines, compact output",8,49.4001,39.9418
+Plain,0.18.0,1,"5k lines, compact output",9,83.4415,42.0583
+Plain,0.18.0,1,"500 lines, all replaced",1,225.4625,76.7459
+Plain,0.18.0,1,"500 lines, all replaced",2,224.8874,74.3042
+Plain,0.18.0,1,"500 lines, all replaced",3,213.2499,70.5333
+Plain,0.18.0,1,"500 lines, all replaced",4,214.35,71.0914
+Plain,0.18.0,1,"500 lines, all replaced",5,212.9082,70.9293
+Plain,0.18.0,1,"500 lines, all replaced",6,213.0375,71.2543
+Plain,0.18.0,1,"500 lines, all replaced",7,212.3626,70.5625
+Plain,0.18.0,1,"500 lines, all replaced",8,231.4332,71.8166
+Plain,0.18.0,1,"500 lines, all replaced",9,212.45,70.4292
+Plain,0.18.0,1,200 nested records,1,244.4667,118.9499
+Plain,0.18.0,1,200 nested records,2,237.8251,116.1083
+Plain,0.18.0,1,200 nested records,3,232.1124,143.5665
+Plain,0.18.0,1,200 nested records,4,187.4458,153.8585
+Plain,0.18.0,1,200 nested records,5,183.9167,114.8499
+Plain,0.18.0,1,200 nested records,6,185.5127,103.1167
+Plain,0.18.0,1,200 nested records,7,185.0792,101.8168
+Plain,0.18.0,1,200 nested records,8,203.1791,105.4833
+Plain,0.18.0,1,200 nested records,9,185.721,107.6666
+Plain,0.18.0,1,Map with 300 entries,1,47.6083,51.1709
+Plain,0.18.0,1,Map with 300 entries,2,45.7458,40.9876
+Plain,0.18.0,1,Map with 300 entries,3,28.6834,20.5502
+Plain,0.18.0,1,Map with 300 entries,4,21.9625,11.9873
+Plain,0.18.0,1,Map with 300 entries,5,21.0208,11.6293
+Plain,0.18.0,1,Map with 300 entries,6,21.4377,11.5585
+Plain,0.18.0,1,Map with 300 entries,7,20.1084,10.2956
+Plain,0.18.0,1,Map with 300 entries,8,21.8043,11.2667
+Plain,0.18.0,1,Map with 300 entries,9,19.9791,10.3376
+Plain,0.18.0,1,Set with 300 entries,1,49.0417,35.9543
+Plain,0.18.0,1,Set with 300 entries,2,51.8582,37.7167
+Plain,0.18.0,1,Set with 300 entries,3,39.0083,32.675
+Plain,0.18.0,1,Set with 300 entries,4,36.0458,21.8876
+Plain,0.18.0,1,Set with 300 entries,5,35.9249,21.9125
+Plain,0.18.0,1,Set with 300 entries,6,37.45,22.8332
+Plain,0.18.0,1,Set with 300 entries,7,35.7626,21.9666
+Plain,0.18.0,1,Set with 300 entries,8,35.8916,21.8876
+Plain,0.18.0,1,Set with 300 entries,9,37.1916,23.421
+Plain,0.19.0,1,Short assertion,1,0.6833,0.7168
+Plain,0.19.0,1,Short assertion,2,0.4751,0.4833
+Plain,0.19.0,1,Short assertion,3,0.4584,0.471
+Plain,0.19.0,1,Short assertion,4,0.4625,0.4415
+Plain,0.19.0,1,Short assertion,5,0.4541,0.4418
+Plain,0.19.0,1,Short assertion,6,0.6208,0.5043
+Plain,0.19.0,1,Short assertion,7,0.4042,0.4083
+Plain,0.19.0,1,Short assertion,8,0.3792,0.3791
+Plain,0.19.0,1,Short assertion,9,0.4875,0.475
+Plain,0.19.0,1,Unicode and emoji,1,8.7459,9.5543
+Plain,0.19.0,1,Unicode and emoji,2,10.3374,11.2833
+Plain,0.19.0,1,Unicode and emoji,3,7.5625,7.7502
+Plain,0.19.0,1,Unicode and emoji,4,7.9623,8.2167
+Plain,0.19.0,1,Unicode and emoji,5,8.9083,7.7416
+Plain,0.19.0,1,Unicode and emoji,6,8.5916,22.0293
+Plain,0.19.0,1,Unicode and emoji,7,7.1293,7.1626
+Plain,0.19.0,1,Unicode and emoji,8,8.3333,8.0586
+Plain,0.19.0,1,Unicode and emoji,9,7.0834,6.8542
+Plain,0.19.0,1,"Long string, middle insertion",1,32.8501,16.65
+Plain,0.19.0,1,"Long string, middle insertion",2,31.25,28.8291
+Plain,0.19.0,1,"Long string, middle insertion",3,35.1415,24.3208
+Plain,0.19.0,1,"Long string, middle insertion",4,26.4709,19.6668
+Plain,0.19.0,1,"Long string, middle insertion",5,27.4874,18.8834
+Plain,0.19.0,1,"Long string, middle insertion",6,22.9792,23.1791
+Plain,0.19.0,1,"Long string, middle insertion",7,24.275,17.9874
+Plain,0.19.0,1,"Long string, middle insertion",8,19.5041,17.7541
+Plain,0.19.0,1,"Long string, middle insertion",9,22.3499,17.829
+Plain,0.19.0,1,"Repeated text, shifted",1,16.1418,17.7374
+Plain,0.19.0,1,"Repeated text, shifted",2,1.2833,1.3043
+Plain,0.19.0,1,"Repeated text, shifted",3,1.425,1.5082
+Plain,0.19.0,1,"Repeated text, shifted",4,1.2793,1.2832
+Plain,0.19.0,1,"Repeated text, shifted",5,1.4582,1.5458
+Plain,0.19.0,1,"Repeated text, shifted",6,1.2957,1.3874
+Plain,0.19.0,1,"Repeated text, shifted",7,2.1874,1.7125
+Plain,0.19.0,1,"Repeated text, shifted",8,1.2249,1.725
+Plain,0.19.0,1,"Repeated text, shifted",9,1.3126,1.1918
+Plain,0.19.0,1,"Small file, 30 lines",1,2.8709,2.9792
+Plain,0.19.0,1,"Small file, 30 lines",2,2.7664,3.2081
+Plain,0.19.0,1,"Small file, 30 lines",3,2.425,1.9292
+Plain,0.19.0,1,"Small file, 30 lines",4,1.1874,1.1499
+Plain,0.19.0,1,"Small file, 30 lines",5,1.1501,1.1124
+Plain,0.19.0,1,"Small file, 30 lines",6,1.1292,1.2666
+Plain,0.19.0,1,"Small file, 30 lines",7,1.1292,1.125
+Plain,0.19.0,1,"Small file, 30 lines",8,1.1292,1.1458
+Plain,0.19.0,1,"Small file, 30 lines",9,1.1125,1.1334
+Plain,0.19.0,1,"2k lines, 20 insertions",1,50.8833,51.9085
+Plain,0.19.0,1,"2k lines, 20 insertions",2,33.9917,44.7376
+Plain,0.19.0,1,"2k lines, 20 insertions",3,32.8708,30.4251
+Plain,0.19.0,1,"2k lines, 20 insertions",4,28.2543,26.8625
+Plain,0.19.0,1,"2k lines, 20 insertions",5,35.1583,29.2669
+Plain,0.19.0,1,"2k lines, 20 insertions",6,30.9416,27.0877
+Plain,0.19.0,1,"2k lines, 20 insertions",7,31.2084,26.9249
+Plain,0.19.0,1,"2k lines, 20 insertions",8,27.4002,24.5542
+Plain,0.19.0,1,"2k lines, 20 insertions",9,28.8877,25.1831
+Plain,0.19.0,1,"2k lines, 100 deletions",1,24.6251,70.7667
+Plain,0.19.0,1,"2k lines, 100 deletions",2,22.3126,50.4667
+Plain,0.19.0,1,"2k lines, 100 deletions",3,20.8206,11.1457
+Plain,0.19.0,1,"2k lines, 100 deletions",4,20.7831,11.0002
+Plain,0.19.0,1,"2k lines, 100 deletions",5,21.4124,11.525
+Plain,0.19.0,1,"2k lines, 100 deletions",6,20.5917,10.9457
+Plain,0.19.0,1,"2k lines, 100 deletions",7,20.7127,11.1707
+Plain,0.19.0,1,"2k lines, 100 deletions",8,20.5834,11.0294
+Plain,0.19.0,1,"2k lines, 100 deletions",9,20.8333,11.1793
+Plain,0.19.0,1,"1k lines, moved block",1,43.3292,43.4415
+Plain,0.19.0,1,"1k lines, moved block",2,41.6793,42.3875
+Plain,0.19.0,1,"1k lines, moved block",3,41.825,42.2543
+Plain,0.19.0,1,"1k lines, moved block",4,41.8042,43.1084
+Plain,0.19.0,1,"1k lines, moved block",5,46.1958,43.5667
+Plain,0.19.0,1,"1k lines, moved block",6,44.2792,41.5251
+Plain,0.19.0,1,"1k lines, moved block",7,38.6876,38.2208
+Plain,0.19.0,1,"1k lines, moved block",8,36.7834,37.3667
+Plain,0.19.0,1,"1k lines, moved block",9,37.8374,37.6877
+Plain,0.19.0,1,"1k lines, ambiguous duplicates",1,78.1083,71.7166
+Plain,0.19.0,1,"1k lines, ambiguous duplicates",2,76.0167,70.4835
+Plain,0.19.0,1,"1k lines, ambiguous duplicates",3,75.2458,74.4875
+Plain,0.19.0,1,"1k lines, ambiguous duplicates",4,74.0456,71.8666
+Plain,0.19.0,1,"1k lines, ambiguous duplicates",5,75.2792,71.5583
+Plain,0.19.0,1,"1k lines, ambiguous duplicates",6,78.2542,74.0501
+Plain,0.19.0,1,"1k lines, ambiguous duplicates",7,79.5501,73.9877
+Plain,0.19.0,1,"1k lines, ambiguous duplicates",8,78.3,73.9544
+Plain,0.19.0,1,"1k lines, ambiguous duplicates",9,79.2084,74.4917
+Plain,0.19.0,1,"2k lines, control characters",1,111.5709,91.1209
+Plain,0.19.0,1,"2k lines, control characters",2,94.4751,70.0708
+Plain,0.19.0,1,"2k lines, control characters",3,91.6874,66.5375
+Plain,0.19.0,1,"2k lines, control characters",4,92.5499,69.5291
+Plain,0.19.0,1,"2k lines, control characters",5,91.3375,67.9709
+Plain,0.19.0,1,"2k lines, control characters",6,89.1584,62.2709
+Plain,0.19.0,1,"2k lines, control characters",7,90.2877,64.5958
+Plain,0.19.0,1,"2k lines, control characters",8,87.3291,62.7082
+Plain,0.19.0,1,"2k lines, control characters",9,87.3,62.4625
+Plain,0.19.0,1,"5k lines, expanded output",1,184.5542,170.325
+Plain,0.19.0,1,"5k lines, expanded output",2,201.8126,186.9291
+Plain,0.19.0,1,"5k lines, expanded output",3,190.5501,169.6584
+Plain,0.19.0,1,"5k lines, expanded output",4,182.4208,168.5083
+Plain,0.19.0,1,"5k lines, expanded output",5,180.8251,166.0043
+Plain,0.19.0,1,"5k lines, expanded output",6,179.1625,164.8413
+Plain,0.19.0,1,"5k lines, expanded output",7,175.6501,162.996
+Plain,0.19.0,1,"5k lines, expanded output",8,176.0624,156.3043
+Plain,0.19.0,1,"5k lines, expanded output",9,179.8208,155.3748
+Plain,0.19.0,1,"5k lines, compact output",1,84.3664,43.9957
+Plain,0.19.0,1,"5k lines, compact output",2,50.2709,40.8333
+Plain,0.19.0,1,"5k lines, compact output",3,50.6918,41.7124
+Plain,0.19.0,1,"5k lines, compact output",4,49.9374,40.3666
+Plain,0.19.0,1,"5k lines, compact output",5,50.9126,41.0126
+Plain,0.19.0,1,"5k lines, compact output",6,49.8833,40.9042
+Plain,0.19.0,1,"5k lines, compact output",7,49.525,40.3334
+Plain,0.19.0,1,"5k lines, compact output",8,50.4708,40.1459
+Plain,0.19.0,1,"5k lines, compact output",9,49.5165,40.3126
+Plain,0.19.0,1,"500 lines, all replaced",1,226.8583,72.1334
+Plain,0.19.0,1,"500 lines, all replaced",2,221.6667,72.9293
+Plain,0.19.0,1,"500 lines, all replaced",3,213.2293,84.2415
+Plain,0.19.0,1,"500 lines, all replaced",4,214.6584,71.6251
+Plain,0.19.0,1,"500 lines, all replaced",5,212.4457,70.1753
+Plain,0.19.0,1,"500 lines, all replaced",6,211.4666,70.1918
+Plain,0.19.0,1,"500 lines, all replaced",7,211.9208,70.4749
+Plain,0.19.0,1,"500 lines, all replaced",8,218.9003,70.6208
+Plain,0.19.0,1,"500 lines, all replaced",9,211.5249,71.0541
+Plain,0.19.0,1,200 nested records,1,261.7791,121.9208
+Plain,0.19.0,1,200 nested records,2,242.2375,117.3083
+Plain,0.19.0,1,200 nested records,3,238.2665,109.2501
+Plain,0.19.0,1,200 nested records,4,215.8499,142.3126
+Plain,0.19.0,1,200 nested records,5,184.6041,101.95
+Plain,0.19.0,1,200 nested records,6,186.8832,104.5708
+Plain,0.19.0,1,200 nested records,7,192.2793,125.8665
+Plain,0.19.0,1,200 nested records,8,190.3042,106.7665
+Plain,0.19.0,1,200 nested records,9,216.0293,133.9417
+Plain,0.19.0,1,Map with 300 entries,1,48.8414,50.625
+Plain,0.19.0,1,Map with 300 entries,2,42.7875,45.5958
+Plain,0.19.0,1,Map with 300 entries,3,30.2582,18.3502
+Plain,0.19.0,1,Map with 300 entries,4,21.8582,12.3293
+Plain,0.19.0,1,Map with 300 entries,5,20.0167,10.5835
+Plain,0.19.0,1,Map with 300 entries,6,21.0125,11.6623
+Plain,0.19.0,1,Map with 300 entries,7,20.0084,10.3751
+Plain,0.19.0,1,Map with 300 entries,8,21.6043,11.3708
+Plain,0.19.0,1,Map with 300 entries,9,20.0336,10.6209
+Plain,0.19.0,1,Set with 300 entries,1,50.1917,36.8795
+Plain,0.19.0,1,Set with 300 entries,2,52.5958,38.8752
+Plain,0.19.0,1,Set with 300 entries,3,43.3417,31.5
+Plain,0.19.0,1,Set with 300 entries,4,36.3457,21.8415
+Plain,0.19.0,1,Set with 300 entries,5,36.2084,21.7624
+Plain,0.19.0,1,Set with 300 entries,6,37.4418,22.6586
+Plain,0.19.0,1,Set with 300 entries,7,36.0042,21.7042
+Plain,0.19.0,1,Set with 300 entries,8,35.9292,23.1458
+Plain,0.19.0,1,Set with 300 entries,9,35.7376,21.7208
+Plain,0.18.0,2,Short assertion,1,0.6625,0.6503
+Plain,0.18.0,2,Short assertion,2,0.4667,0.4462
+Plain,0.18.0,2,Short assertion,3,0.4499,0.4582
+Plain,0.18.0,2,Short assertion,4,0.4542,0.4416
+Plain,0.18.0,2,Short assertion,5,0.4416,0.4459
+Plain,0.18.0,2,Short assertion,6,0.4832,0.7334
+Plain,0.18.0,2,Short assertion,7,0.3668,0.3624
+Plain,0.18.0,2,Short assertion,8,0.3625,0.3667
+Plain,0.18.0,2,Short assertion,9,0.4292,0.4625
+Plain,0.18.0,2,Unicode and emoji,1,7.9875,8.1832
+Plain,0.18.0,2,Unicode and emoji,2,8.9376,8.5332
+Plain,0.18.0,2,Unicode and emoji,3,8.3752,7.7709
+Plain,0.18.0,2,Unicode and emoji,4,8.1708,7.6084
+Plain,0.18.0,2,Unicode and emoji,5,7.275,7.1625
+Plain,0.18.0,2,Unicode and emoji,6,8.5541,9.1543
+Plain,0.18.0,2,Unicode and emoji,7,8.0041,7.6418
+Plain,0.18.0,2,Unicode and emoji,8,8.3416,8.1834
+Plain,0.18.0,2,Unicode and emoji,9,6.8499,6.8914
+Plain,0.18.0,2,"Long string, middle insertion",1,23.1334,21.6624
+Plain,0.18.0,2,"Long string, middle insertion",2,28.6333,15.5583
+Plain,0.18.0,2,"Long string, middle insertion",3,28.4291,31.029
+Plain,0.18.0,2,"Long string, middle insertion",4,34.3249,26.3916
+Plain,0.18.0,2,"Long string, middle insertion",5,25.1916,20.175
+Plain,0.18.0,2,"Long string, middle insertion",6,26.2917,20.3334
+Plain,0.18.0,2,"Long string, middle insertion",7,20.1373,22.3039
+Plain,0.18.0,2,"Long string, middle insertion",8,24.1666,21.2209
+Plain,0.18.0,2,"Long string, middle insertion",9,24.1,22.0291
+Plain,0.18.0,2,"Repeated text, shifted",1,17.0001,16.2208
+Plain,0.18.0,2,"Repeated text, shifted",2,1.2791,1.2875
+Plain,0.18.0,2,"Repeated text, shifted",3,1.4707,1.3624
+Plain,0.18.0,2,"Repeated text, shifted",4,1.3831,1.2956
+Plain,0.18.0,2,"Repeated text, shifted",5,1.4792,1.5082
+Plain,0.18.0,2,"Repeated text, shifted",6,1.3794,1.3
+Plain,0.18.0,2,"Repeated text, shifted",7,1.825,1.9291
+Plain,0.18.0,2,"Repeated text, shifted",8,1.1919,1.2084
+Plain,0.18.0,2,"Repeated text, shifted",9,1.2169,1.1918
+Plain,0.18.0,2,"Small file, 30 lines",1,2.9708,2.675
+Plain,0.18.0,2,"Small file, 30 lines",2,2.696,3.1085
+Plain,0.18.0,2,"Small file, 30 lines",3,2.1833,2.0915
+Plain,0.18.0,2,"Small file, 30 lines",4,1.154,1.3624
+Plain,0.18.0,2,"Small file, 30 lines",5,1.0877,1.1292
+Plain,0.18.0,2,"Small file, 30 lines",6,1.2585,1.1459
+Plain,0.18.0,2,"Small file, 30 lines",7,1.0958,1.1169
+Plain,0.18.0,2,"Small file, 30 lines",8,1.1125,1.125
+Plain,0.18.0,2,"Small file, 30 lines",9,1.1083,1.121
+Plain,0.18.0,2,"2k lines, 20 insertions",1,35.6083,54.0999
+Plain,0.18.0,2,"2k lines, 20 insertions",2,35.0207,44.7791
+Plain,0.18.0,2,"2k lines, 20 insertions",3,32.3543,30.8959
+Plain,0.18.0,2,"2k lines, 20 insertions",4,28.1874,41.6374
+Plain,0.18.0,2,"2k lines, 20 insertions",5,43.0001,26.4083
+Plain,0.18.0,2,"2k lines, 20 insertions",6,27.0543,29.2499
+Plain,0.18.0,2,"2k lines, 20 insertions",7,35.6417,28.8916
+Plain,0.18.0,2,"2k lines, 20 insertions",8,36.7668,25.45
+Plain,0.18.0,2,"2k lines, 20 insertions",9,35.3083,32.2502
+Plain,0.18.0,2,"2k lines, 100 deletions",1,25.5126,68.6251
+Plain,0.18.0,2,"2k lines, 100 deletions",2,23.9417,52.1044
+Plain,0.18.0,2,"2k lines, 100 deletions",3,21.429,11.7209
+Plain,0.18.0,2,"2k lines, 100 deletions",4,21.2082,11.4417
+Plain,0.18.0,2,"2k lines, 100 deletions",5,20.5419,10.9916
+Plain,0.18.0,2,"2k lines, 100 deletions",6,21.3708,11.5042
+Plain,0.18.0,2,"2k lines, 100 deletions",7,21.125,11.175
+Plain,0.18.0,2,"2k lines, 100 deletions",8,21.2417,11.354
+Plain,0.18.0,2,"2k lines, 100 deletions",9,20.6668,10.9165
+Plain,0.18.0,2,"1k lines, moved block",1,44.1376,46.5998
+Plain,0.18.0,2,"1k lines, moved block",2,41.7291,42.7668
+Plain,0.18.0,2,"1k lines, moved block",3,41.4792,42.2916
+Plain,0.18.0,2,"1k lines, moved block",4,44.1875,47.1335
+Plain,0.18.0,2,"1k lines, moved block",5,42.5335,43.5165
+Plain,0.18.0,2,"1k lines, moved block",6,40.3669,41.7208
+Plain,0.18.0,2,"1k lines, moved block",7,36.6166,37.6582
+Plain,0.18.0,2,"1k lines, moved block",8,36.5291,37.3043
+Plain,0.18.0,2,"1k lines, moved block",9,39.5916,38.1251
+Plain,0.18.0,2,"1k lines, ambiguous duplicates",1,78.2124,74.9044
+Plain,0.18.0,2,"1k lines, ambiguous duplicates",2,78.4332,71.3542
+Plain,0.18.0,2,"1k lines, ambiguous duplicates",3,73.046,67.7499
+Plain,0.18.0,2,"1k lines, ambiguous duplicates",4,105.3834,69.2875
+Plain,0.18.0,2,"1k lines, ambiguous duplicates",5,76.3666,72.6375
+Plain,0.18.0,2,"1k lines, ambiguous duplicates",6,77.0625,71.0916
+Plain,0.18.0,2,"1k lines, ambiguous duplicates",7,78.9167,72.0458
+Plain,0.18.0,2,"1k lines, ambiguous duplicates",8,80.5833,70.9998
+Plain,0.18.0,2,"1k lines, ambiguous duplicates",9,76.4998,75.6084
+Plain,0.18.0,2,"2k lines, control characters",1,109.7001,87.0583
+Plain,0.18.0,2,"2k lines, control characters",2,95.1459,69.675
+Plain,0.18.0,2,"2k lines, control characters",3,90.6668,66.4835
+Plain,0.18.0,2,"2k lines, control characters",4,92.9875,67.9708
+Plain,0.18.0,2,"2k lines, control characters",5,90.8628,67.7459
+Plain,0.18.0,2,"2k lines, control characters",6,89.225,62.0666
+Plain,0.18.0,2,"2k lines, control characters",7,89.5001,62.4248
+Plain,0.18.0,2,"2k lines, control characters",8,88.6625,63.175
+Plain,0.18.0,2,"2k lines, control characters",9,87.654,61.8873
+Plain,0.18.0,2,"5k lines, expanded output",1,183.5791,165.8334
+Plain,0.18.0,2,"5k lines, expanded output",2,202.2626,178.771
+Plain,0.18.0,2,"5k lines, expanded output",3,194.3168,176.0459
+Plain,0.18.0,2,"5k lines, expanded output",4,178.6915,159.5375
+Plain,0.18.0,2,"5k lines, expanded output",5,176.9875,163.9042
+Plain,0.18.0,2,"5k lines, expanded output",6,184.8206,164.8125
+Plain,0.18.0,2,"5k lines, expanded output",7,178.9,160.2043
+Plain,0.18.0,2,"5k lines, expanded output",8,174.5332,153.9918
+Plain,0.18.0,2,"5k lines, expanded output",9,176.7334,157.5584
+Plain,0.18.0,2,"5k lines, compact output",1,51.4125,41.1292
+Plain,0.18.0,2,"5k lines, compact output",2,50.6127,40.1834
+Plain,0.18.0,2,"5k lines, compact output",3,87.5042,40.2083
+Plain,0.18.0,2,"5k lines, compact output",4,50.9459,40.8917
+Plain,0.18.0,2,"5k lines, compact output",5,49.4709,42.2997
+Plain,0.18.0,2,"5k lines, compact output",6,50.6625,41.1542
+Plain,0.18.0,2,"5k lines, compact output",7,49.896,40.0706
+Plain,0.18.0,2,"5k lines, compact output",8,49.5915,41.6918
+Plain,0.18.0,2,"5k lines, compact output",9,50.154,40.1912
+Plain,0.18.0,2,"500 lines, all replaced",1,221.2665,77.696
+Plain,0.18.0,2,"500 lines, all replaced",2,217.6958,74.7915
+Plain,0.18.0,2,"500 lines, all replaced",3,215.275,71.5207
+Plain,0.18.0,2,"500 lines, all replaced",4,212.3709,72.0916
+Plain,0.18.0,2,"500 lines, all replaced",5,212.6832,71.3629
+Plain,0.18.0,2,"500 lines, all replaced",6,210.3583,72.2293
+Plain,0.18.0,2,"500 lines, all replaced",7,213.7419,71.7917
+Plain,0.18.0,2,"500 lines, all replaced",8,216.65,76.1501
+Plain,0.18.0,2,"500 lines, all replaced",9,225.379,72.4334
+Plain,0.18.0,2,200 nested records,1,269.7456,124.9126
+Plain,0.18.0,2,200 nested records,2,237.6499,116.7168
+Plain,0.18.0,2,200 nested records,3,264.3791,117.0998
+Plain,0.18.0,2,200 nested records,4,186.7915,144.3169
+Plain,0.18.0,2,200 nested records,5,183.9625,100.85
+Plain,0.18.0,2,200 nested records,6,184.3958,117.0333
+Plain,0.18.0,2,200 nested records,7,192.8211,107.9458
+Plain,0.18.0,2,200 nested records,8,191.1458,107.5293
+Plain,0.18.0,2,200 nested records,9,206.6916,133.0542
+Plain,0.18.0,2,Map with 300 entries,1,45.9041,42.3123
+Plain,0.18.0,2,Map with 300 entries,2,43.2791,35.8749
+Plain,0.18.0,2,Map with 300 entries,3,29.0999,20.5375
+Plain,0.18.0,2,Map with 300 entries,4,22.0001,12.5749
+Plain,0.18.0,2,Map with 300 entries,5,20.5124,10.4416
+Plain,0.18.0,2,Map with 300 entries,6,21.0959,11.5959
+Plain,0.18.0,2,Map with 300 entries,7,20.0458,10.4291
+Plain,0.18.0,2,Map with 300 entries,8,22.7209,12.0167
+Plain,0.18.0,2,Map with 300 entries,9,20.3958,10.596
+Plain,0.18.0,2,Set with 300 entries,1,50.6167,37.0332
+Plain,0.18.0,2,Set with 300 entries,2,52.921,38.954
+Plain,0.18.0,2,Set with 300 entries,3,39.871,34.8627
+Plain,0.18.0,2,Set with 300 entries,4,35.9748,22.0542
+Plain,0.18.0,2,Set with 300 entries,5,35.9877,22.021
+Plain,0.18.0,2,Set with 300 entries,6,37.4502,23.1958
+Plain,0.18.0,2,Set with 300 entries,7,35.8248,22.0502
+Plain,0.18.0,2,Set with 300 entries,8,35.6249,22.0834
+Plain,0.18.0,2,Set with 300 entries,9,36.4333,23.5668
+Plain,0.19.0,2,Short assertion,1,0.6917,0.7248
+Plain,0.19.0,2,Short assertion,2,0.4583,0.4916
+Plain,0.19.0,2,Short assertion,3,0.4541,0.4789
+Plain,0.19.0,2,Short assertion,4,0.4624,0.4794
+Plain,0.19.0,2,Short assertion,5,0.4623,0.4667
+Plain,0.19.0,2,Short assertion,6,0.5665,0.6707
+Plain,0.19.0,2,Short assertion,7,0.3917,0.4374
+Plain,0.19.0,2,Short assertion,8,0.3917,0.3709
+Plain,0.19.0,2,Short assertion,9,0.4665,0.4375
+Plain,0.19.0,2,Unicode and emoji,1,8.3083,8.1623
+Plain,0.19.0,2,Unicode and emoji,2,8.85,8.9873
+Plain,0.19.0,2,Unicode and emoji,3,7.7834,8.8957
+Plain,0.19.0,2,Unicode and emoji,4,18.9209,7.1957
+Plain,0.19.0,2,Unicode and emoji,5,7.4001,7.175
+Plain,0.19.0,2,Unicode and emoji,6,8.4583,7.9085
+Plain,0.19.0,2,Unicode and emoji,7,10.6501,7.5459
+Plain,0.19.0,2,Unicode and emoji,8,9.6875,9.2415
+Plain,0.19.0,2,Unicode and emoji,9,6.6666,6.5918
+Plain,0.19.0,2,"Long string, middle insertion",1,28.4836,21.7291
+Plain,0.19.0,2,"Long string, middle insertion",2,25.9127,15.3417
+Plain,0.19.0,2,"Long string, middle insertion",3,32.0584,27.0208
+Plain,0.19.0,2,"Long string, middle insertion",4,28.9292,26.5583
+Plain,0.19.0,2,"Long string, middle insertion",5,27.1084,19.2502
+Plain,0.19.0,2,"Long string, middle insertion",6,23.0293,23.4168
+Plain,0.19.0,2,"Long string, middle insertion",7,23.8836,18.3583
+Plain,0.19.0,2,"Long string, middle insertion",8,20.5542,17.9627
+Plain,0.19.0,2,"Long string, middle insertion",9,22.6041,18.0416
+Plain,0.19.0,2,"Repeated text, shifted",1,16.1209,17.1582
+Plain,0.19.0,2,"Repeated text, shifted",2,1.3002,1.2999
+Plain,0.19.0,2,"Repeated text, shifted",3,1.3582,1.3419
+Plain,0.19.0,2,"Repeated text, shifted",4,1.45,1.3624
+Plain,0.19.0,2,"Repeated text, shifted",5,1.4626,1.3081
+Plain,0.19.0,2,"Repeated text, shifted",6,1.3083,1.2875
+Plain,0.19.0,2,"Repeated text, shifted",7,1.8625,1.7624
+Plain,0.19.0,2,"Repeated text, shifted",8,1.2251,1.2041
+Plain,0.19.0,2,"Repeated text, shifted",9,1.2044,1.1875
+Plain,0.19.0,2,"Small file, 30 lines",1,2.5833,2.7042
+Plain,0.19.0,2,"Small file, 30 lines",2,2.8167,3.0791
+Plain,0.19.0,2,"Small file, 30 lines",3,2.2207,2.2418
+Plain,0.19.0,2,"Small file, 30 lines",4,1.1582,1.1501
+Plain,0.19.0,2,"Small file, 30 lines",5,1.1166,1.0958
+Plain,0.19.0,2,"Small file, 30 lines",6,1.0959,1.0915
+Plain,0.19.0,2,"Small file, 30 lines",7,1.2498,1.1124
+Plain,0.19.0,2,"Small file, 30 lines",8,1.0958,1.1081
+Plain,0.19.0,2,"Small file, 30 lines",9,1.1749,1.3333
+Plain,0.19.0,2,"2k lines, 20 insertions",1,36.8626,55.9877
+Plain,0.19.0,2,"2k lines, 20 insertions",2,36.0749,48.1543
+Plain,0.19.0,2,"2k lines, 20 insertions",3,32.6834,30.9415
+Plain,0.19.0,2,"2k lines, 20 insertions",4,29.8708,26.2875
+Plain,0.19.0,2,"2k lines, 20 insertions",5,27.2457,37.6209
+Plain,0.19.0,2,"2k lines, 20 insertions",6,31.8209,29.3415
+Plain,0.19.0,2,"2k lines, 20 insertions",7,33.5292,31.4541
+Plain,0.19.0,2,"2k lines, 20 insertions",8,27.4294,25.6124
+Plain,0.19.0,2,"2k lines, 20 insertions",9,29.8709,26.0583
+Plain,0.19.0,2,"2k lines, 100 deletions",1,24.6373,70.6625
+Plain,0.19.0,2,"2k lines, 100 deletions",2,22.0875,55.6916
+Plain,0.19.0,2,"2k lines, 100 deletions",3,20.746,11.1125
+Plain,0.19.0,2,"2k lines, 100 deletions",4,20.8876,11.1083
+Plain,0.19.0,2,"2k lines, 100 deletions",5,20.575,11.0207
+Plain,0.19.0,2,"2k lines, 100 deletions",6,21.0168,11.6125
+Plain,0.19.0,2,"2k lines, 100 deletions",7,20.8126,11.0584
+Plain,0.19.0,2,"2k lines, 100 deletions",8,20.6417,11.421
+Plain,0.19.0,2,"2k lines, 100 deletions",9,21.2665,11.1584
+Plain,0.19.0,2,"1k lines, moved block",1,42.7958,42.9126
+Plain,0.19.0,2,"1k lines, moved block",2,42.7209,43.1124
+Plain,0.19.0,2,"1k lines, moved block",3,41.4001,41.9998
+Plain,0.19.0,2,"1k lines, moved block",4,41.8749,43.5751
+Plain,0.19.0,2,"1k lines, moved block",5,42.9876,43.9875
+Plain,0.19.0,2,"1k lines, moved block",6,41.3541,42.825
+Plain,0.19.0,2,"1k lines, moved block",7,37.2457,37.225
+Plain,0.19.0,2,"1k lines, moved block",8,36.8165,37.4249
+Plain,0.19.0,2,"1k lines, moved block",9,38.0585,37.825
+Plain,0.19.0,2,"1k lines, ambiguous duplicates",1,76.0751,71.5876
+Plain,0.19.0,2,"1k lines, ambiguous duplicates",2,75.354,85.8834
+Plain,0.19.0,2,"1k lines, ambiguous duplicates",3,74.3375,69.0457
+Plain,0.19.0,2,"1k lines, ambiguous duplicates",4,77.2375,73.1417
+Plain,0.19.0,2,"1k lines, ambiguous duplicates",5,74.5831,70.6333
+Plain,0.19.0,2,"1k lines, ambiguous duplicates",6,76.1043,72.4251
+Plain,0.19.0,2,"1k lines, ambiguous duplicates",7,98.95,74.05
+Plain,0.19.0,2,"1k lines, ambiguous duplicates",8,76.3418,72.6543
+Plain,0.19.0,2,"1k lines, ambiguous duplicates",9,77.7958,72.9291
+Plain,0.19.0,2,"2k lines, control characters",1,109.7961,89.029
+Plain,0.19.0,2,"2k lines, control characters",2,93.9123,70.2667
+Plain,0.19.0,2,"2k lines, control characters",3,91.175,67.1125
+Plain,0.19.0,2,"2k lines, control characters",4,91.5999,66.7708
+Plain,0.19.0,2,"2k lines, control characters",5,90.5625,67.2085
+Plain,0.19.0,2,"2k lines, control characters",6,89.5916,62.7458
+Plain,0.19.0,2,"2k lines, control characters",7,88.8,61.7627
+Plain,0.19.0,2,"2k lines, control characters",8,90.5625,65.7042
+Plain,0.19.0,2,"2k lines, control characters",9,88.9166,62.6666
+Plain,0.19.0,2,"5k lines, expanded output",1,178.0916,166.7916
+Plain,0.19.0,2,"5k lines, expanded output",2,197.929,180.4957
+Plain,0.19.0,2,"5k lines, expanded output",3,190.7001,180.9624
+Plain,0.19.0,2,"5k lines, expanded output",4,178.8959,161.4501
+Plain,0.19.0,2,"5k lines, expanded output",5,183.1247,161.079
+Plain,0.19.0,2,"5k lines, expanded output",6,180.9667,159.6
+Plain,0.19.0,2,"5k lines, expanded output",7,171.3875,159.8708
+Plain,0.19.0,2,"5k lines, expanded output",8,174.7083,157.6874
+Plain,0.19.0,2,"5k lines, expanded output",9,178.1417,157.5458
+Plain,0.19.0,2,"5k lines, compact output",1,50.4042,44.9125
+Plain,0.19.0,2,"5k lines, compact output",2,49.8792,40.1416
+Plain,0.19.0,2,"5k lines, compact output",3,49.6251,73.1248
+Plain,0.19.0,2,"5k lines, compact output",4,50.008,42.6873
+Plain,0.19.0,2,"5k lines, compact output",5,49.3916,40.2001
+Plain,0.19.0,2,"5k lines, compact output",6,49.5959,40.3209
+Plain,0.19.0,2,"5k lines, compact output",7,49.7291,40.1542
+Plain,0.19.0,2,"5k lines, compact output",8,50.225,40.104
+Plain,0.19.0,2,"5k lines, compact output",9,49.7667,73.8335
+Plain,0.19.0,2,"500 lines, all replaced",1,256.8043,73.5499
+Plain,0.19.0,2,"500 lines, all replaced",2,220.2957,74.0374
+Plain,0.19.0,2,"500 lines, all replaced",3,215.4206,72.7917
+Plain,0.19.0,2,"500 lines, all replaced",4,212.2873,71.2292
+Plain,0.19.0,2,"500 lines, all replaced",5,213.5916,72.2543
+Plain,0.19.0,2,"500 lines, all replaced",6,214.1002,71.7249
+Plain,0.19.0,2,"500 lines, all replaced",7,213.4376,71.4167
+Plain,0.19.0,2,"500 lines, all replaced",8,213.8249,72.2501
+Plain,0.19.0,2,"500 lines, all replaced",9,213.0292,71.4291
+Plain,0.19.0,2,200 nested records,1,247.1125,138.3082
+Plain,0.19.0,2,200 nested records,2,237.0083,113.2793
+Plain,0.19.0,2,200 nested records,3,265.1378,109.7459
+Plain,0.19.0,2,200 nested records,4,187.3873,128.0958
+Plain,0.19.0,2,200 nested records,5,182.6709,118.475
+Plain,0.19.0,2,200 nested records,6,184.3375,118.3791
+Plain,0.19.0,2,200 nested records,7,185.8752,104.95
+Plain,0.19.0,2,200 nested records,8,186.7705,107.2415
+Plain,0.19.0,2,200 nested records,9,201.4749,108.9625
+Plain,0.19.0,2,Map with 300 entries,1,48.1417,50.7252
+Plain,0.19.0,2,Map with 300 entries,2,43.6085,45.0959
+Plain,0.19.0,2,Map with 300 entries,3,30.1334,19.5168
+Plain,0.19.0,2,Map with 300 entries,4,21.1749,12.0668
+Plain,0.19.0,2,Map with 300 entries,5,20.2791,10.6666
+Plain,0.19.0,2,Map with 300 entries,6,20.3874,11.3376
+Plain,0.19.0,2,Map with 300 entries,7,20.1749,10.6333
+Plain,0.19.0,2,Map with 300 entries,8,22.396,12.8457
+Plain,0.19.0,2,Map with 300 entries,9,20.3207,10.5293
+Plain,0.19.0,2,Set with 300 entries,1,50.7002,41.0999
+Plain,0.19.0,2,Set with 300 entries,2,52.9541,40.275
+Plain,0.19.0,2,Set with 300 entries,3,44.825,31.4126
+Plain,0.19.0,2,Set with 300 entries,4,36.1126,21.8584
+Plain,0.19.0,2,Set with 300 entries,5,36.2832,23.0874
+Plain,0.19.0,2,Set with 300 entries,6,38.7875,24.3043
+Plain,0.19.0,2,Set with 300 entries,7,36.146,21.8748
+Plain,0.19.0,2,Set with 300 entries,8,36.0873,21.9376
+Plain,0.19.0,2,Set with 300 entries,9,36.3583,23.1123
+Plain,0.18.0,3,Short assertion,1,0.7,0.6623
+Plain,0.18.0,3,Short assertion,2,0.479,0.45
+Plain,0.18.0,3,Short assertion,3,0.4666,0.4541
+Plain,0.18.0,3,Short assertion,4,0.4542,0.4583
+Plain,0.18.0,3,Short assertion,5,0.4373,0.4542
+Plain,0.18.0,3,Short assertion,6,0.7248,0.4958
+Plain,0.18.0,3,Short assertion,7,0.3792,0.3957
+Plain,0.18.0,3,Short assertion,8,0.3626,0.3791
+Plain,0.18.0,3,Short assertion,9,0.425,0.4792
+Plain,0.18.0,3,Unicode and emoji,1,7.9251,7.9083
+Plain,0.18.0,3,Unicode and emoji,2,10.0292,8.5708
+Plain,0.18.0,3,Unicode and emoji,3,7.954,7.8917
+Plain,0.18.0,3,Unicode and emoji,4,7.8334,7.6833
+Plain,0.18.0,3,Unicode and emoji,5,7.0833,6.9915
+Plain,0.18.0,3,Unicode and emoji,6,8.4128,8.75
+Plain,0.18.0,3,Unicode and emoji,7,7.9666,7.5833
+Plain,0.18.0,3,Unicode and emoji,8,8.1666,8.2291
+Plain,0.18.0,3,Unicode and emoji,9,6.8625,6.8667
+Plain,0.18.0,3,"Long string, middle insertion",1,22.7208,21.7542
+Plain,0.18.0,3,"Long string, middle insertion",2,27.5832,15.7706
+Plain,0.18.0,3,"Long string, middle insertion",3,28.3834,28.2416
+Plain,0.18.0,3,"Long string, middle insertion",4,35.8708,25.6916
+Plain,0.18.0,3,"Long string, middle insertion",5,25.0584,21.9
+Plain,0.18.0,3,"Long string, middle insertion",6,28.0711,21.9333
+Plain,0.18.0,3,"Long string, middle insertion",7,23.2542,25.4
+Plain,0.18.0,3,"Long string, middle insertion",8,25.3376,21.7458
+Plain,0.18.0,3,"Long string, middle insertion",9,26.3708,20.0001
+Plain,0.18.0,3,"Repeated text, shifted",1,17.1959,16.0458
+Plain,0.18.0,3,"Repeated text, shifted",2,1.2998,1.2707
+Plain,0.18.0,3,"Repeated text, shifted",3,1.4334,1.4375
+Plain,0.18.0,3,"Repeated text, shifted",4,1.2876,1.3083
+Plain,0.18.0,3,"Repeated text, shifted",5,1.3164,1.4958
+Plain,0.18.0,3,"Repeated text, shifted",6,1.2417,1.2874
+Plain,0.18.0,3,"Repeated text, shifted",7,1.8209,3.1541
+Plain,0.18.0,3,"Repeated text, shifted",8,1.1957,1.2206
+Plain,0.18.0,3,"Repeated text, shifted",9,1.2041,1.2123
+Plain,0.18.0,3,"Small file, 30 lines",1,3.1166,2.6958
+Plain,0.18.0,3,"Small file, 30 lines",2,2.7624,3.1666
+Plain,0.18.0,3,"Small file, 30 lines",3,2.2041,2.325
+Plain,0.18.0,3,"Small file, 30 lines",4,1.1416,1.3542
+Plain,0.18.0,3,"Small file, 30 lines",5,1.1209,1.1582
+Plain,0.18.0,3,"Small file, 30 lines",6,1.2373,1.1708
+Plain,0.18.0,3,"Small file, 30 lines",7,1.1208,1.121
+Plain,0.18.0,3,"Small file, 30 lines",8,1.1209,1.1583
+Plain,0.18.0,3,"Small file, 30 lines",9,1.1126,1.1374
+Plain,0.18.0,3,"2k lines, 20 insertions",1,47.9252,53.25
+Plain,0.18.0,3,"2k lines, 20 insertions",2,35.1457,45.8541
+Plain,0.18.0,3,"2k lines, 20 insertions",3,32.0334,42.4374
+Plain,0.18.0,3,"2k lines, 20 insertions",4,28.1124,26.825
+Plain,0.18.0,3,"2k lines, 20 insertions",5,27.2291,23.4585
+Plain,0.18.0,3,"2k lines, 20 insertions",6,28.9959,27.3209
+Plain,0.18.0,3,"2k lines, 20 insertions",7,31.9583,26.4499
+Plain,0.18.0,3,"2k lines, 20 insertions",8,33.0331,28.3667
+Plain,0.18.0,3,"2k lines, 20 insertions",9,28.5333,24.5751
+Plain,0.18.0,3,"2k lines, 100 deletions",1,25.3872,67.7751
+Plain,0.18.0,3,"2k lines, 100 deletions",2,23.5331,49.5415
+Plain,0.18.0,3,"2k lines, 100 deletions",3,20.9708,13.5918
+Plain,0.18.0,3,"2k lines, 100 deletions",4,20.5126,11.0624
+Plain,0.18.0,3,"2k lines, 100 deletions",5,20.7292,11.2791
+Plain,0.18.0,3,"2k lines, 100 deletions",6,20.5332,12.3042
+Plain,0.18.0,3,"2k lines, 100 deletions",7,21.7917,11.4124
+Plain,0.18.0,3,"2k lines, 100 deletions",8,20.7584,11.1458
+Plain,0.18.0,3,"2k lines, 100 deletions",9,20.6458,11.0748
+Plain,0.18.0,3,"1k lines, moved block",1,44.7168,45.4835
+Plain,0.18.0,3,"1k lines, moved block",2,41.8123,42.296
+Plain,0.18.0,3,"1k lines, moved block",3,42.6292,43.2501
+Plain,0.18.0,3,"1k lines, moved block",4,42.1749,44.7584
+Plain,0.18.0,3,"1k lines, moved block",5,42.6584,45.1583
+Plain,0.18.0,3,"1k lines, moved block",6,40.9206,42.1124
+Plain,0.18.0,3,"1k lines, moved block",7,37.2125,38.7166
+Plain,0.18.0,3,"1k lines, moved block",8,36.6499,37.525
+Plain,0.18.0,3,"1k lines, moved block",9,38.0334,38.2542
+Plain,0.18.0,3,"1k lines, ambiguous duplicates",1,78.0668,75.3042
+Plain,0.18.0,3,"1k lines, ambiguous duplicates",2,79.0751,72.3584
+Plain,0.18.0,3,"1k lines, ambiguous duplicates",3,80.1707,71.6
+Plain,0.18.0,3,"1k lines, ambiguous duplicates",4,79.3543,70.8085
+Plain,0.18.0,3,"1k lines, ambiguous duplicates",5,74.5834,70.4
+Plain,0.18.0,3,"1k lines, ambiguous duplicates",6,77.1876,76.204
+Plain,0.18.0,3,"1k lines, ambiguous duplicates",7,77.6501,73.0041
+Plain,0.18.0,3,"1k lines, ambiguous duplicates",8,76.6876,71.4707
+Plain,0.18.0,3,"1k lines, ambiguous duplicates",9,77.8167,92.0751
+Plain,0.18.0,3,"2k lines, control characters",1,107.3041,86.8331
+Plain,0.18.0,3,"2k lines, control characters",2,95.2374,71.129
+Plain,0.18.0,3,"2k lines, control characters",3,90.8626,66.6125
+Plain,0.18.0,3,"2k lines, control characters",4,91.854,67.9416
+Plain,0.18.0,3,"2k lines, control characters",5,94.2042,65.9499
+Plain,0.18.0,3,"2k lines, control characters",6,88.7291,62.4083
+Plain,0.18.0,3,"2k lines, control characters",7,90.0166,63.3291
+Plain,0.18.0,3,"2k lines, control characters",8,87.4417,62.2624
+Plain,0.18.0,3,"2k lines, control characters",9,88.7542,64.0291
+Plain,0.18.0,3,"5k lines, expanded output",1,188.0833,170.2456
+Plain,0.18.0,3,"5k lines, expanded output",2,177.6,157.1667
+Plain,0.18.0,3,"5k lines, expanded output",3,195.4045,180.7749
+Plain,0.18.0,3,"5k lines, expanded output",4,191.1,175.358
+Plain,0.18.0,3,"5k lines, expanded output",5,182.5626,165.3125
+Plain,0.18.0,3,"5k lines, expanded output",6,180.4247,160.0081
+Plain,0.18.0,3,"5k lines, expanded output",7,182.979,165.5376
+Plain,0.18.0,3,"5k lines, expanded output",8,175.5206,154.3918
+Plain,0.18.0,3,"5k lines, expanded output",9,178.5083,159.3253
+Plain,0.18.0,3,"5k lines, compact output",1,49.9417,40.479
+Plain,0.18.0,3,"5k lines, compact output",2,50.1375,41.5792
+Plain,0.18.0,3,"5k lines, compact output",3,50.7499,40.1833
+Plain,0.18.0,3,"5k lines, compact output",4,83.0085,40.0665
+Plain,0.18.0,3,"5k lines, compact output",5,49.6793,40.0417
+Plain,0.18.0,3,"5k lines, compact output",6,50.071,41.0541
+Plain,0.18.0,3,"5k lines, compact output",7,49.7709,40.5376
+Plain,0.18.0,3,"5k lines, compact output",8,49.7918,40.175
+Plain,0.18.0,3,"5k lines, compact output",9,84.375,41.7501
+Plain,0.18.0,3,"500 lines, all replaced",1,223.3208,76.121
+Plain,0.18.0,3,"500 lines, all replaced",2,222.5377,76.8539
+Plain,0.18.0,3,"500 lines, all replaced",3,212.8834,73.3792
+Plain,0.18.0,3,"500 lines, all replaced",4,213.375,72.9334
+Plain,0.18.0,3,"500 lines, all replaced",5,211.95,72.2751
+Plain,0.18.0,3,"500 lines, all replaced",6,214.1169,74.6581
+Plain,0.18.0,3,"500 lines, all replaced",7,211.8165,72.1705
+Plain,0.18.0,3,"500 lines, all replaced",8,220.0334,73.7167
+Plain,0.18.0,3,"500 lines, all replaced",9,213.1457,73.8624
+Plain,0.18.0,3,200 nested records,1,245.0918,120.7666
+Plain,0.18.0,3,200 nested records,2,235.7541,118.2001
+Plain,0.18.0,3,200 nested records,3,253.0082,115.5209
+Plain,0.18.0,3,200 nested records,4,195.0621,153.8459
+Plain,0.18.0,3,200 nested records,5,185.5708,118.4166
+Plain,0.18.0,3,200 nested records,6,183.1249,103.1874
+Plain,0.18.0,3,200 nested records,7,185.0667,102.3792
+Plain,0.18.0,3,200 nested records,8,204.1709,106.4458
+Plain,0.18.0,3,200 nested records,9,187.3043,106.6082
+Plain,0.18.0,3,Map with 300 entries,1,46.2832,46.0043
+Plain,0.18.0,3,Map with 300 entries,2,44.8751,35.646
+Plain,0.18.0,3,Map with 300 entries,3,29.7459,20.6837
+Plain,0.18.0,3,Map with 300 entries,4,22.1127,11.1876
+Plain,0.18.0,3,Map with 300 entries,5,21.2501,11.4377
+Plain,0.18.0,3,Map with 300 entries,6,21.4038,11.6666
+Plain,0.18.0,3,Map with 300 entries,7,20.1042,10.4458
+Plain,0.18.0,3,Map with 300 entries,8,20.6875,11.3125
+Plain,0.18.0,3,Map with 300 entries,9,20.0791,10.4417
+Plain,0.18.0,3,Set with 300 entries,1,50.6625,41.9375
+Plain,0.18.0,3,Set with 300 entries,2,52.8291,39.3124
+Plain,0.18.0,3,Set with 300 entries,3,39.1999,30.4249
+Plain,0.18.0,3,Set with 300 entries,4,36.0083,21.7624
+Plain,0.18.0,3,Set with 300 entries,5,36.1164,21.9043
+Plain,0.18.0,3,Set with 300 entries,6,37.8958,22.6876
+Plain,0.18.0,3,Set with 300 entries,7,35.9584,21.7209
+Plain,0.18.0,3,Set with 300 entries,8,35.854,21.7625
+Plain,0.18.0,3,Set with 300 entries,9,39.2082,23.5082
+Plain,0.19.0,3,Short assertion,1,0.6915,0.7292
+Plain,0.19.0,3,Short assertion,2,0.4957,0.479
+Plain,0.19.0,3,Short assertion,3,0.4791,0.4667
+Plain,0.19.0,3,Short assertion,4,0.4875,0.4461
+Plain,0.19.0,3,Short assertion,5,0.4753,0.4544
+Plain,0.19.0,3,Short assertion,6,0.4831,0.5499
+Plain,0.19.0,3,Short assertion,7,0.3916,0.3793
+Plain,0.19.0,3,Short assertion,8,0.3833,0.3584
+Plain,0.19.0,3,Short assertion,9,0.4709,0.4457
+Plain,0.19.0,3,Unicode and emoji,1,9.3291,8.4542
+Plain,0.19.0,3,Unicode and emoji,2,11.0292,9.4418
+Plain,0.19.0,3,Unicode and emoji,3,7.3209,7.2959
+Plain,0.19.0,3,Unicode and emoji,4,8.0083,9.4708
+Plain,0.19.0,3,Unicode and emoji,5,7.4751,7.4956
+Plain,0.19.0,3,Unicode and emoji,6,9.1875,8.1126
+Plain,0.19.0,3,Unicode and emoji,7,7.1706,7.1791
+Plain,0.19.0,3,Unicode and emoji,8,7.7416,8.0792
+Plain,0.19.0,3,Unicode and emoji,9,6.9749,6.7
+Plain,0.19.0,3,"Long string, middle insertion",1,35.5999,18.3249
+Plain,0.19.0,3,"Long string, middle insertion",2,30.396,29.2084
+Plain,0.19.0,3,"Long string, middle insertion",3,33.2835,26.8999
+Plain,0.19.0,3,"Long string, middle insertion",4,24.3375,20.2042
+Plain,0.19.0,3,"Long string, middle insertion",5,26.6082,19.046
+Plain,0.19.0,3,"Long string, middle insertion",6,23.8377,21.8793
+Plain,0.19.0,3,"Long string, middle insertion",7,23.1958,18.5332
+Plain,0.19.0,3,"Long string, middle insertion",8,19.9375,17.7792
+Plain,0.19.0,3,"Long string, middle insertion",9,23.3374,18.3417
+Plain,0.19.0,3,"Repeated text, shifted",1,16.821,17.85
+Plain,0.19.0,3,"Repeated text, shifted",2,1.3626,1.2752
+Plain,0.19.0,3,"Repeated text, shifted",3,1.4039,1.3499
+Plain,0.19.0,3,"Repeated text, shifted",4,1.3082,2.6708
+Plain,0.19.0,3,"Repeated text, shifted",5,1.4918,1.5959
+Plain,0.19.0,3,"Repeated text, shifted",6,1.3166,2.5794
+Plain,0.19.0,3,"Repeated text, shifted",7,2.1833,2.95
+Plain,0.19.0,3,"Repeated text, shifted",8,1.2418,1.704
+Plain,0.19.0,3,"Repeated text, shifted",9,1.4085,1.2044
+Plain,0.19.0,3,"Small file, 30 lines",1,3.0874,3.0251
+Plain,0.19.0,3,"Small file, 30 lines",2,2.8125,3.054
+Plain,0.19.0,3,"Small file, 30 lines",3,2.5124,2.0417
+Plain,0.19.0,3,"Small file, 30 lines",4,1.1998,1.1417
+Plain,0.19.0,3,"Small file, 30 lines",5,1.1626,1.1165
+Plain,0.19.0,3,"Small file, 30 lines",6,1.1417,1.3001
+Plain,0.19.0,3,"Small file, 30 lines",7,1.1375,1.1083
+Plain,0.19.0,3,"Small file, 30 lines",8,1.1332,1.1085
+Plain,0.19.0,3,"Small file, 30 lines",9,1.1291,1.1083
+Plain,0.19.0,3,"2k lines, 20 insertions",1,49.871,53.2125
+Plain,0.19.0,3,"2k lines, 20 insertions",2,34.1583,44.6375
+Plain,0.19.0,3,"2k lines, 20 insertions",3,32.1959,30.3
+Plain,0.19.0,3,"2k lines, 20 insertions",4,28.3333,27.2166
+Plain,0.19.0,3,"2k lines, 20 insertions",5,36.9042,29.3792
+Plain,0.19.0,3,"2k lines, 20 insertions",6,30.2376,28.2291
+Plain,0.19.0,3,"2k lines, 20 insertions",7,29.9833,25.0625
+Plain,0.19.0,3,"2k lines, 20 insertions",8,28.9791,24.7127
+Plain,0.19.0,3,"2k lines, 20 insertions",9,28.1041,24.7832
+Plain,0.19.0,3,"2k lines, 100 deletions",1,24.1959,77.7998
+Plain,0.19.0,3,"2k lines, 100 deletions",2,22.2668,55.625
+Plain,0.19.0,3,"2k lines, 100 deletions",3,22.7293,11.1959
+Plain,0.19.0,3,"2k lines, 100 deletions",4,20.6125,11.0293
+Plain,0.19.0,3,"2k lines, 100 deletions",5,20.8333,11.1419
+Plain,0.19.0,3,"2k lines, 100 deletions",6,20.7043,11.0374
+Plain,0.19.0,3,"2k lines, 100 deletions",7,20.6876,11.1168
+Plain,0.19.0,3,"2k lines, 100 deletions",8,20.6122,11.0375
+Plain,0.19.0,3,"2k lines, 100 deletions",9,20.6541,11.1335
+Plain,0.19.0,3,"1k lines, moved block",1,43.2623,43.6334
+Plain,0.19.0,3,"1k lines, moved block",2,41.596,42.2793
+Plain,0.19.0,3,"1k lines, moved block",3,45.0415,43.1041
+Plain,0.19.0,3,"1k lines, moved block",4,42.004,43.8417
+Plain,0.19.0,3,"1k lines, moved block",5,42.725,43.225
+Plain,0.19.0,3,"1k lines, moved block",6,44.1247,43.1417
+Plain,0.19.0,3,"1k lines, moved block",7,40.5209,38.3209
+Plain,0.19.0,3,"1k lines, moved block",8,36.6665,37.5457
+Plain,0.19.0,3,"1k lines, moved block",9,38.0873,37.8375
+Plain,0.19.0,3,"1k lines, ambiguous duplicates",1,77.2502,72.6999
+Plain,0.19.0,3,"1k lines, ambiguous duplicates",2,74.021,70.6041
+Plain,0.19.0,3,"1k lines, ambiguous duplicates",3,76.025,72.5165
+Plain,0.19.0,3,"1k lines, ambiguous duplicates",4,75.0917,73.4957
+Plain,0.19.0,3,"1k lines, ambiguous duplicates",5,75.2585,70.5124
+Plain,0.19.0,3,"1k lines, ambiguous duplicates",6,79.825,73.325
+Plain,0.19.0,3,"1k lines, ambiguous duplicates",7,80.2042,73.6835
+Plain,0.19.0,3,"1k lines, ambiguous duplicates",8,76.6085,74.0915
+Plain,0.19.0,3,"1k lines, ambiguous duplicates",9,78.3374,73.5084
+Plain,0.19.0,3,"2k lines, control characters",1,132.6709,91.95
+Plain,0.19.0,3,"2k lines, control characters",2,93.6835,69.7207
+Plain,0.19.0,3,"2k lines, control characters",3,90.4501,66.1501
+Plain,0.19.0,3,"2k lines, control characters",4,94.6877,67.4252
+Plain,0.19.0,3,"2k lines, control characters",5,93.4666,67.1582
+Plain,0.19.0,3,"2k lines, control characters",6,90.2917,66.2457
+Plain,0.19.0,3,"2k lines, control characters",7,89.3458,62.5456
+Plain,0.19.0,3,"2k lines, control characters",8,86.9709,62.3041
+Plain,0.19.0,3,"2k lines, control characters",9,88.8583,63.0251
+Plain,0.19.0,3,"5k lines, expanded output",1,188.3125,168.4208
+Plain,0.19.0,3,"5k lines, expanded output",2,200.4958,182.2918
+Plain,0.19.0,3,"5k lines, expanded output",3,187.0293,161.9583
+Plain,0.19.0,3,"5k lines, expanded output",4,189.1083,167.9044
+Plain,0.19.0,3,"5k lines, expanded output",5,183.125,166.3457
+Plain,0.19.0,3,"5k lines, expanded output",6,178.946,161.4085
+Plain,0.19.0,3,"5k lines, expanded output",7,178.0748,158.7958
+Plain,0.19.0,3,"5k lines, expanded output",8,176.5751,155.4251
+Plain,0.19.0,3,"5k lines, expanded output",9,177.2208,155.3497
+Plain,0.19.0,3,"5k lines, compact output",1,82.8708,43.8749
+Plain,0.19.0,3,"5k lines, compact output",2,51.4125,40.7585
+Plain,0.19.0,3,"5k lines, compact output",3,49.6916,40.4625
+Plain,0.19.0,3,"5k lines, compact output",4,49.9334,40.6665
+Plain,0.19.0,3,"5k lines, compact output",5,50.5042,40.9082
+Plain,0.19.0,3,"5k lines, compact output",6,49.3539,40.5959
+Plain,0.19.0,3,"5k lines, compact output",7,49.2876,40.0999
+Plain,0.19.0,3,"5k lines, compact output",8,49.5128,40.2042
+Plain,0.19.0,3,"5k lines, compact output",9,49.3209,40.329
+Plain,0.19.0,3,"500 lines, all replaced",1,228.8043,75.5376
+Plain,0.19.0,3,"500 lines, all replaced",2,221.6081,74.6583
+Plain,0.19.0,3,"500 lines, all replaced",3,217.4501,85.5959
+Plain,0.19.0,3,"500 lines, all replaced",4,213.7331,71.4626
+Plain,0.19.0,3,"500 lines, all replaced",5,214.7042,71.5541
+Plain,0.19.0,3,"500 lines, all replaced",6,214.5625,71.6
+Plain,0.19.0,3,"500 lines, all replaced",7,215.5208,71.4166
+Plain,0.19.0,3,"500 lines, all replaced",8,224.0874,71.725
+Plain,0.19.0,3,"500 lines, all replaced",9,218.379,72.0665
+Plain,0.19.0,3,200 nested records,1,239.1457,120.046
+Plain,0.19.0,3,200 nested records,2,238.5667,114.4541
+Plain,0.19.0,3,200 nested records,3,236.2665,107.1252
+Plain,0.19.0,3,200 nested records,4,211.0625,124.3166
+Plain,0.19.0,3,200 nested records,5,188.2666,117.5334
+Plain,0.19.0,3,200 nested records,6,182.8502,105.1167
+Plain,0.19.0,3,200 nested records,7,190.0126,122.9584
+Plain,0.19.0,3,200 nested records,8,189.3749,107.3542
+Plain,0.19.0,3,200 nested records,9,219.575,127.6707
+Plain,0.19.0,3,Map with 300 entries,1,46.6667,43.675
+Plain,0.19.0,3,Map with 300 entries,2,42.6125,39.6043
+Plain,0.19.0,3,Map with 300 entries,3,31.5706,19.1666
+Plain,0.19.0,3,Map with 300 entries,4,21.475,11.6834
+Plain,0.19.0,3,Map with 300 entries,5,19.9458,10.4334
+Plain,0.19.0,3,Map with 300 entries,6,20.2541,11.4125
+Plain,0.19.0,3,Map with 300 entries,7,19.8958,10.2959
+Plain,0.19.0,3,Map with 300 entries,8,21.2623,10.9458
+Plain,0.19.0,3,Map with 300 entries,9,19.9252,10.5
+Plain,0.19.0,3,Set with 300 entries,1,49.3125,36.2333
+Plain,0.19.0,3,Set with 300 entries,2,57.129,40.9249
+Plain,0.19.0,3,Set with 300 entries,3,45.4542,32.5708
+Plain,0.19.0,3,Set with 300 entries,4,36.1,21.8292
+Plain,0.19.0,3,Set with 300 entries,5,36.1458,21.9292
+Plain,0.19.0,3,Set with 300 entries,6,37.1126,22.996
+Plain,0.19.0,3,Set with 300 entries,7,37.7958,22.2626
+Plain,0.19.0,3,Set with 300 entries,8,36.2501,22.4998
+Plain,0.19.0,3,Set with 300 entries,9,36.4333,21.9125
+Color,0.18.0,1,Short assertion,1,1.45,1.4916
+Color,0.18.0,1,Short assertion,2,1.0039,0.8916
+Color,0.18.0,1,Short assertion,3,0.5872,0.5664
+Color,0.18.0,1,Short assertion,4,0.5748,0.5541
+Color,0.18.0,1,Short assertion,5,0.7374,0.6626
+Color,0.18.0,1,Short assertion,6,0.5041,0.4794
+Color,0.18.0,1,Short assertion,7,0.4793,0.4624
+Color,0.18.0,1,Short assertion,8,0.4707,0.4625
+Color,0.18.0,1,Short assertion,9,0.6085,0.6167
+Color,0.18.0,1,Unicode and emoji,1,9.575,10.7207
+Color,0.18.0,1,Unicode and emoji,2,9.4584,9.875
+Color,0.18.0,1,Unicode and emoji,3,9.3251,8.4752
+Color,0.18.0,1,Unicode and emoji,4,7.8416,7.775
+Color,0.18.0,1,Unicode and emoji,5,7.7667,7.8417
+Color,0.18.0,1,Unicode and emoji,6,8.6375,8.3085
+Color,0.18.0,1,Unicode and emoji,7,7.8623,7.7376
+Color,0.18.0,1,Unicode and emoji,8,9.7873,8.9709
+Color,0.18.0,1,Unicode and emoji,9,7.2584,7.3542
+Color,0.18.0,1,"Long string, middle insertion",1,23.4291,23.0751
+Color,0.18.0,1,"Long string, middle insertion",2,35.3415,23.9834
+Color,0.18.0,1,"Long string, middle insertion",3,37.2083,25.0959
+Color,0.18.0,1,"Long string, middle insertion",4,24.0748,20.4667
+Color,0.18.0,1,"Long string, middle insertion",5,27.1,20.7167
+Color,0.18.0,1,"Long string, middle insertion",6,24.4457,20.4916
+Color,0.18.0,1,"Long string, middle insertion",7,23.9542,18.9374
+Color,0.18.0,1,"Long string, middle insertion",8,19.9375,22.3874
+Color,0.18.0,1,"Long string, middle insertion",9,22.475,17.4002
+Color,0.18.0,1,"Repeated text, shifted",1,19.504,16.2584
+Color,0.18.0,1,"Repeated text, shifted",2,1.2917,1.4375
+Color,0.18.0,1,"Repeated text, shifted",3,1.4457,2.7127
+Color,0.18.0,1,"Repeated text, shifted",4,1.496,1.3083
+Color,0.18.0,1,"Repeated text, shifted",5,1.6376,2.0499
+Color,0.18.0,1,"Repeated text, shifted",6,1.3708,1.3376
+Color,0.18.0,1,"Repeated text, shifted",7,1.8168,2.379
+Color,0.18.0,1,"Repeated text, shifted",8,1.3583,1.2167
+Color,0.18.0,1,"Repeated text, shifted",9,1.1874,1.3833
+Color,0.18.0,1,"Small file, 30 lines",1,3.3707,2.9586
+Color,0.18.0,1,"Small file, 30 lines",2,3.1958,3.4498
+Color,0.18.0,1,"Small file, 30 lines",3,1.9834,2.3584
+Color,0.18.0,1,"Small file, 30 lines",4,1.3831,1.3873
+Color,0.18.0,1,"Small file, 30 lines",5,1.3627,1.3291
+Color,0.18.0,1,"Small file, 30 lines",6,1.3294,1.375
+Color,0.18.0,1,"Small file, 30 lines",7,1.3751,1.3375
+Color,0.18.0,1,"Small file, 30 lines",8,1.3376,1.3625
+Color,0.18.0,1,"Small file, 30 lines",9,1.3541,1.3458
+Color,0.18.0,1,"2k lines, 20 insertions",1,48.6791,70.1082
+Color,0.18.0,1,"2k lines, 20 insertions",2,49.9253,62.0957
+Color,0.18.0,1,"2k lines, 20 insertions",3,46.5165,34.5251
+Color,0.18.0,1,"2k lines, 20 insertions",4,56.7916,31.0376
+Color,0.18.0,1,"2k lines, 20 insertions",5,41.9292,27.7332
+Color,0.18.0,1,"2k lines, 20 insertions",6,50.3667,35.9082
+Color,0.18.0,1,"2k lines, 20 insertions",7,43.2373,31.0416
+Color,0.18.0,1,"2k lines, 20 insertions",8,40.6833,29.3542
+Color,0.18.0,1,"2k lines, 20 insertions",9,39.6084,27.9332
+Color,0.18.0,1,"2k lines, 100 deletions",1,31.4915,71.4415
+Color,0.18.0,1,"2k lines, 100 deletions",2,27.1626,57.1624
+Color,0.18.0,1,"2k lines, 100 deletions",3,25.6914,12.1624
+Color,0.18.0,1,"2k lines, 100 deletions",4,28.1918,11.7582
+Color,0.18.0,1,"2k lines, 100 deletions",5,25.2417,11.4874
+Color,0.18.0,1,"2k lines, 100 deletions",6,25.5207,11.5958
+Color,0.18.0,1,"2k lines, 100 deletions",7,25.5084,11.4999
+Color,0.18.0,1,"2k lines, 100 deletions",8,26.6709,11.6334
+Color,0.18.0,1,"2k lines, 100 deletions",9,25.3499,11.5458
+Color,0.18.0,1,"1k lines, moved block",1,50.2417,49.4457
+Color,0.18.0,1,"1k lines, moved block",2,50.1791,50.2791
+Color,0.18.0,1,"1k lines, moved block",3,51.1166,49.5752
+Color,0.18.0,1,"1k lines, moved block",4,51.5585,51.1334
+Color,0.18.0,1,"1k lines, moved block",5,52.4542,52.6877
+Color,0.18.0,1,"1k lines, moved block",6,49.554,47.0875
+Color,0.18.0,1,"1k lines, moved block",7,46.5917,44.9419
+Color,0.18.0,1,"1k lines, moved block",8,46.8666,45.3583
+Color,0.18.0,1,"1k lines, moved block",9,47.2667,44.0709
+Color,0.18.0,1,"1k lines, ambiguous duplicates",1,105.4583,80.5416
+Color,0.18.0,1,"1k lines, ambiguous duplicates",2,105.5873,79.3458
+Color,0.18.0,1,"1k lines, ambiguous duplicates",3,102.9375,76.996
+Color,0.18.0,1,"1k lines, ambiguous duplicates",4,111.5957,81.7581
+Color,0.18.0,1,"1k lines, ambiguous duplicates",5,108.3751,78.6959
+Color,0.18.0,1,"1k lines, ambiguous duplicates",6,107.1915,80.1709
+Color,0.18.0,1,"1k lines, ambiguous duplicates",7,107.5418,80.725
+Color,0.18.0,1,"1k lines, ambiguous duplicates",8,108.4332,78.7916
+Color,0.18.0,1,"1k lines, ambiguous duplicates",9,112.8417,80.7834
+Color,0.18.0,1,"2k lines, control characters",1,120.9708,104
+Color,0.18.0,1,"2k lines, control characters",2,107.9335,90.5581
+Color,0.18.0,1,"2k lines, control characters",3,103.7291,86.4668
+Color,0.18.0,1,"2k lines, control characters",4,105.7083,89.5249
+Color,0.18.0,1,"2k lines, control characters",5,105.2916,85.8293
+Color,0.18.0,1,"2k lines, control characters",6,101.9292,79.6583
+Color,0.18.0,1,"2k lines, control characters",7,100.3085,79.7209
+Color,0.18.0,1,"2k lines, control characters",8,106.475,83.5167
+Color,0.18.0,1,"2k lines, control characters",9,100.1377,74.7333
+Color,0.18.0,1,"5k lines, expanded output",1,294.0667,170.496
+Color,0.18.0,1,"5k lines, expanded output",2,223.6293,172.6331
+Color,0.18.0,1,"5k lines, expanded output",3,240.5999,293.3793
+Color,0.18.0,1,"5k lines, expanded output",4,317.7706,190.2542
+Color,0.18.0,1,"5k lines, expanded output",5,230.0667,170.9793
+Color,0.18.0,1,"5k lines, expanded output",6,338.729,172.9706
+Color,0.18.0,1,"5k lines, expanded output",7,227.6832,171.5543
+Color,0.18.0,1,"5k lines, expanded output",8,216.0875,223.575
+Color,0.18.0,1,"5k lines, expanded output",9,220.3584,164.5751
+Color,0.18.0,1,"5k lines, compact output",1,61.0792,38.6335
+Color,0.18.0,1,"5k lines, compact output",2,61.1168,38.3458
+Color,0.18.0,1,"5k lines, compact output",3,60.9206,39.6249
+Color,0.18.0,1,"5k lines, compact output",4,63.7624,39.3585
+Color,0.18.0,1,"5k lines, compact output",5,61.2499,38.2751
+Color,0.18.0,1,"5k lines, compact output",6,60.6333,38.0583
+Color,0.18.0,1,"5k lines, compact output",7,61.3959,38.9833
+Color,0.18.0,1,"5k lines, compact output",8,60.9457,38.2792
+Color,0.18.0,1,"5k lines, compact output",9,61.2083,38.2165
+Color,0.18.0,1,"500 lines, all replaced",1,219.6044,76.2915
+Color,0.18.0,1,"500 lines, all replaced",2,218.2961,74.9834
+Color,0.18.0,1,"500 lines, all replaced",3,209.8001,71.725
+Color,0.18.0,1,"500 lines, all replaced",4,211.5748,72.0958
+Color,0.18.0,1,"500 lines, all replaced",5,211.4251,71.9917
+Color,0.18.0,1,"500 lines, all replaced",6,212.4959,73.646
+Color,0.18.0,1,"500 lines, all replaced",7,210.521,73.1751
+Color,0.18.0,1,"500 lines, all replaced",8,220.0166,73.1334
+Color,0.18.0,1,"500 lines, all replaced",9,211.7458,71.3748
+Color,0.18.0,1,200 nested records,1,248.4209,120.6709
+Color,0.18.0,1,200 nested records,2,240.9458,118.6541
+Color,0.18.0,1,200 nested records,3,233.5792,147.0333
+Color,0.18.0,1,200 nested records,4,194.4167,152.921
+Color,0.18.0,1,200 nested records,5,185.5711,120.0042
+Color,0.18.0,1,200 nested records,6,185.496,106.096
+Color,0.18.0,1,200 nested records,7,187.0376,105.0873
+Color,0.18.0,1,200 nested records,8,207.6417,113.9001
+Color,0.18.0,1,200 nested records,9,194.1126,166.5709
+Color,0.18.0,1,Map with 300 entries,1,48.1291,51.1292
+Color,0.18.0,1,Map with 300 entries,2,45.4586,41.1457
+Color,0.18.0,1,Map with 300 entries,3,27.5372,21.304
+Color,0.18.0,1,Map with 300 entries,4,22.9752,13.2582
+Color,0.18.0,1,Map with 300 entries,5,20.3082,10.75
+Color,0.18.0,1,Map with 300 entries,6,20.7001,13.2458
+Color,0.18.0,1,Map with 300 entries,7,20.1625,10.5251
+Color,0.18.0,1,Map with 300 entries,8,21.2834,11.6915
+Color,0.18.0,1,Map with 300 entries,9,20.1583,10.525
+Color,0.18.0,1,Set with 300 entries,1,49.45,35.4628
+Color,0.18.0,1,Set with 300 entries,2,51.5667,37.0833
+Color,0.18.0,1,Set with 300 entries,3,38.3625,30.7626
+Color,0.18.0,1,Set with 300 entries,4,36.2582,22.2458
+Color,0.18.0,1,Set with 300 entries,5,36.2542,23.45
+Color,0.18.0,1,Set with 300 entries,6,37.3874,22.3125
+Color,0.18.0,1,Set with 300 entries,7,37.7208,23.8502
+Color,0.18.0,1,Set with 300 entries,8,36.3791,22.4249
+Color,0.18.0,1,Set with 300 entries,9,36.2584,22.4
+Color,0.19.0,1,Short assertion,1,1.6666,3.0126
+Color,0.19.0,1,Short assertion,2,0.9207,1.4168
+Color,0.19.0,1,Short assertion,3,0.579,0.5874
+Color,0.19.0,1,Short assertion,4,0.575,0.5791
+Color,0.19.0,1,Short assertion,5,0.9542,0.7041
+Color,0.19.0,1,Short assertion,6,0.4958,0.4833
+Color,0.19.0,1,Short assertion,7,0.4959,0.4874
+Color,0.19.0,1,Short assertion,8,0.5042,0.475
+Color,0.19.0,1,Short assertion,9,0.6416,0.6085
+Color,0.19.0,1,Unicode and emoji,1,9.8081,10.7039
+Color,0.19.0,1,Unicode and emoji,2,9.8248,9.3375
+Color,0.19.0,1,Unicode and emoji,3,8.1001,8.9998
+Color,0.19.0,1,Unicode and emoji,4,7.7667,7.871
+Color,0.19.0,1,Unicode and emoji,5,7.7501,7.7164
+Color,0.19.0,1,Unicode and emoji,6,8.5665,8.6126
+Color,0.19.0,1,Unicode and emoji,7,7.7832,7.7041
+Color,0.19.0,1,Unicode and emoji,8,9.7207,9.1001
+Color,0.19.0,1,Unicode and emoji,9,7.5082,7.3082
+Color,0.19.0,1,"Long string, middle insertion",1,27.4168,16.9375
+Color,0.19.0,1,"Long string, middle insertion",2,28.4414,20.9249
+Color,0.19.0,1,"Long string, middle insertion",3,37.3625,30.9585
+Color,0.19.0,1,"Long string, middle insertion",4,26.5709,19.6084
+Color,0.19.0,1,"Long string, middle insertion",5,26.0545,18.8419
+Color,0.19.0,1,"Long string, middle insertion",6,23.0624,23.9957
+Color,0.19.0,1,"Long string, middle insertion",7,25.4375,18.3583
+Color,0.19.0,1,"Long string, middle insertion",8,22.025,19.2873
+Color,0.19.0,1,"Long string, middle insertion",9,22.7208,18.0582
+Color,0.19.0,1,"Repeated text, shifted",1,16.2126,17.0668
+Color,0.19.0,1,"Repeated text, shifted",2,1.275,1.2834
+Color,0.19.0,1,"Repeated text, shifted",3,1.3042,1.4585
+Color,0.19.0,1,"Repeated text, shifted",4,1.4043,1.3042
+Color,0.19.0,1,"Repeated text, shifted",5,1.7415,1.3833
+Color,0.19.0,1,"Repeated text, shifted",6,1.2876,1.2416
+Color,0.19.0,1,"Repeated text, shifted",7,1.7417,3.2
+Color,0.19.0,1,"Repeated text, shifted",8,1.1958,1.1707
+Color,0.19.0,1,"Repeated text, shifted",9,1.2127,1.1834
+Color,0.19.0,1,"Small file, 30 lines",1,3.1749,3.1332
+Color,0.19.0,1,"Small file, 30 lines",2,3.0999,3.2207
+Color,0.19.0,1,"Small file, 30 lines",3,2.3751,2.3542
+Color,0.19.0,1,"Small file, 30 lines",4,1.4333,1.3875
+Color,0.19.0,1,"Small file, 30 lines",5,1.4,1.375
+Color,0.19.0,1,"Small file, 30 lines",6,1.3956,1.3625
+Color,0.19.0,1,"Small file, 30 lines",7,1.3999,1.3459
+Color,0.19.0,1,"Small file, 30 lines",8,1.4001,1.3542
+Color,0.19.0,1,"Small file, 30 lines",9,1.3999,1.3293
+Color,0.19.0,1,"2k lines, 20 insertions",1,49.5545,58.4501
+Color,0.19.0,1,"2k lines, 20 insertions",2,63.8125,49.4542
+Color,0.19.0,1,"2k lines, 20 insertions",3,48.0586,34.3959
+Color,0.19.0,1,"2k lines, 20 insertions",4,42.7667,30.2958
+Color,0.19.0,1,"2k lines, 20 insertions",5,41.4499,27.0207
+Color,0.19.0,1,"2k lines, 20 insertions",6,50.1085,34.6791
+Color,0.19.0,1,"2k lines, 20 insertions",7,41.0708,30.0791
+Color,0.19.0,1,"2k lines, 20 insertions",8,41.3666,31.0582
+Color,0.19.0,1,"2k lines, 20 insertions",9,42.0792,29.1085
+Color,0.19.0,1,"2k lines, 100 deletions",1,29.4083,70.9792
+Color,0.19.0,1,"2k lines, 100 deletions",2,27.4376,49.1833
+Color,0.19.0,1,"2k lines, 100 deletions",3,25.6416,11.5376
+Color,0.19.0,1,"2k lines, 100 deletions",4,26.7791,11.9833
+Color,0.19.0,1,"2k lines, 100 deletions",5,25.5917,11.6085
+Color,0.19.0,1,"2k lines, 100 deletions",6,25.7334,11.6709
+Color,0.19.0,1,"2k lines, 100 deletions",7,25.3834,11.5876
+Color,0.19.0,1,"2k lines, 100 deletions",8,26.0042,12.7459
+Color,0.19.0,1,"2k lines, 100 deletions",9,25.7084,11.6083
+Color,0.19.0,1,"1k lines, moved block",1,51.6916,61.1251
+Color,0.19.0,1,"1k lines, moved block",2,54.7416,48.8707
+Color,0.19.0,1,"1k lines, moved block",3,51.2792,49.7333
+Color,0.19.0,1,"1k lines, moved block",4,51.6498,51.2627
+Color,0.19.0,1,"1k lines, moved block",5,52.1458,50.6958
+Color,0.19.0,1,"1k lines, moved block",6,50.8543,47.1208
+Color,0.19.0,1,"1k lines, moved block",7,46.5458,44.0751
+Color,0.19.0,1,"1k lines, moved block",8,49.3249,44.8583
+Color,0.19.0,1,"1k lines, moved block",9,46.9332,44.004
+Color,0.19.0,1,"1k lines, ambiguous duplicates",1,108.6333,80.5959
+Color,0.19.0,1,"1k lines, ambiguous duplicates",2,106.0249,78.5252
+Color,0.19.0,1,"1k lines, ambiguous duplicates",3,103.4332,77.4794
+Color,0.19.0,1,"1k lines, ambiguous duplicates",4,104.8207,81.154
+Color,0.19.0,1,"1k lines, ambiguous duplicates",5,107.8125,78.6999
+Color,0.19.0,1,"1k lines, ambiguous duplicates",6,109.6751,80.5585
+Color,0.19.0,1,"1k lines, ambiguous duplicates",7,108.1792,80.1916
+Color,0.19.0,1,"1k lines, ambiguous duplicates",8,105.9752,78.425
+Color,0.19.0,1,"1k lines, ambiguous duplicates",9,108.6874,79.425
+Color,0.19.0,1,"2k lines, control characters",1,123,102.2335
+Color,0.19.0,1,"2k lines, control characters",2,107.3416,87.6376
+Color,0.19.0,1,"2k lines, control characters",3,105.9999,80.2581
+Color,0.19.0,1,"2k lines, control characters",4,110.7207,82.0417
+Color,0.19.0,1,"2k lines, control characters",5,104.8999,79.8377
+Color,0.19.0,1,"2k lines, control characters",6,101.9625,75.4541
+Color,0.19.0,1,"2k lines, control characters",7,103.275,76.9501
+Color,0.19.0,1,"2k lines, control characters",8,104.717,82.6584
+Color,0.19.0,1,"2k lines, control characters",9,100.7874,76.4001
+Color,0.19.0,1,"5k lines, expanded output",1,289.4292,174.8666
+Color,0.19.0,1,"5k lines, expanded output",2,249,311.05
+Color,0.19.0,1,"5k lines, expanded output",3,243.0751,182.7957
+Color,0.19.0,1,"5k lines, expanded output",4,293.4165,168.025
+Color,0.19.0,1,"5k lines, expanded output",5,227.0668,164.175
+Color,0.19.0,1,"5k lines, expanded output",6,311.6916,167.6166
+Color,0.19.0,1,"5k lines, expanded output",7,215.7876,219.6293
+Color,0.19.0,1,"5k lines, expanded output",8,213.2251,162.9749
+Color,0.19.0,1,"5k lines, expanded output",9,218.8876,272.5711
+Color,0.19.0,1,"5k lines, compact output",1,62.1917,42.6377
+Color,0.19.0,1,"5k lines, compact output",2,61.5833,38.5248
+Color,0.19.0,1,"5k lines, compact output",3,63.8084,38.3415
+Color,0.19.0,1,"5k lines, compact output",4,61.0502,38.3917
+Color,0.19.0,1,"5k lines, compact output",5,61.0252,38.8959
+Color,0.19.0,1,"5k lines, compact output",6,60.9833,38.3709
+Color,0.19.0,1,"5k lines, compact output",7,60.8085,38.2582
+Color,0.19.0,1,"5k lines, compact output",8,61.2083,39.6543
+Color,0.19.0,1,"5k lines, compact output",9,61.2792,42.6834
+Color,0.19.0,1,"500 lines, all replaced",1,224.679,73.1001
+Color,0.19.0,1,"500 lines, all replaced",2,219.2459,75.5335
+Color,0.19.0,1,"500 lines, all replaced",3,212.6415,72.0666
+Color,0.19.0,1,"500 lines, all replaced",4,214.2499,70.9539
+Color,0.19.0,1,"500 lines, all replaced",5,212.1166,85.6918
+Color,0.19.0,1,"500 lines, all replaced",6,210.975,70.9291
+Color,0.19.0,1,"500 lines, all replaced",7,212.4375,74.1458
+Color,0.19.0,1,"500 lines, all replaced",8,212.5919,73.9374
+Color,0.19.0,1,"500 lines, all replaced",9,212.2667,71.4709
+Color,0.19.0,1,200 nested records,1,263.1497,122.4456
+Color,0.19.0,1,200 nested records,2,243.7251,119.7584
+Color,0.19.0,1,200 nested records,3,230.3957,116.3294
+Color,0.19.0,1,200 nested records,4,218.896,152.7836
+Color,0.19.0,1,200 nested records,5,182.9041,104.8082
+Color,0.19.0,1,200 nested records,6,191.9251,109.8874
+Color,0.19.0,1,200 nested records,7,205.721,107.8083
+Color,0.19.0,1,200 nested records,8,191.2209,109.3917
+Color,0.19.0,1,200 nested records,9,194.329,163.0498
+Color,0.19.0,1,Map with 300 entries,1,47.7332,44.4792
+Color,0.19.0,1,Map with 300 entries,2,42.2208,38.1749
+Color,0.19.0,1,Map with 300 entries,3,30.5125,19.4793
+Color,0.19.0,1,Map with 300 entries,4,21.2125,11.7751
+Color,0.19.0,1,Map with 300 entries,5,20.0498,10.6749
+Color,0.19.0,1,Map with 300 entries,6,20.3666,12.221
+Color,0.19.0,1,Map with 300 entries,7,20.1251,10.5168
+Color,0.19.0,1,Map with 300 entries,8,23.5749,12.2335
+Color,0.19.0,1,Map with 300 entries,9,20.0499,10.6419
+Color,0.19.0,1,Set with 300 entries,1,52.8586,38.7627
+Color,0.19.0,1,Set with 300 entries,2,52.9416,40.4417
+Color,0.19.0,1,Set with 300 entries,3,44.7793,30.9834
+Color,0.19.0,1,Set with 300 entries,4,36.4791,22.2208
+Color,0.19.0,1,Set with 300 entries,5,36.146,22.0874
+Color,0.19.0,1,Set with 300 entries,6,37.9832,22.9457
+Color,0.19.0,1,Set with 300 entries,7,36.9834,22.0667
+Color,0.19.0,1,Set with 300 entries,8,36.2999,22.1833
+Color,0.19.0,1,Set with 300 entries,9,36.6959,22.0959
+Color,0.18.0,2,Short assertion,1,1.4665,1.5083
+Color,0.18.0,2,Short assertion,2,0.975,0.8708
+Color,0.18.0,2,Short assertion,3,0.5791,0.5667
+Color,0.18.0,2,Short assertion,4,0.5708,0.5584
+Color,0.18.0,2,Short assertion,5,0.5706,0.5583
+Color,0.18.0,2,Short assertion,6,0.6792,0.6208
+Color,0.18.0,2,Short assertion,7,0.4958,0.4875
+Color,0.18.0,2,Short assertion,8,0.4917,0.4834
+Color,0.18.0,2,Short assertion,9,0.6001,0.8748
+Color,0.18.0,2,Unicode and emoji,1,9.9542,9.9708
+Color,0.18.0,2,Unicode and emoji,2,10.8167,9.3708
+Color,0.18.0,2,Unicode and emoji,3,9.0918,8.2334
+Color,0.18.0,2,Unicode and emoji,4,9.3372,9.3083
+Color,0.18.0,2,Unicode and emoji,5,8.1249,8.1375
+Color,0.18.0,2,Unicode and emoji,6,8.7915,8.6042
+Color,0.18.0,2,Unicode and emoji,7,7.9291,7.8625
+Color,0.18.0,2,Unicode and emoji,8,9.2292,8.775
+Color,0.18.0,2,Unicode and emoji,9,7.229,7.0123
+Color,0.18.0,2,"Long string, middle insertion",1,27.6331,19.9957
+Color,0.18.0,2,"Long string, middle insertion",2,26.1209,15.4874
+Color,0.18.0,2,"Long string, middle insertion",3,28.425,22.8584
+Color,0.18.0,2,"Long string, middle insertion",4,30.0332,27.1249
+Color,0.18.0,2,"Long string, middle insertion",5,26.6751,18.8499
+Color,0.18.0,2,"Long string, middle insertion",6,27.5209,20.1416
+Color,0.18.0,2,"Long string, middle insertion",7,20.5,18.6791
+Color,0.18.0,2,"Long string, middle insertion",8,19.2584,21.0123
+Color,0.18.0,2,"Long string, middle insertion",9,22.5958,17.6876
+Color,0.18.0,2,"Repeated text, shifted",1,18.2666,16.4459
+Color,0.18.0,2,"Repeated text, shifted",2,1.2918,1.2875
+Color,0.18.0,2,"Repeated text, shifted",3,1.3625,1.3666
+Color,0.18.0,2,"Repeated text, shifted",4,1.2666,1.3125
+Color,0.18.0,2,"Repeated text, shifted",5,1.4626,1.6834
+Color,0.18.0,2,"Repeated text, shifted",6,1.3415,1.2917
+Color,0.18.0,2,"Repeated text, shifted",7,1.7876,2.1626
+Color,0.18.0,2,"Repeated text, shifted",8,1.6834,1.221
+Color,0.18.0,2,"Repeated text, shifted",9,1.204,1.2918
+Color,0.18.0,2,"Small file, 30 lines",1,3.221,3.5041
+Color,0.18.0,2,"Small file, 30 lines",2,3.5292,3.5334
+Color,0.18.0,2,"Small file, 30 lines",3,2.6001,2.3208
+Color,0.18.0,2,"Small file, 30 lines",4,1.4166,1.3958
+Color,0.18.0,2,"Small file, 30 lines",5,1.4248,1.3667
+Color,0.18.0,2,"Small file, 30 lines",6,1.4127,1.3668
+Color,0.18.0,2,"Small file, 30 lines",7,1.3627,1.3582
+Color,0.18.0,2,"Small file, 30 lines",8,1.3666,1.3581
+Color,0.18.0,2,"Small file, 30 lines",9,1.3584,1.3874
+Color,0.18.0,2,"2k lines, 20 insertions",1,49.9541,59.6668
+Color,0.18.0,2,"2k lines, 20 insertions",2,48.825,64.2041
+Color,0.18.0,2,"2k lines, 20 insertions",3,62.4167,33.3542
+Color,0.18.0,2,"2k lines, 20 insertions",4,42.7459,31.7084
+Color,0.18.0,2,"2k lines, 20 insertions",5,41.2167,27.7999
+Color,0.18.0,2,"2k lines, 20 insertions",6,50.7916,28.8249
+Color,0.18.0,2,"2k lines, 20 insertions",7,44.3253,34.9916
+Color,0.18.0,2,"2k lines, 20 insertions",8,43.646,34.3916
+Color,0.18.0,2,"2k lines, 20 insertions",9,39.8583,29.1376
+Color,0.18.0,2,"2k lines, 100 deletions",1,29.6792,68.525
+Color,0.18.0,2,"2k lines, 100 deletions",2,28.1291,52.95
+Color,0.18.0,2,"2k lines, 100 deletions",3,25.571,11.5416
+Color,0.18.0,2,"2k lines, 100 deletions",4,25.725,11.5459
+Color,0.18.0,2,"2k lines, 100 deletions",5,25.8748,11.8289
+Color,0.18.0,2,"2k lines, 100 deletions",6,25.5709,11.6377
+Color,0.18.0,2,"2k lines, 100 deletions",7,26.2335,12.0918
+Color,0.18.0,2,"2k lines, 100 deletions",8,25.5459,11.6082
+Color,0.18.0,2,"2k lines, 100 deletions",9,26.6874,11.6127
+Color,0.18.0,2,"1k lines, moved block",1,50.9458,49.7792
+Color,0.18.0,2,"1k lines, moved block",2,51.625,50.0832
+Color,0.18.0,2,"1k lines, moved block",3,52.1917,52.8377
+Color,0.18.0,2,"1k lines, moved block",4,51.3209,51.154
+Color,0.18.0,2,"1k lines, moved block",5,53,50.8291
+Color,0.18.0,2,"1k lines, moved block",6,49.8208,48.5042
+Color,0.18.0,2,"1k lines, moved block",7,45.9414,44.1082
+Color,0.18.0,2,"1k lines, moved block",8,47.1792,44.3582
+Color,0.18.0,2,"1k lines, moved block",9,47.3291,44.2042
+Color,0.18.0,2,"1k lines, ambiguous duplicates",1,107.8585,81.1583
+Color,0.18.0,2,"1k lines, ambiguous duplicates",2,103.225,76.975
+Color,0.18.0,2,"1k lines, ambiguous duplicates",3,104.8416,78.3416
+Color,0.18.0,2,"1k lines, ambiguous duplicates",4,107.475,78.5834
+Color,0.18.0,2,"1k lines, ambiguous duplicates",5,108.1875,77.7415
+Color,0.18.0,2,"1k lines, ambiguous duplicates",6,106.5123,79.2749
+Color,0.18.0,2,"1k lines, ambiguous duplicates",7,109.1499,80.4002
+Color,0.18.0,2,"1k lines, ambiguous duplicates",8,106.4043,83.7125
+Color,0.18.0,2,"1k lines, ambiguous duplicates",9,110.4,79.5791
+Color,0.18.0,2,"2k lines, control characters",1,124.5249,101.8753
+Color,0.18.0,2,"2k lines, control characters",2,106.7667,85.4959
+Color,0.18.0,2,"2k lines, control characters",3,104.9958,81.2417
+Color,0.18.0,2,"2k lines, control characters",4,105.7959,81.8668
+Color,0.18.0,2,"2k lines, control characters",5,104.3373,79.6834
+Color,0.18.0,2,"2k lines, control characters",6,102.9499,76.6792
+Color,0.18.0,2,"2k lines, control characters",7,106.1625,76.3083
+Color,0.18.0,2,"2k lines, control characters",8,107.6125,78.6959
+Color,0.18.0,2,"2k lines, control characters",9,100.8042,74.9916
+Color,0.18.0,2,"5k lines, expanded output",1,223.1417,175.3001
+Color,0.18.0,2,"5k lines, expanded output",2,220.675,257.6
+Color,0.18.0,2,"5k lines, expanded output",3,344.3335,186.4957
+Color,0.18.0,2,"5k lines, expanded output",4,246.4167,258.8666
+Color,0.18.0,2,"5k lines, expanded output",5,227.4334,175.2833
+Color,0.18.0,2,"5k lines, expanded output",6,221.2999,164.8166
+Color,0.18.0,2,"5k lines, expanded output",7,221.1251,270.8
+Color,0.18.0,2,"5k lines, expanded output",8,271.4251,162.4042
+Color,0.18.0,2,"5k lines, expanded output",9,220.2253,165.9416
+Color,0.18.0,2,"5k lines, compact output",1,62.0168,39.3041
+Color,0.18.0,2,"5k lines, compact output",2,65.6541,38.9542
+Color,0.18.0,2,"5k lines, compact output",3,61.025,38.4167
+Color,0.18.0,2,"5k lines, compact output",4,62.8165,38.529
+Color,0.18.0,2,"5k lines, compact output",5,60.9042,38.4459
+Color,0.18.0,2,"5k lines, compact output",6,60.9544,43.4668
+Color,0.18.0,2,"5k lines, compact output",7,60.8666,38.7623
+Color,0.18.0,2,"5k lines, compact output",8,61.225,38.2499
+Color,0.18.0,2,"5k lines, compact output",9,60.7542,39.4416
+Color,0.18.0,2,"500 lines, all replaced",1,243.2207,77.671
+Color,0.18.0,2,"500 lines, all replaced",2,219.4624,74.75
+Color,0.18.0,2,"500 lines, all replaced",3,213.1584,71.6541
+Color,0.18.0,2,"500 lines, all replaced",4,213.6709,71.2876
+Color,0.18.0,2,"500 lines, all replaced",5,227.8789,71.6583
+Color,0.18.0,2,"500 lines, all replaced",6,211.9832,71.4208
+Color,0.18.0,2,"500 lines, all replaced",7,216.0334,70.9499
+Color,0.18.0,2,"500 lines, all replaced",8,221.6249,72.2625
+Color,0.18.0,2,"500 lines, all replaced",9,212.5457,71.546
+Color,0.18.0,2,200 nested records,1,262.6,119.4959
+Color,0.18.0,2,200 nested records,2,238.4083,116.4874
+Color,0.18.0,2,200 nested records,3,266.3915,112.6541
+Color,0.18.0,2,200 nested records,4,193.8875,143.4999
+Color,0.18.0,2,200 nested records,5,185.296,109.0167
+Color,0.18.0,2,200 nested records,6,188.2292,117.6083
+Color,0.18.0,2,200 nested records,7,187.1917,104.6417
+Color,0.18.0,2,200 nested records,8,202.4334,108.7708
+Color,0.18.0,2,200 nested records,9,186.304,150.8872
+Color,0.18.0,2,Map with 300 entries,1,46.2333,45.004
+Color,0.18.0,2,Map with 300 entries,2,44.2377,37.0164
+Color,0.18.0,2,Map with 300 entries,3,28.0541,20.7292
+Color,0.18.0,2,Map with 300 entries,4,21.6709,11.5833
+Color,0.18.0,2,Map with 300 entries,5,19.9958,10.896
+Color,0.18.0,2,Map with 300 entries,6,20.325,12.1833
+Color,0.18.0,2,Map with 300 entries,7,21.8625,11.7293
+Color,0.18.0,2,Map with 300 entries,8,21.6624,11.6792
+Color,0.18.0,2,Map with 300 entries,9,20.0751,10.6459
+Color,0.18.0,2,Set with 300 entries,1,50.3002,38.5003
+Color,0.18.0,2,Set with 300 entries,2,53.0083,40.1876
+Color,0.18.0,2,Set with 300 entries,3,39.0918,31.8292
+Color,0.18.0,2,Set with 300 entries,4,36.3539,22.4209
+Color,0.18.0,2,Set with 300 entries,5,36.1832,22.2957
+Color,0.18.0,2,Set with 300 entries,6,37.4166,22.5332
+Color,0.18.0,2,Set with 300 entries,7,36.329,22.5791
+Color,0.18.0,2,Set with 300 entries,8,36.2374,22.4414
+Color,0.18.0,2,Set with 300 entries,9,37.2417,22.4333
+Color,0.19.0,2,Short assertion,1,1.6001,1.5498
+Color,0.19.0,2,Short assertion,2,0.95,1.1749
+Color,0.19.0,2,Short assertion,3,0.604,0.5916
+Color,0.19.0,2,Short assertion,4,0.5835,0.5875
+Color,0.19.0,2,Short assertion,5,0.6795,0.7876
+Color,0.19.0,2,Short assertion,6,0.5289,0.5166
+Color,0.19.0,2,Short assertion,7,0.5167,0.5
+Color,0.19.0,2,Short assertion,8,0.5084,0.4875
+Color,0.19.0,2,Short assertion,9,0.675,0.629
+Color,0.19.0,2,Unicode and emoji,1,10.3918,10.4209
+Color,0.19.0,2,Unicode and emoji,2,10.1875,9.3126
+Color,0.19.0,2,Unicode and emoji,3,8.4209,7.8707
+Color,0.19.0,2,Unicode and emoji,4,9.5,11.5708
+Color,0.19.0,2,Unicode and emoji,5,9.1919,8.8541
+Color,0.19.0,2,Unicode and emoji,6,9.1208,9.2666
+Color,0.19.0,2,Unicode and emoji,7,8.1667,8.0586
+Color,0.19.0,2,Unicode and emoji,8,9.0126,9.1332
+Color,0.19.0,2,Unicode and emoji,9,7.0665,7.1
+Color,0.19.0,2,"Long string, middle insertion",1,35.1417,17.5666
+Color,0.19.0,2,"Long string, middle insertion",2,24.0585,19.4209
+Color,0.19.0,2,"Long string, middle insertion",3,31.3415,23.296
+Color,0.19.0,2,"Long string, middle insertion",4,35.1207,26.9208
+Color,0.19.0,2,"Long string, middle insertion",5,25.4416,23.1916
+Color,0.19.0,2,"Long string, middle insertion",6,27.1457,19.0127
+Color,0.19.0,2,"Long string, middle insertion",7,21.0999,19.4083
+Color,0.19.0,2,"Long string, middle insertion",8,23.5626,18.7085
+Color,0.19.0,2,"Long string, middle insertion",9,19.7291,21.5207
+Color,0.19.0,2,"Repeated text, shifted",1,16.5247,17.0917
+Color,0.19.0,2,"Repeated text, shifted",2,1.2625,1.2834
+Color,0.19.0,2,"Repeated text, shifted",3,1.3583,1.4999
+Color,0.19.0,2,"Repeated text, shifted",4,1.2875,1.4667
+Color,0.19.0,2,"Repeated text, shifted",5,1.4125,1.4542
+Color,0.19.0,2,"Repeated text, shifted",6,1.5001,1.3916
+Color,0.19.0,2,"Repeated text, shifted",7,2.2083,2.1709
+Color,0.19.0,2,"Repeated text, shifted",8,1.2373,1.2209
+Color,0.19.0,2,"Repeated text, shifted",9,1.3502,1.3669
+Color,0.19.0,2,"Small file, 30 lines",1,2.9916,3.3915
+Color,0.19.0,2,"Small file, 30 lines",2,3.246,3.971
+Color,0.19.0,2,"Small file, 30 lines",3,2.0957,2.2042
+Color,0.19.0,2,"Small file, 30 lines",4,1.525,1.5207
+Color,0.19.0,2,"Small file, 30 lines",5,1.3541,1.3958
+Color,0.19.0,2,"Small file, 30 lines",6,1.3499,1.4335
+Color,0.19.0,2,"Small file, 30 lines",7,1.3541,1.4291
+Color,0.19.0,2,"Small file, 30 lines",8,1.3169,1.3793
+Color,0.19.0,2,"Small file, 30 lines",9,1.3791,1.3751
+Color,0.19.0,2,"2k lines, 20 insertions",1,49.1458,59.5958
+Color,0.19.0,2,"2k lines, 20 insertions",2,52.5125,52.4791
+Color,0.19.0,2,"2k lines, 20 insertions",3,45.4125,33.1582
+Color,0.19.0,2,"2k lines, 20 insertions",4,44.446,30.4792
+Color,0.19.0,2,"2k lines, 20 insertions",5,42.1918,26.975
+Color,0.19.0,2,"2k lines, 20 insertions",6,53.7084,33.9166
+Color,0.19.0,2,"2k lines, 20 insertions",7,45.0417,30.3705
+Color,0.19.0,2,"2k lines, 20 insertions",8,40.2169,31.0583
+Color,0.19.0,2,"2k lines, 20 insertions",9,39.5582,28.3248
+Color,0.19.0,2,"2k lines, 100 deletions",1,29.9834,73.8914
+Color,0.19.0,2,"2k lines, 100 deletions",2,27.0001,44.2125
+Color,0.19.0,2,"2k lines, 100 deletions",3,25.5251,11.7124
+Color,0.19.0,2,"2k lines, 100 deletions",4,25.6375,11.6624
+Color,0.19.0,2,"2k lines, 100 deletions",5,25.5708,11.5373
+Color,0.19.0,2,"2k lines, 100 deletions",6,26.1542,12.4502
+Color,0.19.0,2,"2k lines, 100 deletions",7,25.621,11.4709
+Color,0.19.0,2,"2k lines, 100 deletions",8,26.6668,11.5583
+Color,0.19.0,2,"2k lines, 100 deletions",9,25.596,11.5291
+Color,0.19.0,2,"1k lines, moved block",1,51.5458,50.971
+Color,0.19.0,2,"1k lines, moved block",2,50.9791,50.5207
+Color,0.19.0,2,"1k lines, moved block",3,50.7457,51.1499
+Color,0.19.0,2,"1k lines, moved block",4,50.9167,52.1957
+Color,0.19.0,2,"1k lines, moved block",5,52.054,51.5543
+Color,0.19.0,2,"1k lines, moved block",6,50.9751,51.9
+Color,0.19.0,2,"1k lines, moved block",7,46.5667,43.8583
+Color,0.19.0,2,"1k lines, moved block",8,52.2124,43.8377
+Color,0.19.0,2,"1k lines, moved block",9,46.8623,44.3834
+Color,0.19.0,2,"1k lines, ambiguous duplicates",1,108.0375,81.7084
+Color,0.19.0,2,"1k lines, ambiguous duplicates",2,105.1665,78.4458
+Color,0.19.0,2,"1k lines, ambiguous duplicates",3,102.3501,76.3915
+Color,0.19.0,2,"1k lines, ambiguous duplicates",4,105.1165,84.7375
+Color,0.19.0,2,"1k lines, ambiguous duplicates",5,106.5542,78.1418
+Color,0.19.0,2,"1k lines, ambiguous duplicates",6,106.8582,79.4583
+Color,0.19.0,2,"1k lines, ambiguous duplicates",7,107.4958,80.7959
+Color,0.19.0,2,"1k lines, ambiguous duplicates",8,106.2497,82.8042
+Color,0.19.0,2,"1k lines, ambiguous duplicates",9,112.0502,80.8
+Color,0.19.0,2,"2k lines, control characters",1,127.0331,105.0292
+Color,0.19.0,2,"2k lines, control characters",2,119.4917,86.2293
+Color,0.19.0,2,"2k lines, control characters",3,104.825,79.7208
+Color,0.19.0,2,"2k lines, control characters",4,105.9877,82.0249
+Color,0.19.0,2,"2k lines, control characters",5,103.8834,81.075
+Color,0.19.0,2,"2k lines, control characters",6,102.379,74.9001
+Color,0.19.0,2,"2k lines, control characters",7,104.2458,76.5124
+Color,0.19.0,2,"2k lines, control characters",8,106.6917,78.9375
+Color,0.19.0,2,"2k lines, control characters",9,100.1958,76.6542
+Color,0.19.0,2,"5k lines, expanded output",1,221.2001,260.1876
+Color,0.19.0,2,"5k lines, expanded output",2,231.1253,179.1168
+Color,0.19.0,2,"5k lines, expanded output",3,336.5666,182.5292
+Color,0.19.0,2,"5k lines, expanded output",4,249.8374,264.5417
+Color,0.19.0,2,"5k lines, expanded output",5,221.6915,172.8959
+Color,0.19.0,2,"5k lines, expanded output",6,227.6834,272.3041
+Color,0.19.0,2,"5k lines, expanded output",7,216.3958,164.4293
+Color,0.19.0,2,"5k lines, expanded output",8,267.0916,161.2959
+Color,0.19.0,2,"5k lines, expanded output",9,220.4082,161.3291
+Color,0.19.0,2,"5k lines, compact output",1,61.2042,42.7417
+Color,0.19.0,2,"5k lines, compact output",2,61.2043,38.6
+Color,0.19.0,2,"5k lines, compact output",3,60.9794,39.4833
+Color,0.19.0,2,"5k lines, compact output",4,61.6418,38.7043
+Color,0.19.0,2,"5k lines, compact output",5,63.7166,38.8709
+Color,0.19.0,2,"5k lines, compact output",6,62.4208,38.2749
+Color,0.19.0,2,"5k lines, compact output",7,62.4625,38.8668
+Color,0.19.0,2,"5k lines, compact output",8,60.9582,38.2582
+Color,0.19.0,2,"5k lines, compact output",9,64.1334,38.6792
+Color,0.19.0,2,"500 lines, all replaced",1,225.6625,74.4459
+Color,0.19.0,2,"500 lines, all replaced",2,224.6874,75.5877
+Color,0.19.0,2,"500 lines, all replaced",3,215.1627,71.4708
+Color,0.19.0,2,"500 lines, all replaced",4,215.475,71.6249
+Color,0.19.0,2,"500 lines, all replaced",5,218.4749,71.821
+Color,0.19.0,2,"500 lines, all replaced",6,215.7251,72.4918
+Color,0.19.0,2,"500 lines, all replaced",7,215.0293,74.7666
+Color,0.19.0,2,"500 lines, all replaced",8,216.6792,71.7544
+Color,0.19.0,2,"500 lines, all replaced",9,214.0998,71.075
+Color,0.19.0,2,200 nested records,1,243.8,122.5665
+Color,0.19.0,2,200 nested records,2,241.2208,118.7208
+Color,0.19.0,2,200 nested records,3,256.5458,117.2084
+Color,0.19.0,2,200 nested records,4,196.1001,155.4627
+Color,0.19.0,2,200 nested records,5,195.8792,106.5251
+Color,0.19.0,2,200 nested records,6,185.0873,106.0791
+Color,0.19.0,2,200 nested records,7,187.2083,104.9126
+Color,0.19.0,2,200 nested records,8,191.1416,109.8457
+Color,0.19.0,2,200 nested records,9,195.6377,149.6543
+Color,0.19.0,2,Map with 300 entries,1,46.3042,43.9498
+Color,0.19.0,2,Map with 300 entries,2,42.7209,39.8833
+Color,0.19.0,2,Map with 300 entries,3,29.1749,19.1584
+Color,0.19.0,2,Map with 300 entries,4,22.1085,13.1749
+Color,0.19.0,2,Map with 300 entries,5,20.2,10.9083
+Color,0.19.0,2,Map with 300 entries,6,20.6083,12.6959
+Color,0.19.0,2,Map with 300 entries,7,21.8167,10.5751
+Color,0.19.0,2,Map with 300 entries,8,21.8249,11.3956
+Color,0.19.0,2,Map with 300 entries,9,20.0166,10.4623
+Color,0.19.0,2,Set with 300 entries,1,50.7792,36.9208
+Color,0.19.0,2,Set with 300 entries,2,52.4959,39.3459
+Color,0.19.0,2,Set with 300 entries,3,43.7791,30.7417
+Color,0.19.0,2,Set with 300 entries,4,36.0748,22.6334
+Color,0.19.0,2,Set with 300 entries,5,36.1542,22.4709
+Color,0.19.0,2,Set with 300 entries,6,37.4958,23.2919
+Color,0.19.0,2,Set with 300 entries,7,37.3334,23.5416
+Color,0.19.0,2,Set with 300 entries,8,37.8833,22.5249
+Color,0.19.0,2,Set with 300 entries,9,36.1916,22.4166
+Color,0.18.0,3,Short assertion,1,1.4375,1.5042
+Color,0.18.0,3,Short assertion,2,1.0125,0.8958
+Color,0.18.0,3,Short assertion,3,0.575,0.5707
+Color,0.18.0,3,Short assertion,4,0.5708,0.5543
+Color,0.18.0,3,Short assertion,5,0.729,0.6626
+Color,0.18.0,3,Short assertion,6,0.4918,0.5042
+Color,0.18.0,3,Short assertion,7,0.4874,0.4791
+Color,0.18.0,3,Short assertion,8,0.4792,0.4708
+Color,0.18.0,3,Short assertion,9,0.6043,0.5918
+Color,0.18.0,3,Unicode and emoji,1,11.6917,10.5414
+Color,0.18.0,3,Unicode and emoji,2,10.4167,11.0877
+Color,0.18.0,3,Unicode and emoji,3,8.3582,8.9377
+Color,0.18.0,3,Unicode and emoji,4,8.8998,9.0251
+Color,0.18.0,3,Unicode and emoji,5,8.1165,8.4498
+Color,0.18.0,3,Unicode and emoji,6,8.5125,9.425
+Color,0.18.0,3,Unicode and emoji,7,8.0583,8.029
+Color,0.18.0,3,Unicode and emoji,8,8.8168,9.5001
+Color,0.18.0,3,Unicode and emoji,9,7.1708,7.2084
+Color,0.18.0,3,"Long string, middle insertion",1,28.5209,21.1335
+Color,0.18.0,3,"Long string, middle insertion",2,27.2124,15.2793
+Color,0.18.0,3,"Long string, middle insertion",3,29.075,23.9458
+Color,0.18.0,3,"Long string, middle insertion",4,30.2668,32.5083
+Color,0.18.0,3,"Long string, middle insertion",5,27.2166,18.2666
+Color,0.18.0,3,"Long string, middle insertion",6,28.2501,18.9374
+Color,0.18.0,3,"Long string, middle insertion",7,19.4041,17.9958
+Color,0.18.0,3,"Long string, middle insertion",8,20.9001,24.2291
+Color,0.18.0,3,"Long string, middle insertion",9,24.4457,19.3
+Color,0.18.0,3,"Repeated text, shifted",1,17.4709,16.6293
+Color,0.18.0,3,"Repeated text, shifted",2,1.275,1.3126
+Color,0.18.0,3,"Repeated text, shifted",3,1.4501,1.3833
+Color,0.18.0,3,"Repeated text, shifted",4,1.2709,1.3
+Color,0.18.0,3,"Repeated text, shifted",5,1.7501,1.5416
+Color,0.18.0,3,"Repeated text, shifted",6,1.4084,1.3
+Color,0.18.0,3,"Repeated text, shifted",7,1.85,2.2416
+Color,0.18.0,3,"Repeated text, shifted",8,1.3668,1.2294
+Color,0.18.0,3,"Repeated text, shifted",9,1.2084,1.3291
+Color,0.18.0,3,"Small file, 30 lines",1,3.4165,3.0295
+Color,0.18.0,3,"Small file, 30 lines",2,3.0415,3.6709
+Color,0.18.0,3,"Small file, 30 lines",3,2.3332,2.25
+Color,0.18.0,3,"Small file, 30 lines",4,1.3876,1.4041
+Color,0.18.0,3,"Small file, 30 lines",5,1.346,1.3164
+Color,0.18.0,3,"Small file, 30 lines",6,1.3709,1.3873
+Color,0.18.0,3,"Small file, 30 lines",7,1.3373,1.3543
+Color,0.18.0,3,"Small file, 30 lines",8,1.3582,1.3376
+Color,0.18.0,3,"Small file, 30 lines",9,1.3834,1.3709
+Color,0.18.0,3,"2k lines, 20 insertions",1,48.9124,57.3623
+Color,0.18.0,3,"2k lines, 20 insertions",2,50.8916,50.3085
+Color,0.18.0,3,"2k lines, 20 insertions",3,47.5835,34.7417
+Color,0.18.0,3,"2k lines, 20 insertions",4,42.8664,45.1499
+Color,0.18.0,3,"2k lines, 20 insertions",5,50.1291,31.6375
+Color,0.18.0,3,"2k lines, 20 insertions",6,48.4039,30.8209
+Color,0.18.0,3,"2k lines, 20 insertions",7,43.5538,32.0084
+Color,0.18.0,3,"2k lines, 20 insertions",8,38.5039,27.6832
+Color,0.18.0,3,"2k lines, 20 insertions",9,39.846,28.0751
+Color,0.18.0,3,"2k lines, 100 deletions",1,28.8001,67.425
+Color,0.18.0,3,"2k lines, 100 deletions",2,27.4291,51.7375
+Color,0.18.0,3,"2k lines, 100 deletions",3,25.7708,11.5709
+Color,0.18.0,3,"2k lines, 100 deletions",4,25.6333,11.4626
+Color,0.18.0,3,"2k lines, 100 deletions",5,26.15,12.2459
+Color,0.18.0,3,"2k lines, 100 deletions",6,25.6458,11.4168
+Color,0.18.0,3,"2k lines, 100 deletions",7,26.7458,11.4834
+Color,0.18.0,3,"2k lines, 100 deletions",8,25.4459,11.396
+Color,0.18.0,3,"2k lines, 100 deletions",9,26.2502,11.4875
+Color,0.18.0,3,"1k lines, moved block",1,51.1291,49.296
+Color,0.18.0,3,"1k lines, moved block",2,53.1167,49.9459
+Color,0.18.0,3,"1k lines, moved block",3,52.1876,49.8792
+Color,0.18.0,3,"1k lines, moved block",4,50.9666,50.475
+Color,0.18.0,3,"1k lines, moved block",5,52.55,50.5168
+Color,0.18.0,3,"1k lines, moved block",6,49.9999,47.9998
+Color,0.18.0,3,"1k lines, moved block",7,45.9166,43.7709
+Color,0.18.0,3,"1k lines, moved block",8,47.0249,44.1208
+Color,0.18.0,3,"1k lines, moved block",9,47.2124,44.4499
+Color,0.18.0,3,"1k lines, ambiguous duplicates",1,110.9957,82.7124
+Color,0.18.0,3,"1k lines, ambiguous duplicates",2,103.1667,76.8043
+Color,0.18.0,3,"1k lines, ambiguous duplicates",3,106.0207,78.2583
+Color,0.18.0,3,"1k lines, ambiguous duplicates",4,106.5667,78.6542
+Color,0.18.0,3,"1k lines, ambiguous duplicates",5,104.2543,77.8334
+Color,0.18.0,3,"1k lines, ambiguous duplicates",6,106.2,79.2833
+Color,0.18.0,3,"1k lines, ambiguous duplicates",7,107.621,80.2541
+Color,0.18.0,3,"1k lines, ambiguous duplicates",8,124.2291,80.7124
+Color,0.18.0,3,"1k lines, ambiguous duplicates",9,109.6166,79.7624
+Color,0.18.0,3,"2k lines, control characters",1,141.8209,103.3167
+Color,0.18.0,3,"2k lines, control characters",2,106.9041,83.6416
+Color,0.18.0,3,"2k lines, control characters",3,107.0791,80.7833
+Color,0.18.0,3,"2k lines, control characters",4,106.6956,81
+Color,0.18.0,3,"2k lines, control characters",5,107.0873,82.2207
+Color,0.18.0,3,"2k lines, control characters",6,102.9375,75.9624
+Color,0.18.0,3,"2k lines, control characters",7,100.9916,75.7417
+Color,0.18.0,3,"2k lines, control characters",8,104.8959,78.4167
+Color,0.18.0,3,"2k lines, control characters",9,100.7583,75.2793
+Color,0.18.0,3,"5k lines, expanded output",1,306.7624,175.3
+Color,0.18.0,3,"5k lines, expanded output",2,220.7959,244.6334
+Color,0.18.0,3,"5k lines, expanded output",3,249.2375,186.9667
+Color,0.18.0,3,"5k lines, expanded output",4,343.7626,187.7626
+Color,0.18.0,3,"5k lines, expanded output",5,220.85,170.9748
+Color,0.18.0,3,"5k lines, expanded output",6,222.9999,223.1375
+Color,0.18.0,3,"5k lines, expanded output",7,219.5957,170.5457
+Color,0.18.0,3,"5k lines, expanded output",8,215.679,264.096
+Color,0.18.0,3,"5k lines, expanded output",9,220.1999,162.8792
+Color,0.18.0,3,"5k lines, compact output",1,61.3042,39.2625
+Color,0.18.0,3,"5k lines, compact output",2,61.4792,38.3792
+Color,0.18.0,3,"5k lines, compact output",3,60.9874,39.904
+Color,0.18.0,3,"5k lines, compact output",4,62.6166,40.7039
+Color,0.18.0,3,"5k lines, compact output",5,60.9002,38.3083
+Color,0.18.0,3,"5k lines, compact output",6,62.7667,39.8959
+Color,0.18.0,3,"5k lines, compact output",7,61.6,39.5458
+Color,0.18.0,3,"5k lines, compact output",8,60.9376,38.4291
+Color,0.18.0,3,"5k lines, compact output",9,64.1416,39.2376
+Color,0.18.0,3,"500 lines, all replaced",1,235.7417,76.2917
+Color,0.18.0,3,"500 lines, all replaced",2,223.296,73.8792
+Color,0.18.0,3,"500 lines, all replaced",3,212.6043,72.1417
+Color,0.18.0,3,"500 lines, all replaced",4,212.5709,72.0956
+Color,0.18.0,3,"500 lines, all replaced",5,213.9959,71.7416
+Color,0.18.0,3,"500 lines, all replaced",6,212.4706,71.8126
+Color,0.18.0,3,"500 lines, all replaced",7,212.9252,71.6916
+Color,0.18.0,3,"500 lines, all replaced",8,216.8626,73.5042
+Color,0.18.0,3,"500 lines, all replaced",9,222.1418,71.9707
+Color,0.18.0,3,200 nested records,1,272.3832,123.1622
+Color,0.18.0,3,200 nested records,2,240.7794,118.6499
+Color,0.18.0,3,200 nested records,3,271.0374,112.3918
+Color,0.18.0,3,200 nested records,4,193.6836,154.4582
+Color,0.18.0,3,200 nested records,5,187.129,103.904
+Color,0.18.0,3,200 nested records,6,186.3043,121.8165
+Color,0.18.0,3,200 nested records,7,186.4458,105.3623
+Color,0.18.0,3,200 nested records,8,206.8959,113.6791
+Color,0.18.0,3,200 nested records,9,193.8543,157.8665
+Color,0.18.0,3,Map with 300 entries,1,46.0376,42.8624
+Color,0.18.0,3,Map with 300 entries,2,44.2083,37.1332
+Color,0.18.0,3,Map with 300 entries,3,29.5042,20.5667
+Color,0.18.0,3,Map with 300 entries,4,22.1707,11.75
+Color,0.18.0,3,Map with 300 entries,5,20.0127,10.8166
+Color,0.18.0,3,Map with 300 entries,6,20.9336,12.2541
+Color,0.18.0,3,Map with 300 entries,7,21.9249,11.6458
+Color,0.18.0,3,Map with 300 entries,8,21.2917,11.5916
+Color,0.18.0,3,Map with 300 entries,9,20.075,10.7124
+Color,0.18.0,3,Set with 300 entries,1,50.5124,37.979
+Color,0.18.0,3,Set with 300 entries,2,52.7625,38.9583
+Color,0.18.0,3,Set with 300 entries,3,39.0459,31.7458
+Color,0.18.0,3,Set with 300 entries,4,36.2794,24.4167
+Color,0.18.0,3,Set with 300 entries,5,36.1208,22.4002
+Color,0.18.0,3,Set with 300 entries,6,38.1168,22.5166
+Color,0.18.0,3,Set with 300 entries,7,36.5,22.5168
+Color,0.18.0,3,Set with 300 entries,8,36.2083,22.2875
+Color,0.18.0,3,Set with 300 entries,9,36.3414,22.4999
+Color,0.19.0,3,Short assertion,1,1.5542,1.5249
+Color,0.19.0,3,Short assertion,2,0.9375,1.1749
+Color,0.19.0,3,Short assertion,3,0.5875,0.5917
+Color,0.19.0,3,Short assertion,4,0.5959,0.5831
+Color,0.19.0,3,Short assertion,5,0.5751,0.5668
+Color,0.19.0,3,Short assertion,6,0.6542,0.6916
+Color,0.19.0,3,Short assertion,7,0.5335,0.5167
+Color,0.19.0,3,Short assertion,8,0.5211,0.4916
+Color,0.19.0,3,Short assertion,9,0.6334,1.0875
+Color,0.19.0,3,Unicode and emoji,1,9.3085,10.2167
+Color,0.19.0,3,Unicode and emoji,2,10.3541,9.35
+Color,0.19.0,3,Unicode and emoji,3,9.5917,9.8126
+Color,0.19.0,3,Unicode and emoji,4,8.1792,8.1417
+Color,0.19.0,3,Unicode and emoji,5,8.0583,8.196
+Color,0.19.0,3,Unicode and emoji,6,8.5334,8.7125
+Color,0.19.0,3,Unicode and emoji,7,7.9835,7.9043
+Color,0.19.0,3,Unicode and emoji,8,9.3541,8.825
+Color,0.19.0,3,Unicode and emoji,9,7.1707,7.1752
+Color,0.19.0,3,"Long string, middle insertion",1,26.8542,17.2959
+Color,0.19.0,3,"Long string, middle insertion",2,30.7707,25.5291
+Color,0.19.0,3,"Long string, middle insertion",3,36.5209,28.7707
+Color,0.19.0,3,"Long string, middle insertion",4,24.429,20.1793
+Color,0.19.0,3,"Long string, middle insertion",5,25.8667,18.6751
+Color,0.19.0,3,"Long string, middle insertion",6,24.1042,23.4208
+Color,0.19.0,3,"Long string, middle insertion",7,25.0042,19.0583
+Color,0.19.0,3,"Long string, middle insertion",8,20.4125,17.475
+Color,0.19.0,3,"Long string, middle insertion",9,22.6415,17.1664
+Color,0.19.0,3,"Repeated text, shifted",1,16.0416,17.3291
+Color,0.19.0,3,"Repeated text, shifted",2,1.3085,1.275
+Color,0.19.0,3,"Repeated text, shifted",3,1.3585,1.3458
+Color,0.19.0,3,"Repeated text, shifted",4,1.2999,1.2794
+Color,0.19.0,3,"Repeated text, shifted",5,1.425,1.3291
+Color,0.19.0,3,"Repeated text, shifted",6,1.3374,1.2584
+Color,0.19.0,3,"Repeated text, shifted",7,1.7374,3.9418
+Color,0.19.0,3,"Repeated text, shifted",8,1.2249,1.1832
+Color,0.19.0,3,"Repeated text, shifted",9,1.2125,1.1875
+Color,0.19.0,3,"Small file, 30 lines",1,3.3206,3.1751
+Color,0.19.0,3,"Small file, 30 lines",2,3.0416,3.2335
+Color,0.19.0,3,"Small file, 30 lines",3,2.5584,2.1875
+Color,0.19.0,3,"Small file, 30 lines",4,1.3664,1.3501
+Color,0.19.0,3,"Small file, 30 lines",5,1.375,1.3627
+Color,0.19.0,3,"Small file, 30 lines",6,1.3457,1.3418
+Color,0.19.0,3,"Small file, 30 lines",7,1.3583,1.3751
+Color,0.19.0,3,"Small file, 30 lines",8,1.3832,1.3293
+Color,0.19.0,3,"Small file, 30 lines",9,1.3876,1.3291
+Color,0.19.0,3,"2k lines, 20 insertions",1,49.0457,59.5624
+Color,0.19.0,3,"2k lines, 20 insertions",2,66.2875,51.5082
+Color,0.19.0,3,"2k lines, 20 insertions",3,49.8333,32.971
+Color,0.19.0,3,"2k lines, 20 insertions",4,43.0876,29.2666
+Color,0.19.0,3,"2k lines, 20 insertions",5,41.2375,27.2459
+Color,0.19.0,3,"2k lines, 20 insertions",6,52.7124,31.4169
+Color,0.19.0,3,"2k lines, 20 insertions",7,41.1627,29.3
+Color,0.19.0,3,"2k lines, 20 insertions",8,41.2124,30.5502
+Color,0.19.0,3,"2k lines, 20 insertions",9,41.3249,28.7375
+Color,0.19.0,3,"2k lines, 100 deletions",1,30.7417,77.1332
+Color,0.19.0,3,"2k lines, 100 deletions",2,27.7541,48.7962
+Color,0.19.0,3,"2k lines, 100 deletions",3,25.4585,11.4834
+Color,0.19.0,3,"2k lines, 100 deletions",4,26.054,11.7708
+Color,0.19.0,3,"2k lines, 100 deletions",5,25.504,11.4207
+Color,0.19.0,3,"2k lines, 100 deletions",6,25.8876,11.8084
+Color,0.19.0,3,"2k lines, 100 deletions",7,25.5085,11.4833
+Color,0.19.0,3,"2k lines, 100 deletions",8,25.5669,12.0332
+Color,0.19.0,3,"2k lines, 100 deletions",9,25.3957,11.4458
+Color,0.19.0,3,"1k lines, moved block",1,50.8667,59.2541
+Color,0.19.0,3,"1k lines, moved block",2,51.0125,49.6043
+Color,0.19.0,3,"1k lines, moved block",3,50.5999,52.3582
+Color,0.19.0,3,"1k lines, moved block",4,51.0418,50.6083
+Color,0.19.0,3,"1k lines, moved block",5,52.0167,50.7542
+Color,0.19.0,3,"1k lines, moved block",6,51.7041,46.8124
+Color,0.19.0,3,"1k lines, moved block",7,46.6543,45.2543
+Color,0.19.0,3,"1k lines, moved block",8,46.85,44.0336
+Color,0.19.0,3,"1k lines, moved block",9,48.7708,44.1874
+Color,0.19.0,3,"1k lines, ambiguous duplicates",1,105.0166,80.4917
+Color,0.19.0,3,"1k lines, ambiguous duplicates",2,106.0959,78.9418
+Color,0.19.0,3,"1k lines, ambiguous duplicates",3,103.0916,77.5208
+Color,0.19.0,3,"1k lines, ambiguous duplicates",4,104.0416,80.6332
+Color,0.19.0,3,"1k lines, ambiguous duplicates",5,105.7584,78.9251
+Color,0.19.0,3,"1k lines, ambiguous duplicates",6,108.8249,79.625
+Color,0.19.0,3,"1k lines, ambiguous duplicates",7,107.6624,79.7459
+Color,0.19.0,3,"1k lines, ambiguous duplicates",8,109.6875,80.7876
+Color,0.19.0,3,"1k lines, ambiguous duplicates",9,109.7043,79.5293
+Color,0.19.0,3,"2k lines, control characters",1,126.2753,110.8792
+Color,0.19.0,3,"2k lines, control characters",2,106.521,83.7375
+Color,0.19.0,3,"2k lines, control characters",3,107.6166,82.2625
+Color,0.19.0,3,"2k lines, control characters",4,105.8749,82.8168
+Color,0.19.0,3,"2k lines, control characters",5,104.4334,80.8539
+Color,0.19.0,3,"2k lines, control characters",6,101.825,74.9998
+Color,0.19.0,3,"2k lines, control characters",7,103.1,77.0168
+Color,0.19.0,3,"2k lines, control characters",8,104.1335,82.5294
+Color,0.19.0,3,"2k lines, control characters",9,102.8166,77.4124
+Color,0.19.0,3,"5k lines, expanded output",1,294.5999,175.3291
+Color,0.19.0,3,"5k lines, expanded output",2,253.575,307.1249
+Color,0.19.0,3,"5k lines, expanded output",3,249.5334,186.7917
+Color,0.19.0,3,"5k lines, expanded output",4,289.2795,173.8208
+Color,0.19.0,3,"5k lines, expanded output",5,223.396,162.6917
+Color,0.19.0,3,"5k lines, expanded output",6,314.0791,174.671
+Color,0.19.0,3,"5k lines, expanded output",7,215.9543,223.5416
+Color,0.19.0,3,"5k lines, expanded output",8,220.6002,161.4707
+Color,0.19.0,3,"5k lines, expanded output",9,226.546,254.2583
+Color,0.19.0,3,"5k lines, compact output",1,62.0874,41.9834
+Color,0.19.0,3,"5k lines, compact output",2,60.9374,40.4584
+Color,0.19.0,3,"5k lines, compact output",3,61.9085,38.3917
+Color,0.19.0,3,"5k lines, compact output",4,61.2709,38.3419
+Color,0.19.0,3,"5k lines, compact output",5,63.5,39.2709
+Color,0.19.0,3,"5k lines, compact output",6,62.2375,39.0457
+Color,0.19.0,3,"5k lines, compact output",7,61.1832,38.3167
+Color,0.19.0,3,"5k lines, compact output",8,62.0959,39.2001
+Color,0.19.0,3,"5k lines, compact output",9,63.5125,38.8959
+Color,0.19.0,3,"500 lines, all replaced",1,226.325,75.0335
+Color,0.19.0,3,"500 lines, all replaced",2,220.5167,74.5414
+Color,0.19.0,3,"500 lines, all replaced",3,212.0458,72.2918
+Color,0.19.0,3,"500 lines, all replaced",4,211.496,71.3249
+Color,0.19.0,3,"500 lines, all replaced",5,212.9042,72.1041
+Color,0.19.0,3,"500 lines, all replaced",6,212.3457,71.7667
+Color,0.19.0,3,"500 lines, all replaced",7,214.9291,71.5041
+Color,0.19.0,3,"500 lines, all replaced",8,216.1167,71.8292
+Color,0.19.0,3,"500 lines, all replaced",9,215.2127,72.2417
+Color,0.19.0,3,200 nested records,1,266.1125,123.7666
+Color,0.19.0,3,200 nested records,2,241.3916,118.5752
+Color,0.19.0,3,200 nested records,3,235.6085,112.4085
+Color,0.19.0,3,200 nested records,4,221.0917,147.6166
+Color,0.19.0,3,200 nested records,5,181.3292,102.8167
+Color,0.19.0,3,200 nested records,6,187.7916,106.3374
+Color,0.19.0,3,200 nested records,7,209.4541,110.4418
+Color,0.19.0,3,200 nested records,8,187.6833,109.5375
+Color,0.19.0,3,200 nested records,9,195.4376,171.7665
+Color,0.19.0,3,Map with 300 entries,1,46.5167,43.2332
+Color,0.19.0,3,Map with 300 entries,2,41.746,39.4667
+Color,0.19.0,3,Map with 300 entries,3,30.1794,19.2125
+Color,0.19.0,3,Map with 300 entries,4,22.5335,11.946
+Color,0.19.0,3,Map with 300 entries,5,19.9456,10.8751
+Color,0.19.0,3,Map with 300 entries,6,20.2124,12.4666
+Color,0.19.0,3,Map with 300 entries,7,19.9207,10.4415
+Color,0.19.0,3,Map with 300 entries,8,20.8167,11.1793
+Color,0.19.0,3,Map with 300 entries,9,19.9457,10.5418
+Color,0.19.0,3,Set with 300 entries,1,52.475,38.1375
+Color,0.19.0,3,Set with 300 entries,2,53.1332,39.4669
+Color,0.19.0,3,Set with 300 entries,3,44.8165,30.4084
+Color,0.19.0,3,Set with 300 entries,4,36.4208,22.4001
+Color,0.19.0,3,Set with 300 entries,5,36.8208,22.2248
+Color,0.19.0,3,Set with 300 entries,6,37.6126,22.5459
+Color,0.19.0,3,Set with 300 entries,7,36.7459,22.2334
+Color,0.19.0,3,Set with 300 entries,8,36.1876,22.4251
+Color,0.19.0,3,Set with 300 entries,9,38.1459,22.3335

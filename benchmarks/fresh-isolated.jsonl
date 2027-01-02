@@ -1,0 +1,96 @@
+{"version":"18","color":"0","name":"Short assertion","sum":36300,"us":0.334}
+{"version":"18","color":"0","name":"Long string, middle insertion","sum":1650,"us":19.416}
+{"version":"18","color":"0","name":"Repeated text, shifted","sum":1650,"us":1.125}
+{"version":"18","color":"0","name":"Small file, 30 lines","sum":189200,"us":1.083}
+{"version":"18","color":"0","name":"2k lines, 20 insertions","sum":3357750,"us":27.25}
+{"version":"18","color":"0","name":"1k lines, moved block","sum":4785550,"us":37.167}
+{"version":"18","color":"0","name":"500 lines, all replaced","sum":550000,"us":201.167}
+{"version":"18","color":"0","name":"200 nested records","sum":471350,"us":180.584}
+{"version":"19","color":"0","name":"Short assertion","sum":36300,"us":0.334}
+{"version":"19","color":"0","name":"Long string, middle insertion","sum":1650,"us":15.875}
+{"version":"19","color":"0","name":"Repeated text, shifted","sum":1650,"us":1.125}
+{"version":"19","color":"0","name":"Small file, 30 lines","sum":189200,"us":1.125}
+{"version":"19","color":"0","name":"2k lines, 20 insertions","sum":3357750,"us":23.583}
+{"version":"19","color":"0","name":"1k lines, moved block","sum":4785550,"us":36.833}
+{"version":"19","color":"0","name":"500 lines, all replaced","sum":550000,"us":57}
+{"version":"19","color":"0","name":"200 nested records","sum":471350,"us":97.916}
+{"version":"18","color":"1","name":"Short assertion","sum":63250,"us":0.458}
+{"version":"18","color":"1","name":"Long string, middle insertion","sum":1650,"us":18}
+{"version":"18","color":"1","name":"Repeated text, shifted","sum":1650,"us":1.125}
+{"version":"18","color":"1","name":"Small file, 30 lines","sum":266200,"us":1.375}
+{"version":"18","color":"1","name":"2k lines, 20 insertions","sum":4558950,"us":37.333}
+{"version":"18","color":"1","name":"1k lines, moved block","sum":6556550,"us":45.292}
+{"version":"18","color":"1","name":"500 lines, all replaced","sum":550000,"us":201.416}
+{"version":"18","color":"1","name":"200 nested records","sum":741400,"us":182.042}
+{"version":"19","color":"1","name":"Short assertion","sum":63250,"us":0.459}
+{"version":"19","color":"1","name":"Long string, middle insertion","sum":1650,"us":17.084}
+{"version":"19","color":"1","name":"Repeated text, shifted","sum":1650,"us":1.166}
+{"version":"19","color":"1","name":"Small file, 30 lines","sum":266200,"us":1.375}
+{"version":"19","color":"1","name":"2k lines, 20 insertions","sum":4558950,"us":26.667}
+{"version":"19","color":"1","name":"1k lines, moved block","sum":6556550,"us":43.125}
+{"version":"19","color":"1","name":"500 lines, all replaced","sum":550000,"us":58}
+{"version":"19","color":"1","name":"200 nested records","sum":741400,"us":97.792}
+{"version":"19","color":"0","name":"Short assertion","sum":36300,"us":0.334}
+{"version":"19","color":"0","name":"Long string, middle insertion","sum":1650,"us":16.167}
+{"version":"19","color":"0","name":"Repeated text, shifted","sum":1650,"us":1.125}
+{"version":"19","color":"0","name":"Small file, 30 lines","sum":189200,"us":1.083}
+{"version":"19","color":"0","name":"2k lines, 20 insertions","sum":3357750,"us":23.334}
+{"version":"19","color":"0","name":"1k lines, moved block","sum":4785550,"us":36.792}
+{"version":"19","color":"0","name":"500 lines, all replaced","sum":550000,"us":57.208}
+{"version":"19","color":"0","name":"200 nested records","sum":471350,"us":94.25}
+{"version":"18","color":"0","name":"Short assertion","sum":36300,"us":0.333}
+{"version":"18","color":"0","name":"Long string, middle insertion","sum":1650,"us":17.708}
+{"version":"18","color":"0","name":"Repeated text, shifted","sum":1650,"us":1.125}
+{"version":"18","color":"0","name":"Small file, 30 lines","sum":189200,"us":1.083}
+{"version":"18","color":"0","name":"2k lines, 20 insertions","sum":3357750,"us":27.084}
+{"version":"18","color":"0","name":"1k lines, moved block","sum":4785550,"us":37.209}
+{"version":"18","color":"0","name":"500 lines, all replaced","sum":550000,"us":201.667}
+{"version":"18","color":"0","name":"200 nested records","sum":471350,"us":180.792}
+{"version":"19","color":"1","name":"Short assertion","sum":63250,"us":0.458}
+{"version":"19","color":"1","name":"Long string, middle insertion","sum":1650,"us":15.541}
+{"version":"19","color":"1","name":"Repeated text, shifted","sum":1650,"us":1.167}
+{"version":"19","color":"1","name":"Small file, 30 lines","sum":266200,"us":1.375}
+{"version":"19","color":"1","name":"2k lines, 20 insertions","sum":4558950,"us":26.875}
+{"version":"19","color":"1","name":"1k lines, moved block","sum":6556550,"us":43.292}
+{"version":"19","color":"1","name":"500 lines, all replaced","sum":550000,"us":57.209}
+{"version":"19","color":"1","name":"200 nested records","sum":741400,"us":99.834}
+{"version":"18","color":"1","name":"Short assertion","sum":63250,"us":0.459}
+{"version":"18","color":"1","name":"Long string, middle insertion","sum":1650,"us":17.833}
+{"version":"18","color":"1","name":"Repeated text, shifted","sum":1650,"us":1.166}
+{"version":"18","color":"1","name":"Small file, 30 lines","sum":266200,"us":1.375}
+{"version":"18","color":"1","name":"2k lines, 20 insertions","sum":4558950,"us":37.417}
+{"version":"18","color":"1","name":"1k lines, moved block","sum":6556550,"us":45.292}
+{"version":"18","color":"1","name":"500 lines, all replaced","sum":550000,"us":202.417}
+{"version":"18","color":"1","name":"200 nested records","sum":741400,"us":183.167}
+{"version":"18","color":"0","name":"Short assertion","sum":36300,"us":0.375}
+{"version":"18","color":"0","name":"Long string, middle insertion","sum":1650,"us":17.667}
+{"version":"18","color":"0","name":"Repeated text, shifted","sum":1650,"us":1.125}
+{"version":"18","color":"0","name":"Small file, 30 lines","sum":189200,"us":1.083}
+{"version":"18","color":"0","name":"2k lines, 20 insertions","sum":3357750,"us":27.208}
+{"version":"18","color":"0","name":"1k lines, moved block","sum":4785550,"us":37.209}
+{"version":"18","color":"0","name":"500 lines, all replaced","sum":550000,"us":200.833}
+{"version":"18","color":"0","name":"200 nested records","sum":471350,"us":180.417}
+{"version":"19","color":"0","name":"Short assertion","sum":36300,"us":0.334}
+{"version":"19","color":"0","name":"Long string, middle insertion","sum":1650,"us":15.584}
+{"version":"19","color":"0","name":"Repeated text, shifted","sum":1650,"us":1.125}
+{"version":"19","color":"0","name":"Small file, 30 lines","sum":189200,"us":1.125}
+{"version":"19","color":"0","name":"2k lines, 20 insertions","sum":3357750,"us":23.333}
+{"version":"19","color":"0","name":"1k lines, moved block","sum":4785550,"us":36.75}
+{"version":"19","color":"0","name":"500 lines, all replaced","sum":550000,"us":57.042}
+{"version":"19","color":"0","name":"200 nested records","sum":471350,"us":94.541}
+{"version":"18","color":"1","name":"Short assertion","sum":63250,"us":0.458}
+{"version":"18","color":"1","name":"Long string, middle insertion","sum":1650,"us":18.042}
+{"version":"18","color":"1","name":"Repeated text, shifted","sum":1650,"us":1.125}
+{"version":"18","color":"1","name":"Small file, 30 lines","sum":266200,"us":1.375}
+{"version":"18","color":"1","name":"2k lines, 20 insertions","sum":4558950,"us":37.291}
+{"version":"18","color":"1","name":"1k lines, moved block","sum":6556550,"us":45.416}
+{"version":"18","color":"1","name":"500 lines, all replaced","sum":550000,"us":201.708}
+{"version":"18","color":"1","name":"200 nested records","sum":741400,"us":181.375}
+{"version":"19","color":"1","name":"Short assertion","sum":63250,"us":0.459}
+{"version":"19","color":"1","name":"Long string, middle insertion","sum":1650,"us":15.5}
+{"version":"19","color":"1","name":"Repeated text, shifted","sum":1650,"us":1.125}
+{"version":"19","color":"1","name":"Small file, 30 lines","sum":266200,"us":1.375}
+{"version":"19","color":"1","name":"2k lines, 20 insertions","sum":4558950,"us":26.833}
+{"version":"19","color":"1","name":"1k lines, moved block","sum":6556550,"us":43.333}
+{"version":"19","color":"1","name":"500 lines, all replaced","sum":550000,"us":57.416}
+{"version":"19","color":"1","name":"200 nested records","sum":741400,"us":92.792}

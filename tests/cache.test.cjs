@@ -135,6 +135,65 @@ function changingInputs({check}) {
   check('diffStringsRaw', modified, long, false);
 }
 
+function windowTemplate() {
+  const {createWindow} = require('../js/shapes.cjs');
+  if (!createWindow) return;
+  const format = '\x82- \x03\n+ ';
+  const render = createWindow(format);
+  assert.equal(render(1, 'old', 'new'), '- old\n+ new');
+  assert.equal(render(1, 'old'), undefined);
+  assert.equal(render(1, 'old', 'new', 'extra'), undefined);
+  assert.equal(createWindow(format.slice(0, -1))(1, 'old', 'new'), undefined);
+}
+
+function freshWindows({check}) {
+  const chalk = require('chalk');
+  const level = chalk.level;
+  let id = 0;
+  try {
+    for (const color of [0, 1, 0]) {
+      chalk.level = color;
+      for (const edits of [[0, 40, 127], [0, 41, 127], [0, 41, 120], [4, 39, 123], [30, 41], [30, 42], [0, 40, 127]]) {
+        for (const tail of ['a', 'b', 'c', '', '\x01', 'd', '\u0141', '\ud800', '\\', 'x'.repeat(65536)]) {
+          const prefix = ++id + ' ';
+          const a = Array.from({length: 128}, (_, i) => prefix + i);
+          a[edits[1] + 1] = tail;
+          if (tail === 'b') a[edits[1] - 1] = a[edits[1]];
+          if (tail === 'c') a[edits[1] + 1] = a[edits[1]];
+          const b = a.map((line, i) => edits.includes(i) ? 'replacement ' + prefix + i : line);
+          check('diffLinesUnified', a, b, compactOptions);
+        }
+      }
+    }
+  } finally {
+    chalk.level = level;
+  }
+}
+
+function largeWindows({check}) {
+  // Exercise all 128 disjoint windows, including the maximum argument count.
+  for (const suffix of ['warm', 'ready', 'plain', 'duplicate', 'wide', 'again']) {
+    const a = Array.from({length: 4096}, (_, i) => suffix + ' common prefix ' + i);
+    const at = 2048 + 16;
+    if (suffix === 'duplicate') a[at - 1] = a[at];
+    if (suffix === 'wide') a[at + 1] += '\u0141';
+    const b = a.map((line, i) => i % 32 === 16 ? line + ' changed' : line);
+    check('diffLinesUnified', a, b, compactOptions);
+  }
+}
+
+function retainedWindows() {
+  const jest = require('jest-diff');
+  const outputs = [];
+  for (let id = 0; id < 12; id++) {
+    const a = Array.from({length: 4096}, (_, i) => id + ' common prefix ' + i);
+    const b = a.map((line, i) => i % 32 === 16 ? line + ' changed' : line);
+    outputs.push([port.diffLinesUnified(a, b, compactOptions), jest.diffLinesUnified(a, b, compactOptions)]);
+  }
+  // Read earlier strings only after later renders have reused the layout.
+  for (const [actual, expected] of outputs) assert.equal(actual, expected);
+}
+
 function snapshotBudget({check}) {
   const {snapshot} = require('../js/lines/cache.cjs');
   const left = Array.from({length: 32768}, (_, i) => 'item ' + i);
@@ -143,12 +202,11 @@ function snapshotBudget({check}) {
     right[0] = value;
     return right;
   });
-  for (const right of [...variants, ...variants]) {
+  // Retry both variants because a budget reset can erase their first visits.
+  for (const right of [...variants, ...variants, variants[1], variants[2]]) {
     check('diffLinesUnified', left, right, compactOptions);
   }
-  if (require('chalk').level === 0) {
-    assert.ok(snapshot(left, variants[2]));
-  }
+  assert.ok(snapshot(left, variants[2]));
   assert.equal(snapshot(left, variants[0]), undefined);
   variants[0][left.length - 1] = 'new last line';
   check('diffLinesUnified', left, variants[0], compactOptions);
@@ -166,13 +224,22 @@ function snapshotAdmission({check}) {
   assert.equal(snapshot(left, a), undefined);
   compare(a);
   compare(b);
-  if (require('chalk').level === 0) {
-    const first = snapshot(left, a);
-    const second = snapshot(left, b);
-    assert.equal(first.a, second.a);
-    assert.notEqual(first.a, left);
-    assert.notEqual(first.b, second.b);
+  const first = snapshot(left, a);
+  const second = snapshot(left, b);
+  assert.equal(first.a, second.a);
+  assert.notEqual(first.a, left);
+  assert.notEqual(first.b, second.b);
+
+  const chalk = require('chalk');
+  const level = chalk.level;
+  try {
+    chalk.level = level ? 0 : 1;
+    compare(a);
+    compare(a);
+  } finally {
+    chalk.level = level;
   }
+  compare(a);
   check('diffLinesUnified', left, a, {...compactOptions, includeChangeCounts: true});
   compare(b);
   a[0] = 'x'.repeat(4_194_305);
@@ -215,4 +282,4 @@ function renderedSpans({check}) {
   }
 }
 
-module.exports = {alignment, lineMutations, changingInputs, snapshotBudget, snapshotAdmission, visibleControls, renderedSpans};
+module.exports = {alignment, lineMutations, changingInputs, windowTemplate, freshWindows, largeWindows, retainedWindows, snapshotBudget, snapshotAdmission, visibleControls, renderedSpans};

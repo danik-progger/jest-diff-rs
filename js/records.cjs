@@ -1,6 +1,9 @@
 'use strict';
 const {isProxy} = require('node:util').types;
+const {isolatedEdits} = require('./lines/edits.cjs');
+const compactOptions = require('./lines/options.cjs');
 const uniformRows = require('./shapes.cjs');
+const {sameShape, packedPair} = uniformRows;
 const MIN_SPARSE_ROWS = 64;
 const MAX_EDIT_FRACTION = 1 / 8;
 const getter = Object.prototype.__lookupGetter__;
@@ -66,11 +69,12 @@ function records(a, b, options, contextLines) {
   ) {
     const edits = sparseEdits(a, b);
     if (edits) return formatVisibleRows(a, b, edits, contextLines);
+    return formatAllRows(a, b, contextLines);
   }
   return formatAllRows(a, b);
 }
 
-function formatAllRows(a, b) {
+function formatAllRows(a, b, contextLines) {
   const left = ['Array ['],
     right = ['Array ['];
   let shape, fields;
@@ -92,7 +96,11 @@ function formatAllRows(a, b) {
     for (let j = 0; j < fields.length; j++) {
       const {key, label} = fields[j];
       const before = dataValue(x, key);
-      if (!isPrintable(before)) return;
+      if (!isPrintable(before)) {
+        if (contextLines !== undefined && typeof before === 'object')
+          return nestedRows(a, b, contextLines);
+        return;
+      }
       const line = label + text(before) + ',';
       left.push(line);
       const after = x === y ? before : dataValue(y, key);
@@ -105,19 +113,6 @@ function formatAllRows(a, b) {
   left.push(']');
   right.push(']');
   return {left, right};
-}
-function compactOptions(options) {
-  if (
-    !options ||
-    isProxy(options) ||
-    Object.getPrototypeOf(options) !== Object.prototype ||
-    Reflect.ownKeys(options).length !== 1 ||
-    'value' in Object.prototype ||
-    'contextLines' in Object.prototype
-  )
-    return false;
-  const expand = Object.getOwnPropertyDescriptor(options, 'expand');
-  return expand?.enumerable && expand.value === false;
 }
 
 const invalid = Symbol('accessor or hidden field');
@@ -205,4 +200,149 @@ function formatVisibleRows(a, b, {field, changes, fields}, contextLines) {
   }
   return {left, right, positions: changes.map(i => i * stride + offset)};
 }
+
+// Jest compares unindented lines. Indent visible spans only after proving the alignment.
+function nestedRows(a, b, contextLines) {
+  const left = ['Array ['];
+  const right = ['Array ['];
+  const padding = [''];
+
+  let length = 1;
+  const edits = [];
+  function append(indent, line, other = line) {
+    if (line !== other) edits.push(length);
+    padding[length] = indent;
+    left[length] = line;
+    right[length++] = other;
+  }
+
+  // V8 shapes cover named fields only. Check the key count for extra indexed properties.
+  const layouts = [];
+  function layout(x, depth) {
+    const cached = layouts[depth];
+    if (cached && sameShape?.(cached.sample, x) && Object.keys(x).length === cached.fields.length)
+      return cached;
+    const keys = keysOf(x);
+    if (!keys?.length || keys.some(key => special.test(key))) return;
+    const sample =
+      sameShape && keys.length <= 10 && !keys.some(key => /^\d/.test(key))
+        ? JSON.parse('{' + keys.map(key => JSON.stringify(key) + ':null').join(',') + '}')
+        : null;
+    const fields = keys.sort().map(key => ({key, label: '"' + key + '": '}));
+    const direct = sample && sameShape(sample, x);
+    const shape = {fields, sample, direct};
+    if (direct) layouts[depth] = shape;
+    return shape;
+  }
+
+  // Count shared subtrees outside the context without constructing their lines.
+  function countLines(x, depth) {
+    if (depth > 12 || !x || typeof x !== 'object' || isProxy(x)) return NaN;
+    let n = 2;
+    if (Array.isArray(x)) {
+      if (!packedPair(x, x) || !x.length) return NaN;
+      for (let i = 0; i < x.length; i++) n += isPrintable(x[i]) ? 1 : countLines(x[i], depth + 2);
+    } else {
+      const shape = layout(x, depth);
+      if (!shape?.direct) return NaN;
+      for (const {key} of shape.fields) {
+        const v = x[key];
+        n += isPrintable(v) ? 1 : countLines(v, depth + 2);
+      }
+    }
+    return n;
+  }
+
+  function visit(x, y, indent, label) {
+    if (isPrintable(x)) {
+      if (!Object.is(x, y) && !isPrintable(y)) return false;
+      const line = label + text(x) + ',';
+      append(indent, line, Object.is(x, y) ? line : label + text(y) + ',');
+      return true;
+    }
+    // shortcut: let pretty-format handle cycles and structures deeper than six levels.
+    if (indent.length > 12 || !x || typeof x !== 'object' || isProxy(x)) return false;
+    const child = indent + '  ';
+    if (Array.isArray(x)) {
+      const direct = packedPair(x, y);
+      if (!direct && (!plainArray(x) || (x !== y && !plainArray(y)))) return false;
+      if (!x.length || x.length !== y.length) return false;
+      append(indent, label + 'Array [');
+      for (let i = 0; i < x.length; i++) {
+        const value = direct ? x[i] : dataValue(x, i);
+        const other = x === y ? value : direct ? y[i] : dataValue(y, i);
+        if (!visit(value, other, child, '')) return false;
+      }
+      append(indent, '],');
+    } else {
+      const shape = layout(x, indent.length);
+      if (!shape || (x !== y && !sameKeys(keysOf(y), keysOf(x)))) return false;
+      append(indent, label + 'Object {');
+      for (const field of shape.fields) {
+        const value = shape.direct ? x[field.key] : dataValue(x, field.key);
+        const other = x === y ? value : dataValue(y, field.key);
+        if (!visit(value, other, child, field.label)) return false;
+      }
+      append(indent, '},');
+    }
+    return true;
+  }
+
+  const packed = packedPair(a, b);
+  // Keep primitive rows visible too. They occupy less space than a record.
+  const anchors = [];
+  if (packed) {
+    for (let i = 0; i < a.length && anchors.length <= contextLines; i++) {
+      if (a[i] !== b[i] || !a[i] || typeof a[i] !== 'object') anchors.push(i);
+    }
+  }
+  // A nonempty object or array occupies at least three lines.
+  const radius = Math.ceil(contextLines / 3);
+  const sparse = anchors.length > 0 && anchors.length <= contextLines;
+  let next = 0;
+  for (let i = 0; i < a.length; i++) {
+    if (sparse) {
+      if (anchors[next] < i) next++;
+      const before = anchors[next - 1] ?? -Infinity;
+      const after = anchors[next] ?? Infinity;
+      if (i - before > radius && after - i > radius) {
+        const n = countLines(a[i], 2);
+        if (n) {
+          length += n;
+          continue;
+        }
+      }
+    }
+    if (!visit(packed ? a[i] : dataValue(a, i), packed ? b[i] : dataValue(b, i), '  ', '')) return;
+  }
+  append('', ']');
+  const positions = sparse ? localEdits() : isolatedEdits(left, right);
+  if (!positions) return;
+
+  // With k substitutions, a competing alignment can shift at most k lines.
+  function localEdits() {
+    if (!edits.length || edits.length > contextLines) return;
+    let last = -2;
+    for (const i of edits) {
+      if (i === last + 1 || left[i] === left[i - 1] || left[i] === left[i + 1]) return;
+      const end = Math.min(left.length, i + edits.length + 1);
+      for (let j = Math.max(0, i - edits.length); j < end; j++)
+        if (left[j] === right[i]) return;
+      last = i;
+    }
+    return edits;
+  }
+
+  let end = 0;
+  for (const at of positions) {
+    const start = Math.max(end, at - contextLines);
+    end = Math.min(at + contextLines + 1, left.length);
+    for (let i = start; i < end; i++) {
+      left[i] = padding[i] + left[i];
+      right[i] = padding[i] + right[i];
+    }
+  }
+  return {left, right, positions};
+}
+
 module.exports = records;

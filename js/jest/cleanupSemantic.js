@@ -19,8 +19,7 @@
  */
 
 /**
- * @fileoverview Computes the difference between two texts to create a patch.
- * Applies the patch onto another text, allowing for errors.
+ * @fileoverview Semantic cleanup for Jest diffs.
  * @author fraser@google.com (Neil Fraser)
  */
 
@@ -34,18 +33,13 @@
  * 5. Add exports
  */
 
-/**
- * The data structure representing a diff is an array of tuples:
- * [[DIFF_DELETE, 'Hello'], [DIFF_INSERT, 'Goodbye'], [DIFF_EQUAL, ' world.']]
- * which means: delete 'Hello', add 'Goodbye' and keep ' world.'
- */
+// Each operation pairs a numeric tag with the text it consumes or produces.
 var DIFF_DELETE = -1;
 var DIFF_INSERT = 1;
 var DIFF_EQUAL = 0;
 
 /**
- * Class representing one diff tuple.
- * Attempts to look like a two-element array (which is what this used to be).
+ * Jest exposes tuple indices on Diff instances for compatibility.
  * @param {number} op Operation, one of: DIFF_DELETE, DIFF_INSERT, DIFF_EQUAL.
  * @param {string} text Text to be deleted, inserted, or retained.
  * @constructor
@@ -59,19 +53,11 @@ class Diff {
   }
 }
 
-/**
- * Determine the common prefix of two strings.
- * @param {string} text1 First string.
- * @param {string} text2 Second string.
- * @return {number} The number of characters common to the start of each
- *     string.
- */
+// Prefix and suffix lengths count UTF-16 code units.
 var diff_commonPrefix = function (text1, text2) {
-  // Quick check for common null cases.
   if (!text1 || !text2 || text1.charAt(0) != text2.charAt(0)) {
     return 0;
   }
-  // Binary search.
   // Performance analysis: https://neil.fraser.name/news/2007/10/09/
   var pointermin = 0;
   var pointermax = Math.min(text1.length, text2.length);
@@ -89,18 +75,10 @@ var diff_commonPrefix = function (text1, text2) {
   return pointermid;
 };
 
-/**
- * Determine the common suffix of two strings.
- * @param {string} text1 First string.
- * @param {string} text2 Second string.
- * @return {number} The number of characters common to the end of each string.
- */
 var diff_commonSuffix = function (text1, text2) {
-  // Quick check for common null cases.
   if (!text1 || !text2 || text1.charAt(text1.length - 1) != text2.charAt(text2.length - 1)) {
     return 0;
   }
-  // Binary search.
   // Performance analysis: https://neil.fraser.name/news/2007/10/09/
   var pointermin = 0;
   var pointermax = Math.min(text1.length, text2.length);
@@ -121,19 +99,10 @@ var diff_commonSuffix = function (text1, text2) {
   return pointermid;
 };
 
-/**
- * Determine if the suffix of one string is the prefix of another.
- * @param {string} text1 First string.
- * @param {string} text2 Second string.
- * @return {number} The number of characters common to the end of the first
- *     string and the start of the second string.
- * @private
- */
+// Return the longest suffix of text1 that also starts text2, in UTF-16 units.
 var diff_commonOverlap_ = function (text1, text2) {
-  // Cache the text lengths to prevent multiple calls.
   var text1_length = text1.length;
   var text2_length = text2.length;
-  // Eliminate the null case.
   if (text1_length == 0 || text2_length == 0) {
     return 0;
   }
@@ -146,13 +115,11 @@ var diff_commonOverlap_ = function (text1, text2) {
     text2 = text2.substring(0, text1_length);
   }
   var text_length = Math.min(text1_length, text2_length);
-  // Quick check for the worst case.
   if (text1 == text2) {
     return text_length;
   }
 
-  // Start by looking for a single character match
-  // and increase length until no match is found.
+  // Each longer overlap must include the shorter match.
   // Performance analysis: https://neil.fraser.name/news/2010/11/04/
   var best = 0;
   var length = 1;
@@ -170,18 +137,14 @@ var diff_commonOverlap_ = function (text1, text2) {
   }
 };
 
-/**
- * Reduce the number of edits by eliminating semantically trivial equalities.
- * @param {!Array.<!diff_match_patch.Diff>} diffs Array of diff tuples.
- */
+// Fold small equalities into adjacent edits in place.
 var diff_cleanupSemantic = function (diffs) {
   var changes = false;
   var equalities = []; // Stack of indices where equalities are found.
   var equalitiesLength = 0; // Keeping our own length var is faster in JS.
   /** @type {?string} */
   var lastEquality = null;
-  // Always equal to diffs[equalities[equalitiesLength - 1]][1]
-  var pointer = 0; // Index of current position.
+  var pointer = 0;
   // Number of characters that changed prior to the equality.
   var length_insertions1 = 0;
   var length_deletions1 = 0;
@@ -190,7 +153,6 @@ var diff_cleanupSemantic = function (diffs) {
   var length_deletions2 = 0;
   while (pointer < diffs.length) {
     if (diffs[pointer][0] == DIFF_EQUAL) {
-      // Equality found.
       equalities[equalitiesLength++] = pointer;
       length_insertions1 = length_insertions2;
       length_deletions1 = length_deletions2;
@@ -198,29 +160,24 @@ var diff_cleanupSemantic = function (diffs) {
       length_deletions2 = 0;
       lastEquality = diffs[pointer][1];
     } else {
-      // An insertion or deletion.
       if (diffs[pointer][0] == DIFF_INSERT) {
         length_insertions2 += diffs[pointer][1].length;
       } else {
         length_deletions2 += diffs[pointer][1].length;
       }
-      // Eliminate an equality that is smaller or equal to the edits on both
-      // sides of it.
+      // Keep an equality if it exceeds the larger edit on either side.
       if (
         lastEquality &&
         lastEquality.length <= Math.max(length_insertions1, length_deletions1) &&
         lastEquality.length <= Math.max(length_insertions2, length_deletions2)
       ) {
-        // Duplicate record.
         diffs.splice(equalities[equalitiesLength - 1], 0, new Diff(DIFF_DELETE, lastEquality));
-        // Change second copy to insert.
         diffs[equalities[equalitiesLength - 1] + 1][0] = DIFF_INSERT;
-        // Throw away the equality we just deleted.
         equalitiesLength--;
-        // Throw away the previous equality (it needs to be reevaluated).
+        // Merging the edits can also make the previous equality redundant.
         equalitiesLength--;
         pointer = equalitiesLength > 0 ? equalities[equalitiesLength - 1] : -1;
-        length_insertions1 = 0; // Reset the counters.
+        length_insertions1 = 0;
         length_deletions1 = 0;
         length_insertions2 = 0;
         length_deletions2 = 0;
@@ -231,18 +188,12 @@ var diff_cleanupSemantic = function (diffs) {
     pointer++;
   }
 
-  // Normalize the diff.
   if (changes) {
     diff_cleanupMerge(diffs);
   }
   diff_cleanupSemanticLossless(diffs);
 
-  // Find any overlaps between deletions and insertions.
-  // e.g: <del>abcxxx</del><ins>xxxdef</ins>
-  //   -> <del>abc</del>xxx<ins>def</ins>
-  // e.g: <del>xxxabc</del><ins>defxxx</ins>
-  //   -> <ins>def</ins>xxx<del>abc</del>
-  // Only extract an overlap if it is as big as the edit ahead or behind it.
+  // Extract the longer overlap when it covers at least half of either edit.
   pointer = 1;
   while (pointer < diffs.length) {
     if (diffs[pointer - 1][0] == DIFF_DELETE && diffs[pointer][0] == DIFF_INSERT) {
@@ -252,7 +203,6 @@ var diff_cleanupSemantic = function (diffs) {
       var overlap_length2 = diff_commonOverlap_(insertion, deletion);
       if (overlap_length1 >= overlap_length2) {
         if (overlap_length1 >= deletion.length / 2 || overlap_length1 >= insertion.length / 2) {
-          // Overlap found.  Insert an equality and trim the surrounding edits.
           diffs.splice(pointer, 0, new Diff(DIFF_EQUAL, insertion.substring(0, overlap_length1)));
           diffs[pointer - 1][1] = deletion.substring(0, deletion.length - overlap_length1);
           diffs[pointer + 1][1] = insertion.substring(overlap_length1);
@@ -260,8 +210,7 @@ var diff_cleanupSemantic = function (diffs) {
         }
       } else {
         if (overlap_length2 >= deletion.length / 2 || overlap_length2 >= insertion.length / 2) {
-          // Reverse overlap found.
-          // Insert an equality and swap and trim the surrounding edits.
+          // A reverse overlap puts the insertion before the deletion.
           diffs.splice(pointer, 0, new Diff(DIFF_EQUAL, deletion.substring(0, overlap_length2)));
           diffs[pointer - 1][0] = DIFF_INSERT;
           diffs[pointer - 1][1] = insertion.substring(0, insertion.length - overlap_length2);
@@ -276,34 +225,15 @@ var diff_cleanupSemantic = function (diffs) {
   }
 };
 
-/**
- * Look for single edits surrounded on both sides by equalities
- * which can be shifted sideways to align the edit to a word boundary.
- * e.g: The c<ins>at c</ins>ame. -> The <ins>cat </ins>came.
- * @param {!Array.<!diff_match_patch.Diff>} diffs Array of diff tuples.
- */
+// Shift isolated edits toward word boundaries without changing either input.
 var diff_cleanupSemanticLossless = function (diffs) {
-  /**
-   * Given two strings, compute a score representing whether the internal
-   * boundary falls on logical boundaries.
-   * Scores range from 6 (best) to 0 (worst).
-   * Closure, but does not reference any external variables.
-   * @param {string} one First string.
-   * @param {string} two Second string.
-   * @return {number} The score.
-   * @private
-   */
+  // Boundary scores range from 0 inside a word to 6 at a text edge.
   function diff_cleanupSemanticScore_(one, two) {
     if (!one || !two) {
-      // Edges are the best.
       return 6;
     }
 
-    // Each port of this function behaves slightly differently due to
-    // subtle differences in each language's definition of things like
-    // 'whitespace'.  Since this function's purpose is largely cosmetic,
-    // the choice has been made to use each language's native features
-    // rather than force total conformity.
+    // Whitespace follows JavaScript rules and may differ across ports.
     var char1 = one.charAt(one.length - 1);
     var char2 = two.charAt(0);
     var nonAlphaNumeric1 = char1.match(nonAlphaNumericRegex_);
@@ -315,33 +245,27 @@ var diff_cleanupSemanticLossless = function (diffs) {
     var blankLine1 = lineBreak1 && one.match(blanklineEndRegex_);
     var blankLine2 = lineBreak2 && two.match(blanklineStartRegex_);
     if (blankLine1 || blankLine2) {
-      // Five points for blank lines.
       return 5;
     } else if (lineBreak1 || lineBreak2) {
-      // Four points for line breaks.
       return 4;
     } else if (nonAlphaNumeric1 && !whitespace1 && whitespace2) {
-      // Three points for end of sentences.
+      // Sentence endings outrank ordinary spaces.
       return 3;
     } else if (whitespace1 || whitespace2) {
-      // Two points for whitespace.
       return 2;
     } else if (nonAlphaNumeric1 || nonAlphaNumeric2) {
-      // One point for non-alphanumeric.
       return 1;
     }
     return 0;
   }
   var pointer = 1;
-  // Intentionally ignore the first and last element (don't need checking).
   while (pointer < diffs.length - 1) {
     if (diffs[pointer - 1][0] == DIFF_EQUAL && diffs[pointer + 1][0] == DIFF_EQUAL) {
-      // This is a single edit surrounded by equalities.
       var equality1 = diffs[pointer - 1][1];
       var edit = diffs[pointer][1];
       var equality2 = diffs[pointer + 1][1];
 
-      // First, shift the edit as far left as possible.
+      // Start at the leftmost equivalent edit so every boundary gets a score.
       var commonOffset = diff_commonSuffix(equality1, edit);
       if (commonOffset) {
         var commonString = edit.substring(edit.length - commonOffset);
@@ -350,7 +274,6 @@ var diff_cleanupSemanticLossless = function (diffs) {
         equality2 = commonString + equality2;
       }
 
-      // Second, step character by character right, looking for the best fit.
       var bestEquality1 = equality1;
       var bestEdit = edit;
       var bestEquality2 = equality2;
@@ -362,7 +285,7 @@ var diff_cleanupSemanticLossless = function (diffs) {
         equality2 = equality2.substring(1);
         var score =
           diff_cleanupSemanticScore_(equality1, edit) + diff_cleanupSemanticScore_(edit, equality2);
-        // The >= encourages trailing rather than leading whitespace on edits.
+        // Ties favor trailing whitespace on the edit.
         if (score >= bestScore) {
           bestScore = score;
           bestEquality1 = equality1;
@@ -371,7 +294,6 @@ var diff_cleanupSemanticLossless = function (diffs) {
         }
       }
       if (diffs[pointer - 1][1] != bestEquality1) {
-        // We have an improvement, save it back to the diff.
         if (bestEquality1) {
           diffs[pointer - 1][1] = bestEquality1;
         } else {
@@ -391,20 +313,15 @@ var diff_cleanupSemanticLossless = function (diffs) {
   }
 };
 
-// Define some regex patterns for matching boundaries.
 var nonAlphaNumericRegex_ = /[^a-zA-Z0-9]/;
 var whitespaceRegex_ = /\s/;
 var linebreakRegex_ = /[\r\n]/;
 var blanklineEndRegex_ = /\n\r?\n$/;
 var blanklineStartRegex_ = /^\r?\n\r?\n/;
 
-/**
- * Reorder and merge like edit sections.  Merge equalities.
- * Any edit section can move as long as it doesn't cross an equality.
- * @param {!Array.<!diff_match_patch.Diff>} diffs Array of diff tuples.
- */
+// Edits may move within a run but cannot cross an equality.
 var diff_cleanupMerge = function (diffs) {
-  // Add a dummy entry at the end.
+  // A sentinel flushes the final edit run.
   diffs.push(new Diff(DIFF_EQUAL, ''));
   var pointer = 0;
   var count_delete = 0;
@@ -425,10 +342,8 @@ var diff_cleanupMerge = function (diffs) {
         pointer++;
         break;
       case DIFF_EQUAL:
-        // Upon reaching an equality, check for prior redundancies.
         if (count_delete + count_insert > 1) {
           if (count_delete !== 0 && count_insert !== 0) {
-            // Factor out any common prefixies.
             commonlength = diff_commonPrefix(text_insert, text_delete);
             if (commonlength !== 0) {
               if (
@@ -446,7 +361,6 @@ var diff_cleanupMerge = function (diffs) {
               text_insert = text_insert.substring(commonlength);
               text_delete = text_delete.substring(commonlength);
             }
-            // Factor out any common suffixies.
             commonlength = diff_commonSuffix(text_insert, text_delete);
             if (commonlength !== 0) {
               diffs[pointer][1] =
@@ -455,7 +369,6 @@ var diff_cleanupMerge = function (diffs) {
               text_delete = text_delete.substring(0, text_delete.length - commonlength);
             }
           }
-          // Delete the offending records and add the merged ones.
           pointer -= count_delete + count_insert;
           diffs.splice(pointer, count_delete + count_insert);
           if (text_delete.length) {
@@ -468,7 +381,6 @@ var diff_cleanupMerge = function (diffs) {
           }
           pointer++;
         } else if (pointer !== 0 && diffs[pointer - 1][0] == DIFF_EQUAL) {
-          // Merge this equality with the previous one.
           diffs[pointer - 1][1] += diffs[pointer][1];
           diffs.splice(pointer, 1);
         } else {
@@ -485,20 +397,15 @@ var diff_cleanupMerge = function (diffs) {
     diffs.pop(); // Remove the dummy entry at the end.
   }
 
-  // Second pass: look for single edits surrounded on both sides by equalities
-  // which can be shifted sideways to eliminate an equality.
-  // e.g: A<ins>BA</ins>C -> <ins>AB</ins>AC
+  // Shifting an isolated edit can absorb an adjacent equality.
   var changes = false;
   pointer = 1;
-  // Intentionally ignore the first and last element (don't need checking).
   while (pointer < diffs.length - 1) {
     if (diffs[pointer - 1][0] == DIFF_EQUAL && diffs[pointer + 1][0] == DIFF_EQUAL) {
-      // This is a single edit surrounded by equalities.
       if (
         diffs[pointer][1].substring(diffs[pointer][1].length - diffs[pointer - 1][1].length) ==
         diffs[pointer - 1][1]
       ) {
-        // Shift the edit over the previous equality.
         diffs[pointer][1] =
           diffs[pointer - 1][1] +
           diffs[pointer][1].substring(0, diffs[pointer][1].length - diffs[pointer - 1][1].length);
@@ -508,7 +415,6 @@ var diff_cleanupMerge = function (diffs) {
       } else if (
         diffs[pointer][1].substring(0, diffs[pointer + 1][1].length) == diffs[pointer + 1][1]
       ) {
-        // Shift the edit over the next equality.
         diffs[pointer - 1][1] += diffs[pointer + 1][1];
         diffs[pointer][1] =
           diffs[pointer][1].substring(diffs[pointer + 1][1].length) + diffs[pointer + 1][1];

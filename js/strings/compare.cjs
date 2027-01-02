@@ -1,5 +1,6 @@
 'use strict';
 
+const {verifyInsertion} = require('../shapes.cjs');
 const {stringRanges} = require('../../native.node');
 const JS_STRING_LIMIT = 64;
 const LONG_STRING_UNITS = 8192;
@@ -24,8 +25,14 @@ function sameWindow(a, b, {runs, pairs}) {
   const start = runs[0];
   const x = runs[last + 1],
     y = runs[last + 2];
-  if (start >= x || start >= y) return false;
   if (x + runs[last] !== a.length || y + runs[last] !== b.length) return false;
+  // A lone insertion or deletion can reuse its boundaries if the prefix still ends here.
+  if (last === 3 && (start === x || start === y))
+    return (
+      a.charCodeAt(start) !== b.charCodeAt(start) &&
+      a.slice(0, start) === b.slice(0, start) &&
+      a.slice(x) === b.slice(y)
+    );
   const matches =
     a.slice(start, x) === previous.a.slice(start, x) &&
     b.slice(start, y) === previous.b.slice(start, y) &&
@@ -106,6 +113,16 @@ function longStrings(a, b, found) {
   return true;
 }
 
+// A match of length n - d can skip at most d units on either side. Force
+// the first match past the deleted prefix and the last before the appended tail.
+function forcedShift(a, b) {
+  const d = a.slice(0, 9).indexOf(b[0]);
+  if (d <= 0 || b.includes(a[a.length - 1], b.length - d)) return 0;
+  const start = b.slice(0, d + 1);
+  for (let i = 0; i < d; i++) if (start.includes(a[i])) return 0;
+  return a.slice(d) === b.slice(0, -d) ? d : 0;
+}
+
 module.exports = function compareStrings(a, b, found) {
   if (typeof a !== 'string' || typeof b !== 'string') return false;
   // Tiny comparisons cost less in JS than a round trip through Node-API.
@@ -119,7 +136,30 @@ module.exports = function compareStrings(a, b, found) {
     a.slice(1) === a.slice(0, -1)
   )
     return true;
+  if (a.length === b.length && a[0] !== b[0]) {
+    const left = forcedShift(a, b);
+    const right = left ? 0 : forcedShift(b, a);
+    if (left || right) {
+      found(a.length - left - right, left, right);
+      return true;
+    }
+  }
   const matches = stringRanges(a, b);
   for (let i = 0; i < matches.length; i += 3) found(matches[i], matches[i + 1], matches[i + 2]);
   return true;
+};
+
+// Both unequal boundaries keep semantic cleanup from sliding this insertion.
+module.exports.insertion = function insertion(a, b, part) {
+  const runs = recentStrings?.deref()?.runs;
+  if (!runs || runs.length !== 6 || runs[1] || runs[2] || runs[0] !== runs[4]) return;
+  const at = runs[0], end = runs[5];
+  if (a.length !== at + runs[3] || b.length !== end + runs[3]) return;
+  const verified = verifyInsertion?.(a, b, at);
+  if (verified === false) return;
+  const head = b.slice(0, at);
+  const tail = b.slice(end);
+  if (!verified && (a.charCodeAt(at) === b.charCodeAt(at) || a[at - 1] === b[end - 1] ||
+      head !== a.slice(0, at) || tail !== a.slice(at))) return;
+  return [part(0, head), part(1, b.slice(at, end)), part(0, tail)];
 };

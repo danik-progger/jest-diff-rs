@@ -102,7 +102,7 @@ const repeated = Array.from({length: 1200}, (_, i) => 'status ' + (i % 7));
 api('1,200 repeated lines, overlapping edits', 'diffLinesUnified', repeated,
   repeated.map((s, i) => i % 5 ? s : repeated[(i + 1) % 7]), {expand: false});
 
-// Both implementations cycle through the same inputs without timing setup.
+// Each implementation needs its own cursor because batch sizes can differ.
 function rotating(label, method, cases) {
   for (const args of cases) assert.equal(port[method](...args), jest[method](...args));
   function run(api) {
@@ -132,7 +132,7 @@ if (all || process.env.FRESH_LINES) {
   fresh('3k sparse', subset, subset.map((s,i) => i % 50 === 0 ? s + ' changed' : s));
 }
 
-// The shared prefix changes on each call, but the edits stay the same.
+// Eight prefixes repeat with the same edits, so cached alignments can still apply.
 if (all || process.env.CHANGING_INPUTS) {
   const offsets = Array.from({length: 8}, (_, i) => String(i));
   for (const [label, left, right] of [
@@ -155,7 +155,7 @@ if (all || process.env.CHANGING_INPUTS) {
   }));
 }
 
-// Never reuse content. Time each call separately to exclude setup and parity checks.
+// Per-call timing excludes input generation and output checks for each new pair.
 function uniqueLines() {
   const samples = [[], []];
   const implementations = [jest, port];

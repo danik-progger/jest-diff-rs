@@ -6,6 +6,7 @@
  * LICENSE file in the root directory of this source tree.
  */
 
+const {cloneParts} = require('../shapes.cjs');
 const nativeCompare = require('../lines/compare.cjs');
 const diff = require('@jest/diff-sequences').default;
 const {DIFF_DELETE, DIFF_EQUAL, DIFF_INSERT, Diff} = require('./cleanupSemantic');
@@ -84,9 +85,7 @@ const {diffLinesUnified, diffRecords} = require('../lines/index.cjs')({
   compareLines,
 });
 
-// Given two pairs of arrays of strings:
-// Compare the pair of comparison arrays line-by-line.
-// Format the corresponding lines in the pair of displayable arrays.
+// Match unindented lines and display their indented counterparts.
 const diffLinesUnified2 = (aLinesDisplay, bLinesDisplay, aLinesCompare, bLinesCompare, options) => {
   if (isEmptyString(aLinesDisplay) && isEmptyString(aLinesCompare)) {
     aLinesDisplay = [];
@@ -100,12 +99,11 @@ const diffLinesUnified2 = (aLinesDisplay, bLinesDisplay, aLinesCompare, bLinesCo
     aLinesDisplay.length !== aLinesCompare.length ||
     bLinesDisplay.length !== bLinesCompare.length
   ) {
-    // Fall back to diff of display lines.
+    // Different lengths break the one-to-one mapping between comparison and display lines.
     return diffLinesUnified(aLinesDisplay, bLinesDisplay, options);
   }
   const diffs = compareLines(aLinesCompare, bLinesCompare, false);
 
-  // Replace comparison lines with displayable lines.
   let aIndex = 0;
   let bIndex = 0;
   for (const diff of diffs) {
@@ -127,11 +125,13 @@ const diffLinesUnified2 = (aLinesDisplay, bLinesDisplay, aLinesCompare, bLinesCo
   return printDiffLines(diffs, normalizeDiffOptions(options));
 };
 
+const rawPart = (op, value) => ({__proto__: Diff.prototype, 0: op, 1: value});
+const deletion = rawPart(DIFF_DELETE, '');
 const diffLinesRaw = (aLines, bLines) => compareLines(aLines, bLines, false, true);
 
 // Only raw results expose Diff instances. Renderers use the indexed fields.
 function compareLines(aLines, bLines, mapped, raw = false) {
-  const pair = raw ? (op, value) => new Diff(op, value) : (op, value) => [op, value];
+  const pair = raw ? rawPart : (op, value) => [op, value];
   const aLength = aLines.length;
   const bLength = bLines.length;
   const isCommon = (aIndex, bIndex) => aLines[aIndex] === bLines[bIndex];
@@ -152,13 +152,28 @@ function compareLines(aLines, bLines, mapped, raw = false) {
   if (!nativeCompare(aLines, bLines, foundSubsequence, mapped))
     diff(aLength, bLength, isCommon, foundSubsequence);
 
+  let next = diffs.length;
+  if (raw && !next) {
+    const size = aLength + bLength;
+    const parts = size >= 64 && cloneParts?.(deletion, size);
+    if (parts) {
+      for (let i = 0; i < aLength; i++) parts[i][1] = aLines[i];
+      for (let i = 0; i < bLength; i++) {
+        const part = parts[aLength + i];
+        part[0] = DIFF_INSERT;
+        part[1] = bLines[i];
+      }
+      return parts;
+    }
+    diffs.length = size;
+  }
   for (; aIndex !== aLength; aIndex += 1) {
-    diffs.push(pair(DIFF_DELETE, aLines[aIndex]));
+    diffs[next++] = pair(DIFF_DELETE, aLines[aIndex]);
   }
   for (; bIndex !== bLength; bIndex += 1) {
-    diffs.push(pair(DIFF_INSERT, bLines[bIndex]));
+    diffs[next++] = pair(DIFF_INSERT, bLines[bIndex]);
   }
   return diffs;
 }
 
-module.exports = {printDiffLines, diffLinesUnified, diffLinesUnified2, diffLinesRaw, diffRecords};
+module.exports = {printAnnotation, printDiffLines, diffLinesUnified, diffLinesUnified2, diffLinesRaw, diffRecords};

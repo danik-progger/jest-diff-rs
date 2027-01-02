@@ -1,0 +1,199 @@
+run,workload,jest_ms,port_ms,speedup
+1,diffStringsUnified · short assertion,0.00316,0.00002,155.26
+1,"diffStringsRaw · 104k chars, one edit",0.28206,0.00036,775.20
+1,"diffStringsRaw · 1,500 disjoint chars",18.08975,0.00031,57547.55
+1,"diff · 500 objects, 5 toggles",5.48669,0.03038,180.60
+1,"diffLinesUnified · 10k lines, 1% changed",3.53066,0.02577,137.03
+1,"diffLinesUnified · 3k lines, 1 in 3 changed",23.36096,0.01365,1710.97
+1,"Core only · 3k IDs, 1 in 3 changed",18.78383,0.00565,3322.55
+1,"diffStringsRaw · Jest source, identifier rename",0.58848,0.00502,117.15
+1,"diffLinesUnified · 1,200 repeated lines, overlapping edits",2.70988,0.01078,251.49
+1,Rotating edits · independent records,5.75214,0.04615,124.63
+1,Rotating edits · 3k lines,1.12060,0.00881,127.18
+1,Fresh arrays · 10k sparse,3.59585,0.03237,111.09
+1,Fresh arrays · 3k dense,24.48571,0.01532,1598.54
+1,"Fresh arrays · 1,200 overlapping",2.70380,0.01116,242.36
+1,Fresh arrays · 3k sparse,1.11713,0.01025,109.03
+1,Changing inputs · 104k characters,0.73459,0.00163,450.34
+1,Changing inputs · identifier rename,0.59474,0.00510,116.69
+1,Changing inputs · 3k sparse,1.11997,0.00866,129.34
+1,"Core only · 3k IDs, offset 8192",19.93142,0.01481,1346.15
+1,"Core only · 3k IDs, one reused token",19.91346,0.01447,1375.93
+1,"diffLinesUnified · Jest source, reordered classes",0.57148,0.00461,124.08
+1,"Unique content · 10k lines, 1% changed",3.88607,0.03810,101.99
+2,diffStringsUnified · short assertion,0.00317,0.00002,153.95
+2,"diffStringsRaw · 104k chars, one edit",0.28251,0.00037,771.86
+2,"diffStringsRaw · 1,500 disjoint chars",18.07971,0.00032,57384.57
+2,"diff · 500 objects, 5 toggles",5.66321,0.03054,185.41
+2,"diffLinesUnified · 10k lines, 1% changed",3.81634,0.02623,145.49
+2,"diffLinesUnified · 3k lines, 1 in 3 changed",23.39404,0.01361,1718.43
+2,"Core only · 3k IDs, 1 in 3 changed",18.77983,0.00579,3242.28
+2,"diffStringsRaw · Jest source, identifier rename",0.58903,0.00504,116.77
+2,"diffLinesUnified · 1,200 repeated lines, overlapping edits",2.71693,0.01076,252.56
+2,Rotating edits · independent records,5.73715,0.04577,125.34
+2,Rotating edits · 3k lines,1.16678,0.00883,132.17
+2,Fresh arrays · 10k sparse,3.69022,0.03238,113.97
+2,Fresh arrays · 3k dense,24.57279,0.01516,1621.17
+2,"Fresh arrays · 1,200 overlapping",2.71670,0.01120,242.55
+2,Fresh arrays · 3k sparse,1.15141,0.01026,112.23
+2,Changing inputs · 104k characters,0.73526,0.00160,458.42
+2,Changing inputs · identifier rename,0.59382,0.00509,116.73
+2,Changing inputs · 3k sparse,1.15268,0.00865,133.20
+2,"Core only · 3k IDs, offset 8192",19.90013,0.01445,1376.71
+2,"Core only · 3k IDs, one reused token",19.88046,0.01439,1381.28
+2,"diffLinesUnified · Jest source, reordered classes",0.57239,0.00460,124.50
+2,"Unique content · 10k lines, 1% changed",4.02758,0.03886,103.64
+3,diffStringsUnified · short assertion,0.00315,0.00002,141.50
+3,"diffStringsRaw · 104k chars, one edit",0.28517,0.00037,767.94
+3,"diffStringsRaw · 1,500 disjoint chars",18.08021,0.00032,56825.53
+3,"diff · 500 objects, 5 toggles",5.74056,0.03064,187.38
+3,"diffLinesUnified · 10k lines, 1% changed",3.56272,0.02579,138.13
+3,"diffLinesUnified · 3k lines, 1 in 3 changed",23.39550,0.01362,1717.69
+3,"Core only · 3k IDs, 1 in 3 changed",18.74846,0.00583,3214.12
+3,"diffStringsRaw · Jest source, identifier rename",0.63799,0.00509,125.36
+3,"diffLinesUnified · 1,200 repeated lines, overlapping edits",2.72342,0.01071,254.37
+3,Rotating edits · independent records,5.94648,0.04587,129.64
+3,Rotating edits · 3k lines,1.12653,0.00880,128.05
+3,Fresh arrays · 10k sparse,3.57639,0.03225,110.89
+3,Fresh arrays · 3k dense,24.45467,0.01475,1658.41
+3,"Fresh arrays · 1,200 overlapping",2.71481,0.01116,243.22
+3,Fresh arrays · 3k sparse,1.11583,0.01017,109.67
+3,Changing inputs · 104k characters,0.73474,0.00167,440.18
+3,Changing inputs · identifier rename,0.59232,0.00507,116.76
+3,Changing inputs · 3k sparse,1.12298,0.00864,130.03
+3,"Core only · 3k IDs, offset 8192",19.97383,0.01460,1367.81
+3,"Core only · 3k IDs, one reused token",19.97762,0.01452,1375.79
+3,"diffLinesUnified · Jest source, reordered classes",0.57191,0.00458,124.97
+3,"Unique content · 10k lines, 1% changed",3.88010,0.04000,97.01
+4,diffStringsUnified · short assertion,0.00317,0.00002,145.22
+4,"diffStringsRaw · 104k chars, one edit",0.28261,0.00037,763.18
+4,"diffStringsRaw · 1,500 disjoint chars",18.11312,0.00032,56705.76
+4,"diff · 500 objects, 5 toggles",5.72288,0.03062,186.90
+4,"diffLinesUnified · 10k lines, 1% changed",3.72080,0.02591,143.63
+4,"diffLinesUnified · 3k lines, 1 in 3 changed",24.62658,0.01369,1798.40
+4,"Core only · 3k IDs, 1 in 3 changed",18.70446,0.00630,2969.53
+4,"diffStringsRaw · Jest source, identifier rename",0.58514,0.00502,116.62
+4,"diffLinesUnified · 1,200 repeated lines, overlapping edits",2.72681,0.01092,249.75
+4,Rotating edits · independent records,5.58315,0.04628,120.64
+4,Rotating edits · 3k lines,1.16164,0.00883,131.56
+4,Fresh arrays · 10k sparse,3.74102,0.03233,115.70
+4,Fresh arrays · 3k dense,24.52458,0.01489,1646.77
+4,"Fresh arrays · 1,200 overlapping",2.71949,0.01117,243.40
+4,Fresh arrays · 3k sparse,1.15453,0.01026,112.55
+4,Changing inputs · 104k characters,0.72765,0.00165,440.96
+4,Changing inputs · identifier rename,0.59111,0.00511,115.66
+4,Changing inputs · 3k sparse,1.15749,0.00864,133.95
+4,"Core only · 3k IDs, offset 8192",19.94117,0.01452,1373.10
+4,"Core only · 3k IDs, one reused token",19.94142,0.01445,1380.44
+4,"diffLinesUnified · Jest source, reordered classes",0.57353,0.00454,126.35
+4,"Unique content · 10k lines, 1% changed",4.01920,0.04005,100.37
+5,diffStringsUnified · short assertion,0.00316,0.00002,151.67
+5,"diffStringsRaw · 104k chars, one edit",0.28187,0.00037,758.56
+5,"diffStringsRaw · 1,500 disjoint chars",18.10362,0.00032,56676.02
+5,"diff · 500 objects, 5 toggles",5.73252,0.03065,187.06
+5,"diffLinesUnified · 10k lines, 1% changed",3.51496,0.02588,135.82
+5,"diffLinesUnified · 3k lines, 1 in 3 changed",23.40054,0.01360,1721.06
+5,"Core only · 3k IDs, 1 in 3 changed",18.78996,0.00564,3332.54
+5,"diffStringsRaw · Jest source, identifier rename",0.58874,0.00504,116.78
+5,"diffLinesUnified · 1,200 repeated lines, overlapping edits",2.72513,0.01085,251.07
+5,Rotating edits · independent records,5.96400,0.04630,128.81
+5,Rotating edits · 3k lines,1.10708,0.00883,125.40
+5,Fresh arrays · 10k sparse,3.55147,0.03245,109.45
+5,Fresh arrays · 3k dense,24.51100,0.01478,1658.60
+5,"Fresh arrays · 1,200 overlapping",2.71219,0.01119,242.36
+5,Fresh arrays · 3k sparse,1.10098,0.01026,107.33
+5,Changing inputs · 104k characters,0.73134,0.00161,454.02
+5,Changing inputs · identifier rename,0.59190,0.00510,116.03
+5,Changing inputs · 3k sparse,1.10198,0.00866,127.31
+5,"Core only · 3k IDs, offset 8192",19.99788,0.01511,1323.56
+5,"Core only · 3k IDs, one reused token",20.00133,0.01445,1383.88
+5,"diffLinesUnified · Jest source, reordered classes",0.56269,0.00459,122.71
+5,"Unique content · 10k lines, 1% changed",3.82281,0.03810,100.35
+6,diffStringsUnified · short assertion,0.00316,0.00002,152.66
+6,"diffStringsRaw · 104k chars, one edit",0.28175,0.00036,774.78
+6,"diffStringsRaw · 1,500 disjoint chars",18.10354,0.00032,56786.64
+6,"diff · 500 objects, 5 toggles",5.69800,0.03089,184.44
+6,"diffLinesUnified · 10k lines, 1% changed",3.49559,0.02575,135.77
+6,"diffLinesUnified · 3k lines, 1 in 3 changed",23.39317,0.01364,1715.04
+6,"Core only · 3k IDs, 1 in 3 changed",18.80308,0.00608,3092.16
+6,"diffStringsRaw · Jest source, identifier rename",0.58808,0.00503,116.91
+6,"diffLinesUnified · 1,200 repeated lines, overlapping edits",2.72708,0.01104,246.92
+6,Rotating edits · independent records,5.73470,0.04609,124.41
+6,Rotating edits · 3k lines,1.10656,0.00883,125.29
+6,Fresh arrays · 10k sparse,3.56531,0.03233,110.29
+6,Fresh arrays · 3k dense,24.49775,0.01506,1626.48
+6,"Fresh arrays · 1,200 overlapping",2.71189,0.01113,243.65
+6,Fresh arrays · 3k sparse,1.09760,0.01022,107.40
+6,Changing inputs · 104k characters,0.73166,0.00163,447.61
+6,Changing inputs · identifier rename,0.58964,0.00509,115.90
+6,Changing inputs · 3k sparse,1.09879,0.00865,127.05
+6,"Core only · 3k IDs, offset 8192",19.95038,0.01456,1369.96
+6,"Core only · 3k IDs, one reused token",20.02721,0.01447,1384.24
+6,"diffLinesUnified · Jest source, reordered classes",0.56429,0.00457,123.36
+6,"Unique content · 10k lines, 1% changed",3.84860,0.03858,99.77
+7,diffStringsUnified · short assertion,0.00320,0.00002,154.38
+7,"diffStringsRaw · 104k chars, one edit",0.28212,0.00037,763.07
+7,"diffStringsRaw · 1,500 disjoint chars",18.12217,0.00032,56946.25
+7,"diff · 500 objects, 5 toggles",5.85946,0.03083,190.06
+7,"diffLinesUnified · 10k lines, 1% changed",3.49082,0.02581,135.25
+7,"diffLinesUnified · 3k lines, 1 in 3 changed",24.36992,0.01369,1780.40
+7,"Core only · 3k IDs, 1 in 3 changed",18.46396,0.00567,3253.81
+7,"diffStringsRaw · Jest source, identifier rename",0.58651,0.00504,116.48
+7,"diffLinesUnified · 1,200 repeated lines, overlapping edits",2.72655,0.01083,251.70
+7,Rotating edits · independent records,5.75617,0.04567,126.03
+7,Rotating edits · 3k lines,1.11505,0.00884,126.13
+7,Fresh arrays · 10k sparse,3.56469,0.03231,110.34
+7,Fresh arrays · 3k dense,24.52763,0.01479,1658.78
+7,"Fresh arrays · 1,200 overlapping",2.70758,0.01107,244.63
+7,Fresh arrays · 3k sparse,1.10783,0.01002,110.57
+7,Changing inputs · 104k characters,0.72916,0.00165,442.62
+7,Changing inputs · identifier rename,0.59031,0.00513,115.00
+7,Changing inputs · 3k sparse,1.10565,0.00865,127.80
+7,"Core only · 3k IDs, offset 8192",19.90025,0.01486,1338.81
+7,"Core only · 3k IDs, one reused token",19.92817,0.01438,1385.73
+7,"diffLinesUnified · Jest source, reordered classes",0.56296,0.00456,123.40
+7,"Unique content · 10k lines, 1% changed",3.84496,0.03821,100.62
+8,diffStringsUnified · short assertion,0.00317,0.00002,155.22
+8,"diffStringsRaw · 104k chars, one edit",0.28239,0.00036,776.36
+8,"diffStringsRaw · 1,500 disjoint chars",18.08683,0.00031,57715.82
+8,"diff · 500 objects, 5 toggles",5.51594,0.03059,180.34
+8,"diffLinesUnified · 10k lines, 1% changed",3.54859,0.02576,137.78
+8,"diffLinesUnified · 3k lines, 1 in 3 changed",23.48704,0.01365,1721.07
+8,"Core only · 3k IDs, 1 in 3 changed",18.80346,0.00563,3338.59
+8,"diffStringsRaw · Jest source, identifier rename",0.59354,0.00504,117.79
+8,"diffLinesUnified · 1,200 repeated lines, overlapping edits",2.70688,0.01086,249.36
+8,Rotating edits · independent records,5.76271,0.04615,124.87
+8,Rotating edits · 3k lines,1.12396,0.00881,127.51
+8,Fresh arrays · 10k sparse,3.62063,0.03233,112.00
+8,Fresh arrays · 3k dense,24.40988,0.01478,1651.08
+8,"Fresh arrays · 1,200 overlapping",2.70679,0.01117,242.25
+8,Fresh arrays · 3k sparse,1.11529,0.01022,109.13
+8,Changing inputs · 104k characters,0.73351,0.00164,447.22
+8,Changing inputs · identifier rename,0.58996,0.00507,116.25
+8,Changing inputs · 3k sparse,1.11526,0.00865,128.91
+8,"Core only · 3k IDs, offset 8192",19.96650,0.01480,1348.89
+8,"Core only · 3k IDs, one reused token",19.96629,0.01442,1385.04
+8,"diffLinesUnified · Jest source, reordered classes",0.56852,0.00456,124.80
+8,"Unique content · 10k lines, 1% changed",3.88267,0.03782,102.66
+9,diffStringsUnified · short assertion,0.00316,0.00002,143.97
+9,"diffStringsRaw · 104k chars, one edit",0.28237,0.00037,764.97
+9,"diffStringsRaw · 1,500 disjoint chars",18.08267,0.00032,56760.21
+9,"diff · 500 objects, 5 toggles",5.63431,0.03070,183.52
+9,"diffLinesUnified · 10k lines, 1% changed",3.56628,0.02581,138.16
+9,"diffLinesUnified · 3k lines, 1 in 3 changed",24.41367,0.01362,1792.71
+9,"Core only · 3k IDs, 1 in 3 changed",18.47958,0.00565,3273.24
+9,"diffStringsRaw · Jest source, identifier rename",0.63923,0.00507,126.20
+9,"diffLinesUnified · 1,200 repeated lines, overlapping edits",2.72315,0.01073,253.75
+9,Rotating edits · independent records,5.37039,0.04619,116.26
+9,Rotating edits · 3k lines,1.12002,0.00884,126.64
+9,Fresh arrays · 10k sparse,3.56421,0.03235,110.17
+9,Fresh arrays · 3k dense,24.53425,0.01480,1657.52
+9,"Fresh arrays · 1,200 overlapping",2.75051,0.01109,247.99
+9,Fresh arrays · 3k sparse,1.11129,0.01019,109.08
+9,Changing inputs · 104k characters,0.72995,0.00165,441.69
+9,Changing inputs · identifier rename,0.59123,0.00508,116.33
+9,Changing inputs · 3k sparse,1.12495,0.00864,130.14
+9,"Core only · 3k IDs, offset 8192",19.90808,0.01472,1352.08
+9,"Core only · 3k IDs, one reused token",19.95321,0.01445,1380.37
+9,"diffLinesUnified · Jest source, reordered classes",0.56762,0.00454,124.97
+9,"Unique content · 10k lines, 1% changed",3.87375,0.03813,101.60

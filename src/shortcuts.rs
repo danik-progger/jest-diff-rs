@@ -49,7 +49,7 @@ fn select_copies(
     right: i8,
     swap: bool,
 ) {
-    // A full pair alone matches the last copy by suffix trimming.
+    // Suffix trimming selects the last copy in a lone pair.
     if hi - lo <= 2 {
         return;
     }
@@ -57,7 +57,7 @@ fn select_copies(
     let mid = (lo + hi) / 2;
     let shifted = &mut edits[mid / 2].1;
     if mid.is_multiple_of(2) {
-        // Both searches prefer insertion. The final pair already lost its second copy to suffix trimming.
+        // Both searches favor insertion. Suffix trimming took the last pair’s second copy.
         *shifted = swap && hi > mid + 2;
         select_copies(edits, lo, mid, left, 0, swap);
         select_copies(edits, mid + 1, hi, if swap { 1 } else { -1 }, right, swap);
@@ -100,8 +100,8 @@ pub(super) fn duplicate_runs<T: Eq>(
     true
 }
 
-// Once one-sided tokens are removed, identical sequences have only one
-// maximum alignment. Hash collisions only make the check more conservative.
+// Removing one-sided tokens leaves a unique maximum alignment if the sequences agree.
+// Hash collisions can only reject a candidate.
 #[inline(never)]
 pub(super) fn forced_matches<T: Eq + Copy + Into<u32>>(
     a: &[T],
@@ -112,7 +112,7 @@ pub(super) fn forced_matches<T: Eq + Copy + Into<u32>>(
     if a[..a.len().min(128)].contains(&b[0]) && b[..b.len().min(128)].contains(&a[0]) {
         return false;
     }
-    // Uniform runs can be rejected with two vectorizable scans.
+    // Two vectorizable scans prove a uniform run has no matches without a hash table.
     if a[1] == a[0]
         && a.chunks(32)
             .all(|chunk| chunk == &[a[0]; 32][..chunk.len()])
@@ -201,7 +201,7 @@ pub(super) fn unique_substitutions<T: Eq + Copy + Into<u32>>(
             changed.fill(false);
             continue;
         }
-        // Every equal position must match. Check both extremes of each possible shift.
+        // A gap can shift the alignment only if it contains a neighboring token.
         let mut i = 0;
         while i < left.len() {
             let start = i;

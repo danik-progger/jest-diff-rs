@@ -67,7 +67,6 @@ function unusualShapes() {
   }
   assert.equal(port.diff([date], [{id: 2}]), jest.diff([date], [{id: 2}]));
 
-
   function shapeCase(api, mutate) {
     let reads = 0;
     const value = () => {
@@ -155,6 +154,58 @@ function partialFormatting({check}) {
   assert.equal(forcedFallback.diffRecords(rows, changedRows, compactOptions), undefined);
 }
 
+function nestedRecords({check}) {
+  const rows = Array.from({length: 96}, (_, id) => ({
+    id,
+    data: {values: ['foo', 'bar'], count: id},
+  }));
+  const changed = rows.map(row => (row.id % 3 ? row : {...row, data: {...row.data, count: -1}}));
+  const opts = {expand: false};
+  const compact = formatRecords(rows, changed, opts, 5);
+  assert.equal(compact.positions.length, 32);
+  check('diff', rows, changed, opts);
+  check('diff', changed, rows, opts);
+  changed[2] = {...rows[2], data: {values: ['foo', 'test'], count: 2}};
+  check('diff', rows, changed, opts);
+
+  const cyclic = {};
+  cyclic.child = cyclic;
+  for (const value of [
+    cyclic,
+    {toJSON: () => 'custom'},
+    {
+      get a() {
+        return 3;
+      },
+    },
+    [1, , 3],
+    new Date(0),
+  ]) {
+    rows[1].data = value;
+    assert.equal(formatRecords(rows, changed, opts, 5), undefined);
+    check('diff', rows, changed, opts);
+  }
+}
+
+function sparseNestedRows({check}) {
+  const options = {expand: false};
+  const rows = Array.from({length: 100}, (_, i) => ({
+    item: {values: Array(i % 4 + 1).fill('tag'), value: i},
+  }));
+  const other = rows.slice();
+  for (const i of [6, 79]) other[i] = {item: {...rows[i].item, value: -1}};
+  assert.equal(formatRecords(rows, other, options, 5).positions.length, 2);
+  check('diff', rows, other, options);
+  rows[7] = other[7] = 'short';
+  rows[8] = other[8] = null;
+  check('diff', rows, other, options);
+  rows[40].item.values = ['a', , 'b'];
+  check('diff', rows, other, options);
+  rows[40].item.values = ['a', 'b'];
+  other[6].item.values = ['tag', 'other', 'tag'];
+  check('diff', rows, other, options);
+}
+
 function fieldCounts({check}) {
   for (let n = 1; n <= 8; n++) {
     const a = Array.from({length: 92}, (_, i) =>
@@ -170,4 +221,86 @@ function fieldCounts({check}) {
   }
 }
 
-module.exports = {sharedRows, replacements, unusualShapes, partialFormatting, fieldCounts};
+function compactCollections({check}) {
+  const opts = {expand: false};
+  const keys = [1, 10, 1.1, 1e-8, 1e21, 1e210, 0, -1, -10, NaN, Infinity, -Infinity];
+  const map = new Map(keys.map((key, i) => [key, i]));
+  for (const key of keys) {
+    const other = new Map([...map].reverse()).set(key, -0);
+    check('diff', map, other, opts);
+    check('diff', other, map, opts);
+  }
+  check('diff', map, new Map(map).set(1, -1).set(10, -2), opts);
+  const set = new Set(keys.map(String));
+  for (const key of ['', '1.2', '🙂', '\x01', 'x\ny', 'a"b', '\\']) {
+    const other = new Set([key, ...[...set].reverse()]);
+    check('diff', set, other, opts);
+    check('diff', other, set, opts);
+  }
+  const replaced = new Set(set);
+  replaced.delete('1');
+  check('diff', set, replaced.add('x').add('y'), opts);
+  const custom = new Set(set);
+  custom[Symbol.iterator] = () => ['custom'].values();
+  check('diff', custom, new Set(set).add('z'), opts);
+}
+
+function collectionWindows({check}) {
+  const large = new Set(Array.from({length: 200}, (_, i) => 'x'.repeat(90) + i));
+  check('diff', large, new Set(large).add('more'), {expand: false});
+  const numbers = new Set([1, 2, 3]);
+  check('diff', numbers, new Set(numbers).add('extra'), {expand: false});
+  for (const key of ['test\x1b[22m', 'test\x1b[2m', 'test\r', 'test\x01']) {
+    const base = new Set(['a', 'b', 'c', 'd', key, 'z']);
+    const more = new Set(base).add('test');
+    check('diff', base, more, {expand: false});
+    check('diff', more, base, {expand: false});
+  }
+  const mixed = new Set(['', 'é', 'A', 'a', 'ä', 'b', 'a0', 'a1', 'a2', 'ÿ', '¢', 'z']);
+  for (const key of ['a3', 'ø', 'a'.repeat(128), 'a'.repeat(129), 'a\nb', '🙂']) {
+    const other = new Set(mixed).add(key);
+    check('diff', mixed, other, {expand: false});
+    check('diff', other, mixed, {expand: false});
+  }
+  const opts = {expand: false};
+  for (const start of [0, 500, 0]) {
+    const keys = Array.from({length: 85}, (_, i) => start + (i * 37) % 85);
+    const map = new Map(keys.map(k => [k, k]));
+    const set = new Set(keys.map(String));
+    for (const at of [0, 1, 8, 15, 27, 53, 84]) {
+      check('diff', map, new Map(map).set(keys[at], -1), opts);
+      const other = new Set(set);
+      other.delete(String(keys[at]));
+      check('diff', set, other, opts);
+      check('diff', other, set, opts);
+    }
+  }
+}
+
+function nestedLayouts({check}) {
+  for (const alter of [
+    obj => { obj[0] = 'indexed'; },
+    obj => Object.defineProperty(obj, 'count', {enumerable: false}),
+    obj => Object.defineProperty(obj, 'count', {get: () => 42}),
+    obj => { obj[Symbol('s')] = 1; },
+  ]) {
+    const a = Array.from({length: 90}, (_, id) => ({id, data: {count: id}}));
+    const b = a.slice();
+    b[20] = {id: 20, data: {count: -1}};
+    alter(a[18].data);
+    check('diff', a, b, {expand: false});
+  }
+}
+
+module.exports = {
+  collectionWindows,
+  nestedLayouts,
+  compactCollections,
+  sharedRows,
+  replacements,
+  unusualShapes,
+  partialFormatting,
+  nestedRecords,
+  sparseNestedRows,
+  fieldCounts,
+};

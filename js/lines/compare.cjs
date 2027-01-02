@@ -1,5 +1,6 @@
 'use strict';
 
+const {packedPair} = require('../shapes.cjs');
 const {ranges} = require('../../native.node');
 const {isProxy} = require('node:util').types;
 
@@ -12,6 +13,14 @@ function lines(values, table, mapped) {
     let id = table.get(line);
     if (id === undefined) table.set(line, (id = table.size));
     ids[i] = id;
+    // Verify a repeating prefix without hashing every copy.
+    if (mapped && i && id === ids[0]) {
+      const period = i;
+      while (i + 1 < values.length && values[i + 1] === values[i + 1 - period]) {
+        i++;
+        ids[i] = ids[i - period];
+      }
+    }
   }
   return ids;
 }
@@ -43,8 +52,22 @@ function aligned(a, b, found) {
   return true;
 }
 
+// Disjoint length masks prove no line can match. Collisions need an exact comparison.
+function lengthMask(values) {
+  let mask = 0;
+  for (let i = 0; i < values.length; i++) {
+    if (typeof values[i] !== 'string') return -1;
+    mask |= 1 << values[i].length;
+  }
+  return mask;
+}
+
 module.exports = function compareLines(a, b, found, mapped) {
   if (isProxy(a) || isProxy(b) || !Array.isArray(a) || !Array.isArray(b)) return false;
+  if (!mapped && packedPair(a, b)) {
+    if (!(lengthMask(a) & lengthMask(b))) return true;
+    mapped = true;
+  }
   if (mapped && a.length === b.length && aligned(a, b, found)) return true;
   const table = new Map();
   const x = lines(a, table, mapped);

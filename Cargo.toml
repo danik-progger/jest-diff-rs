@@ -1,6 +1,6 @@
 [package]
 name = "jest_diff_rs"
-version = "0.16.0"
+version = "0.19.0"
 edition = "2021"
 license = "MIT"
 

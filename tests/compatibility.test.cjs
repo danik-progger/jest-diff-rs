@@ -104,8 +104,12 @@ function publicApi({check, random}) {
   check('diffLinesRaw', undefined, []);
   check('diffLinesUnified', ['a'], ['b'], {aColor: 3});
   check('diffStringsUnified', 'a', 'b', null);
+  for (const value of [null, undefined, 42, {}, '']) {
+    check('diffStringsUnified', value, 'text');
+    check('diffStringsUnified', 'text', value);
+  }
 
-  // Ambiguous ties and transposition must produce exactly the same edit script.
+  // Tied alignments must follow Jest's edit order in both input directions.
   const words = [''];
   for (let i = 0; i < 127; i++) words.push(words[i] + 'a', words[i] + 'b');
   for (const a of words) {
@@ -120,6 +124,23 @@ function publicApi({check, random}) {
     const b = sample();
     compare(a, b, options[i % options.length]);
     check('diffLinesRaw', Array.from(a), Array.from(b));
+  }
+}
+
+function collections({check}) {
+  const keys = [1, 10, 1.23, 1e-7, -1, -10, 0, NaN, Infinity, -Infinity];
+  const a = new Map(keys.map((key, i) => [key, i]));
+  const b = new Set(['1', 1, '10', 'a => b', 'c', 'é', '🙂']);
+  for (const opts of [...options, {expand: false}]) {
+    for (const key of keys) check('diff', a, new Map(a).set(key, -0), opts);
+    check('diff', a, new Map(a).set(1, 2).set(0, 3), opts);
+    check('diff', a, new Map(a).set(1, {nested: true}), opts);
+    check('diff', a, new Map(a), opts);
+    check('diff', b, new Set(b).add('first'), opts);
+    check('diff', new Set(b).add('last'), b, opts);
+    check('diff', new Set(), b, opts);
+    check('diff', b, new Set(b).add('x\n"\\'), opts);
+    check('diff', b, new Set(b).add('\x01'), opts);
   }
 }
 
@@ -188,4 +209,4 @@ async function esm() {
   assert.equal(actual.diffStringsUnified('x', 'y'), reference.diffStringsUnified('x', 'y'));
 }
 
-module.exports = {publicApi, indexedReads, mixedInputs, esm};
+module.exports = {publicApi, collections, indexedReads, mixedInputs, esm};

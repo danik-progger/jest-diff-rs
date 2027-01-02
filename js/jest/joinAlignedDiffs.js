@@ -70,16 +70,13 @@ const printCommonLine = (
 const createPatchMark = (aStart, aEnd, bStart, bEnd, {patchColor}) =>
   patchColor(`@@ -${aStart + 1},${aEnd - aStart} +${bStart + 1},${bEnd - bStart} @@`);
 
-// jest --no-expand
-//
-// Given array of aligned strings with inverse highlight formatting,
-// return joined lines with diff formatting (and patch marks, if needed).
+// Collapsed output needs a patch header only when context lines are omitted.
 const joinAlignedDiffsNoExpand = (diffs, options) => {
   const iLength = diffs.length;
   const nContextLines = options.contextLines;
   const nContextLines2 = nContextLines + nContextLines;
 
-  // First pass: count output lines and see if it has patches.
+  // Count omitted lines before deciding whether to reserve a header.
   let jLength = iLength;
   let hasExcessAtStartOrEnd = false;
   let nExcessesBetweenChanges = 0;
@@ -91,20 +88,17 @@ const joinAlignedDiffsNoExpand = (diffs, options) => {
     }
     if (iStart !== i) {
       if (iStart === 0) {
-        // at start
         if (i > nContextLines) {
           jLength -= i - nContextLines; // subtract excess common lines
           hasExcessAtStartOrEnd = true;
         }
       } else if (i === iLength) {
-        // at end
         const n = i - iStart;
         if (n > nContextLines) {
           jLength -= n - nContextLines; // subtract excess common lines
           hasExcessAtStartOrEnd = true;
         }
       } else {
-        // between changes
         const n = i - iStart;
         if (n > nContextLines2) {
           jLength -= n - nContextLines2; // subtract excess common lines
@@ -129,7 +123,7 @@ const joinAlignedDiffsNoExpand = (diffs, options) => {
     lines.push(''); // placeholder line for first patch mark
   }
 
-  // Indexes of expected or received lines in current patch:
+  // Patch coordinates refer to the original inputs.
   let aStart = 0;
   let bStart = 0;
   let aEnd = 0;
@@ -151,7 +145,6 @@ const joinAlignedDiffsNoExpand = (diffs, options) => {
     bEnd += 1;
   };
 
-  // Second pass: push lines with diff formatting (and patch marks, if needed).
   i = 0;
   while (i !== iLength) {
     let iStart = i;
@@ -160,7 +153,6 @@ const joinAlignedDiffsNoExpand = (diffs, options) => {
     }
     if (iStart !== i) {
       if (iStart === 0) {
-        // at beginning
         if (i > nContextLines) {
           iStart = i - nContextLines;
           aStart = iStart;
@@ -172,13 +164,11 @@ const joinAlignedDiffsNoExpand = (diffs, options) => {
           pushCommonLine(diffs[iCommon][1]);
         }
       } else if (i === iLength) {
-        // at end
         const iEnd = i - iStart > nContextLines ? iStart + nContextLines : i;
         for (let iCommon = iStart; iCommon !== iEnd; iCommon += 1) {
           pushCommonLine(diffs[iCommon][1]);
         }
       } else {
-        // between changes
         const nCommon = i - iStart;
         if (nCommon > nContextLines2) {
           const iEnd = iStart + nContextLines;
@@ -219,10 +209,7 @@ const joinAlignedDiffsNoExpand = (diffs, options) => {
   return lines.join('\n');
 };
 
-// jest --expand
-//
-// Given array of aligned strings with inverse highlight formatting,
-// return joined lines with diff formatting.
+// Expanded output keeps all common lines and needs no patch headers.
 const joinAlignedDiffsExpand = (diffs, options) =>
   diffs
     .map((diff, i, diffs) => {
@@ -239,4 +226,4 @@ const joinAlignedDiffsExpand = (diffs, options) =>
     })
     .join('\n');
 
-module.exports = {joinAlignedDiffsNoExpand, joinAlignedDiffsExpand};
+module.exports = {createPatchMark, joinAlignedDiffsNoExpand, joinAlignedDiffsExpand};

@@ -4,6 +4,8 @@ const {createChecks} = require('./tests/helpers.cjs');
 const compatibility = require('./tests/compatibility.test.cjs');
 const strings = require('./tests/strings.test.cjs');
 const lines = require('./tests/lines.test.cjs');
+const moves = require('./tests/moves.test.cjs');
+const duplicates = require('./tests/duplicates.test.cjs');
 const records = require('./tests/records.test.cjs');
 const cache = require('./tests/cache.test.cjs');
 
@@ -20,7 +22,7 @@ const seeds = new Map([
 
 async function run() {
   let count = 0;
-  for (const suite of [compatibility, strings, lines, records, cache]) {
+  for (const suite of [compatibility, strings, lines, moves, duplicates, records, cache]) {
     for (const test of Object.values(suite)) {
       const checks = createChecks(seeds.get(test));
       await test(checks);
